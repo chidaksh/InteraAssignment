@@ -1,0 +1,242 @@
+{
+  "results": [
+    {
+      "first_impression": "This feels invasive and confrontational; it forces me to look at something I work hard to keep hidden.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "The image is clinical and exposes the condition in a way that feels threatening and uncomfortable, violating my desire for invisibility."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The claim of being the 'first topical treatment' feels overselling and lacks evidence; I've heard promises before that didn't deliver."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the phrase 'targeted relief' sounds appealing, it lacks substance or specifics about how it actually helps."
+        },
+        {
+          "element_id": "E4_problem_framing",
+          "reaction": "non_trigger",
+          "intensity": 3,
+          "reasoning": "This accurately reflects my experience, but it doesn't offer anything new; I've heard about treatment gaps too many times."
+        },
+        {
+          "element_id": "E5_mechanism",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "The mechanism is mentioned but feels overly technical and lacks clarity on how it differentiates from previous treatments that didn\u2019t work."
+        },
+        {
+          "element_id": "E6_efficacy",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "A 73% improvement sounds good on paper, but I need to know the details of the trial and how many patients actually benefited long-term."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The call to action feels generic and does not provide a compelling reason for me to seek out more information."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "non_trigger",
+          "intensity": 3,
+          "reasoning": "While the side effects are mentioned, they are vague and not specific enough to provide me with the reassurance I need."
+        }
+      ],
+      "missing_information": [
+        "Specific details about the clinical trial demographics and long-term outcomes.",
+        "Information on how this treatment addresses the failures of previous treatments.",
+        "Clarification of how the treatment can be integrated into daily life and its practical application."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 2,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E1_image",
+          "why": "It confronts me with a visible representation of my condition, which I actively try to keep hidden."
+        },
+        {
+          "element_or_claim": "E5_mechanism",
+          "why": "The explanation is too technical and doesn't clarify why this new approach is expected to work when others have failed."
+        },
+        {
+          "element_or_claim": "E6_efficacy",
+          "why": "The efficacy claim lacks the detail and context I need to trust it, making me doubt its validity."
+        }
+      ],
+      "what_would_change": "Providing clear, detailed evidence of how LYMPHARA differs from previous treatments and including personal testimonies from adult patients would improve this creative for me.",
+      "chain_of_thought": "My evaluation started with a strong emotional reaction to the clinical image, which triggered skepticism about the entire product. Each element reinforced my existing doubts about treatment efficacy and the disconnect between marketing and my lived experience. The lack of clarity and specificity about how this treatment is different from past failures made me dismissive of the overall message.",
+      "_run_number": 1,
+      "_persona_label": "PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]",
+      "_creative_id": "creative_a"
+    },
+    {
+      "first_impression": "This feels invasive and confrontational, forcing me to engage with a condition I actively try to hide.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "The clinical photograph of a child's malformation makes me uncomfortable and feels exploitative; it forces visibility on something I work hard to keep hidden."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The claim of being the 'first topical treatment' sounds like marketing fluff, and I need more substantial evidence rather than bold statements."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The subhead is vague; it doesn\u2019t provide any real information about how this treatment differs from the many I\u2019ve tried."
+        },
+        {
+          "element_id": "E4_problem_framing",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "This acknowledges treatment gaps, but I've heard this before and need specifics about how this treatment solves those gaps."
+        },
+        {
+          "element_id": "E5_mechanism",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "The mention of 'PI3K/mTOR inhibition' is too technical and feels like jargon without providing clear, practical implications for me."
+        },
+        {
+          "element_id": "E6_efficacy",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "A 73% improvement at 12 weeks isn't detailed enough; I want to know what 'improvement' means in real terms and how long it lasts."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The CTA feels standard and doesn't compel me to engage, especially since it directs me to a specialist who may not have more answers."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The side effects listed are minimal and vague; I need comprehensive information on what I could realistically expect."
+        }
+      ],
+      "missing_information": [
+        "Detailed evidence from clinical trials showing how this treatment improves quality of life over existing options.",
+        "Specifics on how this treatment is mechanistically different from treatments that have previously failed.",
+        "Long-term data on the durability of the claimed improvements."
+      ],
+      "overall_reaction": "rejection",
+      "action_likelihood": 1,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E1_image",
+          "why": "The invasive nature of the image forces confrontation with my condition, which I actively try to hide."
+        },
+        {
+          "element_or_claim": "E5_mechanism",
+          "why": "The technical jargon without practical explanation makes me distrustful of its applicability to my situation."
+        },
+        {
+          "element_or_claim": "E6_efficacy",
+          "why": "The efficacy claim lacks clarity on what improvement means in everyday life, making the promise feel empty."
+        }
+      ],
+      "what_would_change": "Include clear, evidence-based explanations of how this treatment is different and provide real-life implications of improvement.",
+      "chain_of_thought": "I felt an immediate sense of rejection due to the confrontational nature of the imagery and the clinical tone. Each element reinforced my skepticism because they either lacked personal relevance or felt like they were regurgitating familiar marketing tropes without addressing my lived experiences or concerns. I need substantial evidence and relatable data to even consider engaging with a new treatment.",
+      "_run_number": 2,
+      "_persona_label": "PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]",
+      "_creative_id": "creative_a"
+    },
+    {
+      "first_impression": "This creative feels cold and clinical, and it confronts me with something I work hard to avoid \u2014 the visibility of my condition.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "The clinical photograph forces me to confront my condition in a way that's uncomfortable and threatening, highlighting the very thing I try to keep hidden."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "While it claims to be the 'first topical treatment,' it feels like another empty promise without substantial evidence behind it, given my past failures."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The wording is vague and doesn't provide any meaningful insight into what 'targeted relief' actually looks like in practice."
+        },
+        {
+          "element_id": "E4_problem_framing",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The acknowledgment of existing treatment gaps feels like a standard statement and lacks specificity about how this treatment addresses my lived experience."
+        },
+        {
+          "element_id": "E5_mechanism",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "The explanation of PI3K/mTOR inhibition is too technical without sufficient context \u2014 I need to know how it specifically differs from treatments I've already tried."
+        },
+        {
+          "element_id": "E6_efficacy",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "While 73% sounds promising, I've seen numbers before that didn't translate to real-life benefits, so I need more detail on what 'clinically meaningful improvement' entails."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "skepticism_trigger",
+          "intensity": 3,
+          "reasoning": "I feel a disconnect \u2014 talking to a specialist feels like another step that may not yield anything new given my past experiences."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The side effects presented are minimal compared to the extensive risks I\u2019ve faced before; this doesn't reassure me about safety."
+        }
+      ],
+      "missing_information": [
+        "Evidence showing long-term efficacy beyond 12 weeks.",
+        "Specific details on how this treatment directly addresses the issues I faced with past treatments.",
+        "Patient testimonials or case studies from adults that reflect experiences similar to mine."
+      ],
+      "overall_reaction": "rejection",
+      "action_likelihood": 1,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E1_image",
+          "why": "It forced confrontation with my condition, which I actively try to avoid."
+        },
+        {
+          "element_or_claim": "E5_mechanism",
+          "why": "The explanation felt vague and disconnected from my past treatment experiences."
+        },
+        {
+          "element_or_claim": "E6_efficacy",
+          "why": "The efficacy claim felt hollow without context or assurance of sustained results."
+        }
+      ],
+      "what_would_change": "The creative should include clear, patient-centered evidence that directly addresses the concerns of someone who has experienced treatment exhaustion, along with relatable patient stories.",
+      "chain_of_thought": "My emotional response to this creative was overwhelmingly negative, primarily due to the clinical imagery that heightens my discomfort with visibility. Each element further reinforced my skepticism, as promises without substantial evidence or relatable context do not resonate with someone who has faced continual disappointment in treatments. The lack of personal connection and reassurance only amplified my rejection of the product.",
+      "_run_number": 3,
+      "_persona_label": "PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]",
+      "_creative_id": "creative_a"
+    }
+  ],
+  "report": "\n================================================================================\nPERSONA: PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]\nCREATIVE: Creative A \u2014 Clinical/Medical Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=1.3, range=[1-2]\nOverall Reactions: {'skepticism': 1, 'rejection': 2}\n\n--- FIRST IMPRESSIONS ---\nRun 1: This feels invasive and confrontational; it forces me to look at something I work hard to keep hidden.\nRun 2: This feels invasive and confrontational, forcing me to engage with a condition I actively try to hide.\nRun 3: This creative feels cold and clinical, and it confronts me with something I work hard to avoid \u2014 the visibility of my condition.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                               0%         0%       100%      -100       5.0\nE2_headline                            0%         0%       100%      -100       4.0\nE3_subhead                             0%       100%         0%        +0       2.0\nE4_problem_framing                     0%       100%         0%        +0       2.3\nE5_mechanism                           0%         0%       100%      -100       5.0\nE6_efficacy                            0%         0%       100%      -100       4.3\nE7_cta                                 0%        67%        33%       -33       2.3\nE8_fair_balance                        0%       100%         0%        +0       2.3\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 The image is clinical and exposes the condition in a way that feels threatening and uncomfortable, violating my desire for invisibility.\n  \u2022 The clinical photograph of a child's malformation makes me uncomfortable and feels exploitative; it forces visibility on something I work hard to keep hidden.\n  \u2022 The clinical photograph forces me to confront my condition in a way that's uncomfortable and threatening, highlighting the very thing I try to keep hidden.\n\nE2_headline:\n  \u2022 The claim of being the 'first topical treatment' feels overselling and lacks evidence; I've heard promises before that didn't deliver.\n  \u2022 The claim of being the 'first topical treatment' sounds like marketing fluff, and I need more substantial evidence rather than bold statements.\n  \u2022 While it claims to be the 'first topical treatment,' it feels like another empty promise without substantial evidence behind it, given my past failures.\n\nE3_subhead:\n  \u2022 While the phrase 'targeted relief' sounds appealing, it lacks substance or specifics about how it actually helps.\n  \u2022 The subhead is vague; it doesn\u2019t provide any real information about how this treatment differs from the many I\u2019ve tried.\n  \u2022 The wording is vague and doesn't provide any meaningful insight into what 'targeted relief' actually looks like in practice.\n\nE4_problem_framing:\n  \u2022 This accurately reflects my experience, but it doesn't offer anything new; I've heard about treatment gaps too many times.\n  \u2022 This acknowledges treatment gaps, but I've heard this before and need specifics about how this treatment solves those gaps.\n  \u2022 The acknowledgment of existing treatment gaps feels like a standard statement and lacks specificity about how this treatment addresses my lived experience.\n\nE5_mechanism:\n  \u2022 The mechanism is mentioned but feels overly technical and lacks clarity on how it differentiates from previous treatments that didn\u2019t work.\n  \u2022 The mention of 'PI3K/mTOR inhibition' is too technical and feels like jargon without providing clear, practical implications for me.\n  \u2022 The explanation of PI3K/mTOR inhibition is too technical without sufficient context \u2014 I need to know how it specifically differs from treatments I've already tried.\n\nE6_efficacy:\n  \u2022 A 73% improvement sounds good on paper, but I need to know the details of the trial and how many patients actually benefited long-term.\n  \u2022 A 73% improvement at 12 weeks isn't detailed enough; I want to know what 'improvement' means in real terms and how long it lasts.\n  \u2022 While 73% sounds promising, I've seen numbers before that didn't translate to real-life benefits, so I need more detail on what 'clinically meaningful improvement' entails.\n\nE7_cta:\n  \u2022 The call to action feels generic and does not provide a compelling reason for me to seek out more information.\n  \u2022 The CTA feels standard and doesn't compel me to engage, especially since it directs me to a specialist who may not have more answers.\n  \u2022 I feel a disconnect \u2014 talking to a specialist feels like another step that may not yield anything new given my past experiences.\n\nE8_fair_balance:\n  \u2022 While the side effects are mentioned, they are vague and not specific enough to provide me with the reassurance I need.\n  \u2022 The side effects listed are minimal and vague; I need comprehensive information on what I could realistically expect.\n  \u2022 The side effects presented are minimal compared to the extensive risks I\u2019ve faced before; this doesn't reassure me about safety.\n\n--- MISSING INFORMATION ---\n  \u2022 [1x] Specific details about the clinical trial demographics and long-term outcomes.\n  \u2022 [1x] Information on how this treatment addresses the failures of previous treatments.\n  \u2022 [1x] Clarification of how the treatment can be integrated into daily life and its practical application.\n  \u2022 [1x] Detailed evidence from clinical trials showing how this treatment improves quality of life over existing options.\n  \u2022 [1x] Specifics on how this treatment is mechanistically different from treatments that have previously failed.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E1_image: It confronts me with a visible representation of my condition, which I actively try to keep hidden.\n    \u2022 E5_mechanism: The explanation is too technical and doesn't clarify why this new approach is expected to work when others have failed.\n    \u2022 E6_efficacy: The efficacy claim lacks the detail and context I need to trust it, making me doubt its validity.\n  Run 2:\n    \u2022 E1_image: The invasive nature of the image forces confrontation with my condition, which I actively try to hide.\n    \u2022 E5_mechanism: The technical jargon without practical explanation makes me distrustful of its applicability to my situation.\n    \u2022 E6_efficacy: The efficacy claim lacks clarity on what improvement means in everyday life, making the promise feel empty.\n  Run 3:\n    \u2022 E1_image: It forced confrontation with my condition, which I actively try to avoid.\n    \u2022 E5_mechanism: The explanation felt vague and disconnected from my past treatment experiences.\n    \u2022 E6_efficacy: The efficacy claim felt hollow without context or assurance of sustained results.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Providing clear, detailed evidence of how LYMPHARA differs from previous treatments and including personal testimonies from adult patients would improve this creative for me.\n  Run 2: Include clear, evidence-based explanations of how this treatment is different and provide real-life implications of improvement.\n  Run 3: The creative should include clear, patient-centered evidence that directly addresses the concerns of someone who has experienced treatment exhaustion, along with relatable patient stories."
+}

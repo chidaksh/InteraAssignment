@@ -1,0 +1,242 @@
+{
+  "results": [
+    {
+      "first_impression": "This creative feels overly emotional and lacks the clinical substance I need to consider LYMPHARA as a treatment option.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the image is warm and inviting, it doesn't provide any clinical information or context about the treatment."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The identity claim feels manipulative, implying that the child's identity is separate from her condition without presenting any evidence or data about the treatment's effectiveness."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "skepticism_trigger",
+          "intensity": 3,
+          "reasoning": "This subhead is emotionally appealing but lacks any clinical context or information about how LYMPHARA truly impacts the condition."
+        },
+        {
+          "element_id": "E4_empathy_framing",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "While I can empathize with the parent's journey, this framing feels more like emotional manipulation than a factual presentation of treatment options."
+        },
+        {
+          "element_id": "E5_treatment_info",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The treatment description is overly simplified and lacks detail on clinical efficacy, safety data, or trial results, which I require before considering prescribing."
+        },
+        {
+          "element_id": "E6_emotional_close",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "This closes with an emotional appeal rather than clinical evidence, which detracts from the credibility of the treatment's claims."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The call to action is generic and doesn't provide any substantial reason for me to engage further based on clinical evidence."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "non_trigger",
+          "intensity": 3,
+          "reasoning": "While there is some fair balance included, it is overshadowed by the lack of robust clinical data and real-world evidence to support the claims made."
+        }
+      ],
+      "missing_information": [
+        "Detailed Phase 3 trial data including sample size, endpoints, and results.",
+        "Long-term safety and efficacy data from post-marketing studies.",
+        "Real-world evidence that demonstrates how LYMPHARA performs in diverse patient populations."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 2,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E2_headline",
+          "why": "It feels like emotional manipulation, suggesting a separation of identity from the condition without supportive evidence."
+        },
+        {
+          "element_or_claim": "E4_empathy_framing",
+          "why": "The emotional framing overshadows the need for clinical evidence, raising red flags about the credibility of the treatment."
+        },
+        {
+          "element_or_claim": "E5_treatment_info",
+          "why": "The treatment description lacks necessary clinical detail and context, making it insufficient to support any prescribing decision."
+        }
+      ],
+      "what_would_change": "Providing robust clinical trial data, including long-term outcomes and real-world evidence, would significantly improve this creative.",
+      "chain_of_thought": "I approached this evaluation by assessing each element critically, focusing on my need for clinical evidence and skepticism towards emotional manipulation in marketing. The lack of substantial data and reliance on emotional appeals led to an overall judgment of skepticism.",
+      "_run_number": 1,
+      "_persona_label": "HCP[evidence_gate=Real-World-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Pragmatist, emotional_orientation=Evidence-Only, professional_incentive=Clinically-Driven]",
+      "_creative_id": "creative_b"
+    },
+    {
+      "first_impression": "This creative feels emotionally manipulative and lacks the hard clinical data I need to consider prescribing.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "skepticism_trigger",
+          "intensity": 3,
+          "reasoning": "While the image aims for a warm, hopeful tone, it minimizes the condition's seriousness, which could mislead both patients and physicians about the treatment's true impact."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The identity claim oversimplifies the complexity of MLM, suggesting that it can be easily overlooked or dismissed, which raises concerns about the treatment's efficacy."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The subhead provides a simplistic view of the treatment's purpose but fails to address the complexities of managing MLM, making it lack substance."
+        },
+        {
+          "element_id": "E4_empathy_framing",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "This framing feels overly emotional and manipulative, detracting from the clinical realities and complexities of treating MLM, which I find off-putting."
+        },
+        {
+          "element_id": "E5_treatment_info",
+          "reaction": "non_trigger",
+          "intensity": 3,
+          "reasoning": "While it provides basic treatment information, it lacks specific data on efficacy, safety, and long-term outcomes that I critically need to consider prescribing."
+        },
+        {
+          "element_id": "E6_emotional_close",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "This emotional close underscores the manipulation in the messaging, as it focuses on feelings rather than providing concrete clinical evidence."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The call to action is generic and does not compel me to engage further without solid evidence to back up the product claims."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "trigger",
+          "intensity": 3,
+          "reasoning": "The fair balance section is necessary but feels insufficient given the lack of context regarding serious side effects or long-term data."
+        }
+      ],
+      "missing_information": [
+        "Robust Phase 3 trial data with long-term follow-up and clinical endpoints.",
+        "Post-marketing safety data that covers at least one year of use.",
+        "Real-world evidence demonstrating how LYMPHARA performs in diverse patient populations."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 1,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E4_empathy_framing",
+          "why": "It feels like a manipulation of emotions rather than a focus on clinical realities, which is off-putting."
+        },
+        {
+          "element_or_claim": "E2_headline",
+          "why": "It oversimplifies the complexity of the diagnosis, raising doubts about the treatment's true effectiveness."
+        },
+        {
+          "element_or_claim": "E5_treatment_info",
+          "why": "The lack of detailed efficacy and safety data makes me question the reliability of the treatment."
+        }
+      ],
+      "what_would_change": "Include detailed clinical trial data with long-term efficacy and safety outcomes, as well as evidence from real-world usage to support claims.",
+      "chain_of_thought": "My evaluation reflects a strong need for clinical evidence over emotional appeals. The marketing material's emotional framing distracts from the necessity of robust data, which I require before considering a new treatment like LYMPHARA.",
+      "_run_number": 2,
+      "_persona_label": "HCP[evidence_gate=Real-World-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Pragmatist, emotional_orientation=Evidence-Only, professional_incentive=Clinically-Driven]",
+      "_creative_id": "creative_b"
+    },
+    {
+      "first_impression": "This creative feels emotionally manipulative and lacks the clinical evidence I require to consider prescribing LYMPHARA.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "skepticism_trigger",
+          "intensity": 3,
+          "reasoning": "While the image aims for a warm and hopeful tone, the emotional framing detracts from the clinical context I need to evaluate the treatment."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The identity claim oversimplifies the complexity of the condition and feels like an emotional appeal rather than addressing clinical realities."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "This subhead emphasizes emotional outcomes rather than clinical efficacy, which does not resonate with my need for solid evidence."
+        },
+        {
+          "element_id": "E4_empathy_framing",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "The narrative about the parent's journey is emotionally charged but lacks clinical substance, making me question the validity of the claims."
+        },
+        {
+          "element_id": "E5_treatment_info",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "Although it describes the treatment, it doesn't provide the robust data or long-term evidence I require for prescribing decisions."
+        },
+        {
+          "element_id": "E6_emotional_close",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "This framing feels manipulative and fails to address the clinical realities of managing a chronic condition like MLM, which raises my skepticism."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The call to action is standard but lacks any compelling reason based on clinical evidence to prompt me to engage further."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "trigger",
+          "intensity": 3,
+          "reasoning": "While the fair balance section provides necessary caution, it does not adequately counterbalance the emotional framing of the rest of the material."
+        }
+      ],
+      "missing_information": [
+        "Long-term safety and efficacy data from post-marketing studies.",
+        "Real-world evidence confirming trial results in diverse patient populations.",
+        "Specific clinical trial data, including sample size, endpoints, and dropout rates."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 2,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E4_empathy_framing",
+          "why": "The emotional appeal without clinical evidence raises my skepticism about the treatment's efficacy."
+        },
+        {
+          "element_or_claim": "E2_headline",
+          "why": "It oversimplifies the complexities of MLM and detracts from the scientific rigor I expect."
+        },
+        {
+          "element_or_claim": "E5_treatment_info",
+          "why": "Lacks the comprehensive data I need to consider prescribing, making it feel inadequate."
+        }
+      ],
+      "what_would_change": "Incorporating robust clinical data and real-world evidence alongside the emotional messaging would make this creative more compelling for me.",
+      "chain_of_thought": "Throughout my evaluation, I focused on the lack of clinical evidence and the heavy emotional framing that detracts from the substance needed to make a prescribing decision. The emotional components felt manipulative without sufficient scientific backing, leading to a strong skepticism about the product.",
+      "_run_number": 3,
+      "_persona_label": "HCP[evidence_gate=Real-World-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Pragmatist, emotional_orientation=Evidence-Only, professional_incentive=Clinically-Driven]",
+      "_creative_id": "creative_b"
+    }
+  ],
+  "report": "\n================================================================================\nPERSONA: HCP[evidence_gate=Real-World-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Pragmatist, emotional_orientation=Evidence-Only, professional_incentive=Clinically-Driven]\nCREATIVE: Creative B \u2014 Emotional/Lifestyle Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=1.7, range=[1-2]\nOverall Reactions: {'skepticism': 3}\n\n--- FIRST IMPRESSIONS ---\nRun 1: This creative feels overly emotional and lacks the clinical substance I need to consider LYMPHARA as a treatment option.\nRun 2: This creative feels emotionally manipulative and lacks the hard clinical data I need to consider prescribing.\nRun 3: This creative feels emotionally manipulative and lacks the clinical evidence I require to consider prescribing LYMPHARA.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                               0%        33%        67%       -67       2.7\nE2_headline                            0%         0%       100%      -100       4.0\nE3_subhead                             0%        33%        67%       -67       3.0\nE4_empathy_framing                     0%         0%       100%      -100       5.0\nE5_treatment_info                      0%       100%         0%        +0       2.3\nE6_emotional_close                     0%         0%       100%      -100       4.0\nE7_cta                                 0%       100%         0%        +0       2.0\nE8_fair_balance                       67%        33%         0%       +67       3.0\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 While the image is warm and inviting, it doesn't provide any clinical information or context about the treatment.\n  \u2022 While the image aims for a warm, hopeful tone, it minimizes the condition's seriousness, which could mislead both patients and physicians about the treatment's true impact.\n  \u2022 While the image aims for a warm and hopeful tone, the emotional framing detracts from the clinical context I need to evaluate the treatment.\n\nE2_headline:\n  \u2022 The identity claim feels manipulative, implying that the child's identity is separate from her condition without presenting any evidence or data about the treatment's effectiveness.\n  \u2022 The identity claim oversimplifies the complexity of MLM, suggesting that it can be easily overlooked or dismissed, which raises concerns about the treatment's efficacy.\n  \u2022 The identity claim oversimplifies the complexity of the condition and feels like an emotional appeal rather than addressing clinical realities.\n\nE3_subhead:\n  \u2022 This subhead is emotionally appealing but lacks any clinical context or information about how LYMPHARA truly impacts the condition.\n  \u2022 The subhead provides a simplistic view of the treatment's purpose but fails to address the complexities of managing MLM, making it lack substance.\n  \u2022 This subhead emphasizes emotional outcomes rather than clinical efficacy, which does not resonate with my need for solid evidence.\n\nE4_empathy_framing:\n  \u2022 While I can empathize with the parent's journey, this framing feels more like emotional manipulation than a factual presentation of treatment options.\n  \u2022 This framing feels overly emotional and manipulative, detracting from the clinical realities and complexities of treating MLM, which I find off-putting.\n  \u2022 The narrative about the parent's journey is emotionally charged but lacks clinical substance, making me question the validity of the claims.\n\nE5_treatment_info:\n  \u2022 The treatment description is overly simplified and lacks detail on clinical efficacy, safety data, or trial results, which I require before considering prescribing.\n  \u2022 While it provides basic treatment information, it lacks specific data on efficacy, safety, and long-term outcomes that I critically need to consider prescribing.\n  \u2022 Although it describes the treatment, it doesn't provide the robust data or long-term evidence I require for prescribing decisions.\n\nE6_emotional_close:\n  \u2022 This closes with an emotional appeal rather than clinical evidence, which detracts from the credibility of the treatment's claims.\n  \u2022 This emotional close underscores the manipulation in the messaging, as it focuses on feelings rather than providing concrete clinical evidence.\n  \u2022 This framing feels manipulative and fails to address the clinical realities of managing a chronic condition like MLM, which raises my skepticism.\n\nE7_cta:\n  \u2022 The call to action is generic and doesn't provide any substantial reason for me to engage further based on clinical evidence.\n  \u2022 The call to action is generic and does not compel me to engage further without solid evidence to back up the product claims.\n  \u2022 The call to action is standard but lacks any compelling reason based on clinical evidence to prompt me to engage further.\n\nE8_fair_balance:\n  \u2022 While there is some fair balance included, it is overshadowed by the lack of robust clinical data and real-world evidence to support the claims made.\n  \u2022 The fair balance section is necessary but feels insufficient given the lack of context regarding serious side effects or long-term data.\n  \u2022 While the fair balance section provides necessary caution, it does not adequately counterbalance the emotional framing of the rest of the material.\n\n--- MISSING INFORMATION ---\n  \u2022 [2x] Long-term safety and efficacy data from post-marketing studies.\n  \u2022 [1x] Detailed Phase 3 trial data including sample size, endpoints, and results.\n  \u2022 [1x] Real-world evidence that demonstrates how LYMPHARA performs in diverse patient populations.\n  \u2022 [1x] Robust Phase 3 trial data with long-term follow-up and clinical endpoints.\n  \u2022 [1x] Post-marketing safety data that covers at least one year of use.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E2_headline: It feels like emotional manipulation, suggesting a separation of identity from the condition without supportive evidence.\n    \u2022 E4_empathy_framing: The emotional framing overshadows the need for clinical evidence, raising red flags about the credibility of the treatment.\n    \u2022 E5_treatment_info: The treatment description lacks necessary clinical detail and context, making it insufficient to support any prescribing decision.\n  Run 2:\n    \u2022 E4_empathy_framing: It feels like a manipulation of emotions rather than a focus on clinical realities, which is off-putting.\n    \u2022 E2_headline: It oversimplifies the complexity of the diagnosis, raising doubts about the treatment's true effectiveness.\n    \u2022 E5_treatment_info: The lack of detailed efficacy and safety data makes me question the reliability of the treatment.\n  Run 3:\n    \u2022 E4_empathy_framing: The emotional appeal without clinical evidence raises my skepticism about the treatment's efficacy.\n    \u2022 E2_headline: It oversimplifies the complexities of MLM and detracts from the scientific rigor I expect.\n    \u2022 E5_treatment_info: Lacks the comprehensive data I need to consider prescribing, making it feel inadequate.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Providing robust clinical trial data, including long-term outcomes and real-world evidence, would significantly improve this creative.\n  Run 2: Include detailed clinical trial data with long-term efficacy and safety outcomes, as well as evidence from real-world usage to support claims.\n  Run 3: Incorporating robust clinical data and real-world evidence alongside the emotional messaging would make this creative more compelling for me."
+}

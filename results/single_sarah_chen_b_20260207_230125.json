@@ -1,0 +1,242 @@
+{
+  "results": [
+    {
+      "first_impression": "I feel a mix of optimism and skepticism; the imagery is nice, but I worry about the claims and whether this treatment is truly effective and safe for my daughter.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "The warm, lifestyle photograph reflects a positive mother-daughter relationship, which resonates with my desire for my child to enjoy her childhood despite MLM."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the headline speaks to identity, it feels somewhat generic and doesn't provide specific reassurance about the treatment's effectiveness for my child's condition."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "trigger",
+          "intensity": 3,
+          "reasoning": "Focusing on being a kid is uplifting, but I still need to know how this treatment will make that possible in practical terms."
+        },
+        {
+          "element_id": "E4_empathy_framing",
+          "reaction": "trigger",
+          "intensity": 5,
+          "reasoning": "This resonates deeply as it reflects my experiences and concerns as a caregiver, validating what I have been through with my daughter."
+        },
+        {
+          "element_id": "E5_treatment_info",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The claim sounds promising, but I need more detail on how it compares to sirolimus and what specific effects I can expect; vague claims raise my concerns."
+        },
+        {
+          "element_id": "E6_emotional_close",
+          "reaction": "trigger",
+          "intensity": 3,
+          "reasoning": "The emotional close speaks to a desire for normalcy, but without understanding the treatment's effectiveness, it feels disingenuous."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the CTA is clear, it feels too standard and lacks a compelling reason to act; I want more assurance before discussing this with my doctor."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "The fair balance information is crucial but lacks detail about side effects and how they compare to my child's current treatment, raising my anxiety."
+        }
+      ],
+      "missing_information": [
+        "Specific comparisons of LYMPHARA's effectiveness and side effects against current treatments like sirolimus.",
+        "Detailed information about the mechanism of action and the clinical evidence supporting LYMPHARA.",
+        "Reassurances about safety monitoring and potential long-term effects for my daughter."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 3,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E4_empathy_framing",
+          "why": "It reflects my journey and struggles as a caregiver, making me feel understood."
+        },
+        {
+          "element_or_claim": "E5_treatment_info",
+          "why": "The vague description raises my skepticism about whether this treatment can genuinely deliver on its promises."
+        },
+        {
+          "element_or_claim": "E8_fair_balance",
+          "why": "The lack of detailed side effect information makes me worry about the risks compared to my daughter's current treatment."
+        }
+      ],
+      "what_would_change": "Include more explicit comparisons with current treatments and clearer information about safety and effectiveness to alleviate my concerns.",
+      "chain_of_thought": "While the imagery and emotional framing resonate with my identity and experiences as a mother, the lack of specific details about the treatment's effectiveness and safety raises significant skepticism. I need more reassurance regarding how this will impact my daughter positively and safely.",
+      "_run_number": 1,
+      "_persona_label": "PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]",
+      "_creative_id": "creative_b"
+    },
+    {
+      "first_impression": "This creative feels overly optimistic and doesn't address the real concerns I have about treatment for my child's lymphatic malformation.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the image is warm and represents joy, it doesn\u2019t feel relatable to my current experience of managing my child's condition."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "skepticism_trigger",
+          "intensity": 3,
+          "reasoning": "The statement suggests that the condition can be completely overlooked, which feels dismissive of the ongoing challenges we face."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The focus on being a kid is nice, but it doesn\u2019t address the practical implications of treatment that I need to consider."
+        },
+        {
+          "element_id": "E4_empathy_framing",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "This statement resonates as it reflects the emotional struggle of explaining the condition, which I can relate to as a caregiver."
+        },
+        {
+          "element_id": "E5_treatment_info",
+          "reaction": "skepticism_trigger",
+          "intensity": 3,
+          "reasoning": "While it claims to target the condition at its source, it lacks specific efficacy data or comparisons to current treatments like sirolimus."
+        },
+        {
+          "element_id": "E6_emotional_close",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the emotional appeal is intended to resonate, it feels superficial without concrete details about how this treatment will help."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 1,
+          "reasoning": "The CTA lacks urgency or compelling reason for me to take action, especially since I need more information before considering a new treatment."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "I appreciate the mention of side effects, but it feels like there's a lack of depth regarding potential risks and the reality of treatment outcomes."
+        }
+      ],
+      "missing_information": [
+        "Efficacy data comparing LYMPHARA to current treatments like sirolimus in terms of results and side effects.",
+        "Detailed information about how the application site reactions manifest and how they are managed.",
+        "Information on whether this treatment could impact my child's immune function, especially since we are already dealing with sirolimus."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 3,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E4_empathy_framing",
+          "why": "It resonates with my experience as a caregiver, reflecting the emotional journey we face."
+        },
+        {
+          "element_or_claim": "E5_treatment_info",
+          "why": "The claims made feel vague and lack the necessary evidence to convince me it's better than what we currently use."
+        },
+        {
+          "element_or_claim": "E2_headline",
+          "why": "It feels dismissive of the reality of living with MLM, leading to doubt about the product's overall effectiveness."
+        }
+      ],
+      "what_would_change": "Include comparative efficacy data and detailed safety information to address my concerns about switching treatments.",
+      "chain_of_thought": "I started with an initial skepticism toward the creative, noting that the emotional tone felt disconnected from the practical realities of treatment. As I evaluated each element, I sought information that would provide reassurance and support for making decisions about my child's care. Ultimately, the lack of specific comparison data and concrete evidence of safety and efficacy led to my overall skeptical reaction.",
+      "_run_number": 2,
+      "_persona_label": "PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]",
+      "_creative_id": "creative_b"
+    },
+    {
+      "first_impression": "I feel a mix of hope and skepticism \u2014 the image is warm and inviting, but I can't help but wonder if this treatment is really as effective as it claims.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "The warm and relatable image of a mother and daughter resonates with me as a caregiver; it reflects the life I want for my daughter despite her condition."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the headline is positive, it feels somewhat generic and doesn't provide specific reassurance about the treatment's effectiveness."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The subhead is sweet but lacks substance; it doesn't address any concerns I have about the treatment itself."
+        },
+        {
+          "element_id": "E4_empathy_framing",
+          "reaction": "trigger",
+          "intensity": 5,
+          "reasoning": "This element hits home; it captures the emotional journey I\u2019ve been through with my child, making me feel understood."
+        },
+        {
+          "element_id": "E5_treatment_info",
+          "reaction": "skepticism_trigger",
+          "intensity": 3,
+          "reasoning": "The description of LYMPHARA's action feels vague and lacks assurance about how it's better than the treatments we\u2019re currently using."
+        },
+        {
+          "element_id": "E6_emotional_close",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "This emotional close resonates with my desire for my child to enjoy life; it encourages me to think about her happiness."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The CTA is standard; it doesn\u2019t compel me strongly, as I need more concrete evidence before approaching my doctor."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The fair balance mentions common side effects but feels insufficient; I need more detailed information on safety and efficacy."
+        }
+      ],
+      "missing_information": [
+        "Specific efficacy data compared to current treatments like sirolimus.",
+        "Detailed information on side effects and how they compare to those of existing options.",
+        "Real-world patient experiences or testimonials regarding LYMPHARA's effectiveness."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 4,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E4_empathy_framing",
+          "why": "It resonates deeply with my experience as a caregiver and makes me feel validated."
+        },
+        {
+          "element_or_claim": "E5_treatment_info",
+          "why": "The vagueness raises doubts about how this treatment is genuinely different from what we already have."
+        },
+        {
+          "element_or_claim": "E8_fair_balance",
+          "why": "The minimal safety information increases my skepticism; I need much more reassurance before considering a new treatment."
+        }
+      ],
+      "what_would_change": "Including more specific data about efficacy and safety compared to current treatments like sirolimus would significantly improve this creative for me.",
+      "chain_of_thought": "I started with a hopeful impression due to the warm image, but as I evaluated each element, my concerns about the treatment's effectiveness and safety turned my initial hope into skepticism. The emotional framing resonated with me, yet the lack of specific data and reassurance made me cautious about pursuing this treatment.",
+      "_run_number": 3,
+      "_persona_label": "PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]",
+      "_creative_id": "creative_b"
+    }
+  ],
+  "report": "\n================================================================================\nPERSONA: PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]\nCREATIVE: Creative B \u2014 Emotional/Lifestyle Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=3.3, range=[3-4]\nOverall Reactions: {'skepticism': 3}\n\n--- FIRST IMPRESSIONS ---\nRun 1: I feel a mix of optimism and skepticism; the imagery is nice, but I worry about the claims and whether this treatment is truly effective and safe for my daughter.\nRun 2: This creative feels overly optimistic and doesn't address the real concerns I have about treatment for my child's lymphatic malformation.\nRun 3: I feel a mix of hope and skepticism \u2014 the image is warm and inviting, but I can't help but wonder if this treatment is really as effective as it claims.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                              67%        33%         0%       +67       3.3\nE2_headline                            0%        67%        33%       -33       2.3\nE3_subhead                            33%        67%         0%       +33       2.3\nE4_empathy_framing                   100%         0%         0%      +100       4.7\nE5_treatment_info                      0%         0%       100%      -100       3.3\nE6_emotional_close                    67%        33%         0%       +67       3.0\nE7_cta                                 0%       100%         0%        +0       1.7\nE8_fair_balance                       33%         0%        67%       -33       4.3\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 The warm, lifestyle photograph reflects a positive mother-daughter relationship, which resonates with my desire for my child to enjoy her childhood despite MLM.\n  \u2022 While the image is warm and represents joy, it doesn\u2019t feel relatable to my current experience of managing my child's condition.\n  \u2022 The warm and relatable image of a mother and daughter resonates with me as a caregiver; it reflects the life I want for my daughter despite her condition.\n\nE2_headline:\n  \u2022 While the headline speaks to identity, it feels somewhat generic and doesn't provide specific reassurance about the treatment's effectiveness for my child's condition.\n  \u2022 The statement suggests that the condition can be completely overlooked, which feels dismissive of the ongoing challenges we face.\n  \u2022 While the headline is positive, it feels somewhat generic and doesn't provide specific reassurance about the treatment's effectiveness.\n\nE3_subhead:\n  \u2022 Focusing on being a kid is uplifting, but I still need to know how this treatment will make that possible in practical terms.\n  \u2022 The focus on being a kid is nice, but it doesn\u2019t address the practical implications of treatment that I need to consider.\n  \u2022 The subhead is sweet but lacks substance; it doesn't address any concerns I have about the treatment itself.\n\nE4_empathy_framing:\n  \u2022 This resonates deeply as it reflects my experiences and concerns as a caregiver, validating what I have been through with my daughter.\n  \u2022 This statement resonates as it reflects the emotional struggle of explaining the condition, which I can relate to as a caregiver.\n  \u2022 This element hits home; it captures the emotional journey I\u2019ve been through with my child, making me feel understood.\n\nE5_treatment_info:\n  \u2022 The claim sounds promising, but I need more detail on how it compares to sirolimus and what specific effects I can expect; vague claims raise my concerns.\n  \u2022 While it claims to target the condition at its source, it lacks specific efficacy data or comparisons to current treatments like sirolimus.\n  \u2022 The description of LYMPHARA's action feels vague and lacks assurance about how it's better than the treatments we\u2019re currently using.\n\nE6_emotional_close:\n  \u2022 The emotional close speaks to a desire for normalcy, but without understanding the treatment's effectiveness, it feels disingenuous.\n  \u2022 While the emotional appeal is intended to resonate, it feels superficial without concrete details about how this treatment will help.\n  \u2022 This emotional close resonates with my desire for my child to enjoy life; it encourages me to think about her happiness.\n\nE7_cta:\n  \u2022 While the CTA is clear, it feels too standard and lacks a compelling reason to act; I want more assurance before discussing this with my doctor.\n  \u2022 The CTA lacks urgency or compelling reason for me to take action, especially since I need more information before considering a new treatment.\n  \u2022 The CTA is standard; it doesn\u2019t compel me strongly, as I need more concrete evidence before approaching my doctor.\n\nE8_fair_balance:\n  \u2022 The fair balance information is crucial but lacks detail about side effects and how they compare to my child's current treatment, raising my anxiety.\n  \u2022 I appreciate the mention of side effects, but it feels like there's a lack of depth regarding potential risks and the reality of treatment outcomes.\n  \u2022 The fair balance mentions common side effects but feels insufficient; I need more detailed information on safety and efficacy.\n\n--- MISSING INFORMATION ---\n  \u2022 [1x] Specific comparisons of LYMPHARA's effectiveness and side effects against current treatments like sirolimus.\n  \u2022 [1x] Detailed information about the mechanism of action and the clinical evidence supporting LYMPHARA.\n  \u2022 [1x] Reassurances about safety monitoring and potential long-term effects for my daughter.\n  \u2022 [1x] Efficacy data comparing LYMPHARA to current treatments like sirolimus in terms of results and side effects.\n  \u2022 [1x] Detailed information about how the application site reactions manifest and how they are managed.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E4_empathy_framing: It reflects my journey and struggles as a caregiver, making me feel understood.\n    \u2022 E5_treatment_info: The vague description raises my skepticism about whether this treatment can genuinely deliver on its promises.\n    \u2022 E8_fair_balance: The lack of detailed side effect information makes me worry about the risks compared to my daughter's current treatment.\n  Run 2:\n    \u2022 E4_empathy_framing: It resonates with my experience as a caregiver, reflecting the emotional journey we face.\n    \u2022 E5_treatment_info: The claims made feel vague and lack the necessary evidence to convince me it's better than what we currently use.\n    \u2022 E2_headline: It feels dismissive of the reality of living with MLM, leading to doubt about the product's overall effectiveness.\n  Run 3:\n    \u2022 E4_empathy_framing: It resonates deeply with my experience as a caregiver and makes me feel validated.\n    \u2022 E5_treatment_info: The vagueness raises doubts about how this treatment is genuinely different from what we already have.\n    \u2022 E8_fair_balance: The minimal safety information increases my skepticism; I need much more reassurance before considering a new treatment.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Include more explicit comparisons with current treatments and clearer information about safety and effectiveness to alleviate my concerns.\n  Run 2: Include comparative efficacy data and detailed safety information to address my concerns about switching treatments.\n  Run 3: Including more specific data about efficacy and safety compared to current treatments like sirolimus would significantly improve this creative for me."
+}

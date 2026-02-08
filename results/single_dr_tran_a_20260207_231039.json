@@ -1,0 +1,242 @@
+{
+  "results": [
+    {
+      "first_impression": "The creative presents an interesting new treatment option, but the emotional detachment of the imagery and the lack of detailed efficacy data raise concerns.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "skepticism_trigger",
+          "intensity": 3,
+          "reasoning": "While the clinical photograph accurately represents the condition, the clinical detachment and lack of human connection make it feel more like a specimen than a patient."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "The claim of being the first topical treatment specifically designed for microcystic lymphatic malformation is compelling and speaks to the novelty of the intervention."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The subhead is somewhat generic and doesn't add meaningful information beyond what the headline conveys."
+        },
+        {
+          "element_id": "E4_problem_framing",
+          "reaction": "trigger",
+          "intensity": 5,
+          "reasoning": "Accurately outlining the limitations of existing treatments resonates deeply with my clinical experience and highlights the unmet need."
+        },
+        {
+          "element_id": "E5_mechanism",
+          "reaction": "trigger",
+          "intensity": 5,
+          "reasoning": "The explanation of targeting PI3K/mTOR directly addresses the underlying pathophysiology of the disease, which is intellectually exciting and aligns with my understanding."
+        },
+        {
+          "element_id": "E6_efficacy",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "While the 73% improvement sounds promising, there are no details on the endpoints or the statistical significance, which raises concerns about the robustness of the data."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The CTA is standard and does not evoke any urgency or specific action that would compel me to learn more."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The fair balance section is standard and does not provide any new insights or details that would inform my understanding of the treatment's safety profile."
+        }
+      ],
+      "missing_information": [
+        "Details on Phase 3 trial design, including sample size and endpoints.",
+        "Information on how the treatment compares to existing options in terms of efficacy and safety.",
+        "Long-term outcome data to assess the durability of the treatment effect."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 4,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E4_problem_framing",
+          "why": "It highlights the real challenges I face in treating microcystic MLM, underscoring the need for new options."
+        },
+        {
+          "element_or_claim": "E5_mechanism",
+          "why": "The mechanism aligns with my understanding of the disease, making the treatment's potential more credible."
+        },
+        {
+          "element_or_claim": "E6_efficacy",
+          "why": "The lack of detail on the efficacy claim raises significant concerns about the robustness of the results."
+        }
+      ],
+      "what_would_change": "Providing more detailed data on the Phase 3 trial methodology and efficacy endpoints would enhance credibility and engagement.",
+      "chain_of_thought": "I assessed each element based on how well it aligns with my clinical knowledge and the need for evidence-based information. The strong mechanism of action excited me, but the lack of detailed efficacy data and the clinical detachment of the imagery raised skepticism about the treatment's true value.",
+      "_run_number": 1,
+      "_persona_label": "HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]",
+      "_creative_id": "creative_a"
+    },
+    {
+      "first_impression": "I am intrigued by the potential of a novel topical treatment targeting microcystic lymphatic malformation, but I need to evaluate the claims critically.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the clinical photograph accurately depicts the condition, it lacks emotional engagement and does not provide context that would help in understanding the patient's experience."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "The claim of being the first topical treatment specifically designed for microcystic lymphatic malformation is compelling and piques my interest in novel therapies."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The subhead is vague and lacks specific information about how targeted relief is achieved, reducing its impact on my clinical decision-making."
+        },
+        {
+          "element_id": "E4_problem_framing",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "The framing of existing treatment gaps is relevant and resonates with my clinical experience, highlighting an unmet need in managing microcystic lymphatic malformations."
+        },
+        {
+          "element_id": "E5_mechanism",
+          "reaction": "trigger",
+          "intensity": 5,
+          "reasoning": "The explanation of how LYMPHARA delivers targeted PI3K/mTOR inhibition aligns well with my understanding of MLM pathogenesis and is critical for my prescribing decision."
+        },
+        {
+          "element_id": "E6_efficacy",
+          "reaction": "skepticism_trigger",
+          "intensity": 3,
+          "reasoning": "While the claim of 73% clinical improvement is noteworthy, I seek more context regarding trial design, endpoints, and statistical significance to evaluate its validity."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The CTA feels generic and does not provide a strong motivator for immediate action; it lacks specific guidance on next steps for referring or prescribing."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "The fair balance statement is necessary and provides important safety information, which I appreciate as a clinician who values transparency."
+        }
+      ],
+      "missing_information": [
+        "Details on the Phase 3 trial methodology, including sample size, endpoints, and comparator arms.",
+        "Long-term efficacy and safety data beyond the 12-week point to evaluate durability of response.",
+        "Information on potential side effects compared to existing treatment options for context."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 4,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E5_mechanism",
+          "why": "It aligns with my understanding of the disease and the novel approach is appealing, but the lack of comprehensive data raises concerns."
+        },
+        {
+          "element_or_claim": "E6_efficacy",
+          "why": "The efficacy claim is significant, but it lacks context that would help me trust its validity."
+        },
+        {
+          "element_or_claim": "E4_problem_framing",
+          "why": "It accurately reflects the challenges I face in practice, making the proposed treatment more relevant."
+        }
+      ],
+      "what_would_change": "Including more detailed information about the trial design and context for the efficacy claims would enhance my confidence in this treatment.",
+      "chain_of_thought": "I started by assessing the emotional and clinical resonance of the creative. The headline and mechanism were strong points, but I found gaps in the evidence that made me skeptical overall. A deeper exploration of clinical trial data would significantly improve my confidence in prescribing this treatment.",
+      "_run_number": 2,
+      "_persona_label": "HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]",
+      "_creative_id": "creative_a"
+    },
+    {
+      "first_impression": "I find this creative promising due to its focus on a novel mechanism of action for treating microcystic lymphatic malformation.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the clinical photograph is high quality and informative, it lacks emotional warmth and human connection, which does not engage me as a physician focused on patient outcomes."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "The claim of being the first topical treatment specifically designed for microcystic lymphatic malformation is intriguing and suggests a potential breakthrough in the field."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The subhead is vague and does not provide additional compelling information about how the treatment achieves 'targeted relief.'"
+        },
+        {
+          "element_id": "E4_problem_framing",
+          "reaction": "trigger",
+          "intensity": 5,
+          "reasoning": "The identification of treatment gaps is accurate and resonates with my understanding of the limitations of existing therapies for microcystic lymphatic malformation."
+        },
+        {
+          "element_id": "E5_mechanism",
+          "reaction": "trigger",
+          "intensity": 5,
+          "reasoning": "The explanation of the mechanism involving targeted PI3K/mTOR inhibition is compelling and aligns with my interest in how the drug addresses the underlying pathophysiology."
+        },
+        {
+          "element_id": "E6_efficacy",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "The efficacy claim of 73% showing clinically meaningful improvement at 12 weeks is impressive, but I would want to see details on endpoint definitions and statistical significance."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the CTA is straightforward, it lacks urgency or a compelling reason for immediate action, making it less effective."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "non_trigger",
+          "intensity": 3,
+          "reasoning": "The fair balance section is necessary but does not provide sufficient detail on the risks and benefits to make an informed decision."
+        }
+      ],
+      "missing_information": [
+        "More detailed efficacy data, including endpoint definitions and trial design specifics.",
+        "Information on long-term safety and durability of treatment effects post-therapy.",
+        "Details on how the treatment compares to existing therapies in a head-to-head context."
+      ],
+      "overall_reaction": "resonates",
+      "action_likelihood": 7,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E5_mechanism",
+          "why": "The mechanism is aligned with the pathophysiology of MLM and indicates a targeted approach, which I find intellectually compelling."
+        },
+        {
+          "element_or_claim": "E4_problem_framing",
+          "why": "It accurately reflects the treatment gaps I encounter in practice, enhancing my interest in the product."
+        },
+        {
+          "element_or_claim": "E6_efficacy",
+          "why": "The impressive efficacy claim raises my interest, although I would still seek further details to validate it."
+        }
+      ],
+      "what_would_change": "Including more robust data regarding the trial design and endpoints would significantly enhance the credibility of the efficacy claims.",
+      "chain_of_thought": "My evaluation was heavily influenced by the novel mechanism of action and its relevance to the microcystic lymphatic malformation pathophysiology. I responded positively to the identification of treatment gaps and the mechanism, but I require more detailed efficacy data and long-term safety information to fully endorse the product.",
+      "_run_number": 3,
+      "_persona_label": "HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]",
+      "_creative_id": "creative_a"
+    }
+  ],
+  "report": "\n================================================================================\nPERSONA: HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]\nCREATIVE: Creative A \u2014 Clinical/Medical Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=5.0, range=[4-7]\nOverall Reactions: {'skepticism': 2, 'resonates': 1}\n\n--- FIRST IMPRESSIONS ---\nRun 1: The creative presents an interesting new treatment option, but the emotional detachment of the imagery and the lack of detailed efficacy data raise concerns.\nRun 2: I am intrigued by the potential of a novel topical treatment targeting microcystic lymphatic malformation, but I need to evaluate the claims critically.\nRun 3: I find this creative promising due to its focus on a novel mechanism of action for treating microcystic lymphatic malformation.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                               0%        67%        33%       -33       2.3\nE2_headline                          100%         0%         0%      +100       4.0\nE3_subhead                             0%       100%         0%        +0       2.0\nE4_problem_framing                   100%         0%         0%      +100       4.7\nE5_mechanism                         100%         0%         0%      +100       5.0\nE6_efficacy                           33%         0%        67%       -33       3.7\nE7_cta                                 0%       100%         0%        +0       2.0\nE8_fair_balance                       33%        67%         0%       +33       3.0\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 While the clinical photograph accurately represents the condition, the clinical detachment and lack of human connection make it feel more like a specimen than a patient.\n  \u2022 While the clinical photograph accurately depicts the condition, it lacks emotional engagement and does not provide context that would help in understanding the patient's experience.\n  \u2022 While the clinical photograph is high quality and informative, it lacks emotional warmth and human connection, which does not engage me as a physician focused on patient outcomes.\n\nE2_headline:\n  \u2022 The claim of being the first topical treatment specifically designed for microcystic lymphatic malformation is compelling and speaks to the novelty of the intervention.\n  \u2022 The claim of being the first topical treatment specifically designed for microcystic lymphatic malformation is compelling and piques my interest in novel therapies.\n  \u2022 The claim of being the first topical treatment specifically designed for microcystic lymphatic malformation is intriguing and suggests a potential breakthrough in the field.\n\nE3_subhead:\n  \u2022 The subhead is somewhat generic and doesn't add meaningful information beyond what the headline conveys.\n  \u2022 The subhead is vague and lacks specific information about how targeted relief is achieved, reducing its impact on my clinical decision-making.\n  \u2022 The subhead is vague and does not provide additional compelling information about how the treatment achieves 'targeted relief.'\n\nE4_problem_framing:\n  \u2022 Accurately outlining the limitations of existing treatments resonates deeply with my clinical experience and highlights the unmet need.\n  \u2022 The framing of existing treatment gaps is relevant and resonates with my clinical experience, highlighting an unmet need in managing microcystic lymphatic malformations.\n  \u2022 The identification of treatment gaps is accurate and resonates with my understanding of the limitations of existing therapies for microcystic lymphatic malformation.\n\nE5_mechanism:\n  \u2022 The explanation of targeting PI3K/mTOR directly addresses the underlying pathophysiology of the disease, which is intellectually exciting and aligns with my understanding.\n  \u2022 The explanation of how LYMPHARA delivers targeted PI3K/mTOR inhibition aligns well with my understanding of MLM pathogenesis and is critical for my prescribing decision.\n  \u2022 The explanation of the mechanism involving targeted PI3K/mTOR inhibition is compelling and aligns with my interest in how the drug addresses the underlying pathophysiology.\n\nE6_efficacy:\n  \u2022 While the 73% improvement sounds promising, there are no details on the endpoints or the statistical significance, which raises concerns about the robustness of the data.\n  \u2022 While the claim of 73% clinical improvement is noteworthy, I seek more context regarding trial design, endpoints, and statistical significance to evaluate its validity.\n  \u2022 The efficacy claim of 73% showing clinically meaningful improvement at 12 weeks is impressive, but I would want to see details on endpoint definitions and statistical significance.\n\nE7_cta:\n  \u2022 The CTA is standard and does not evoke any urgency or specific action that would compel me to learn more.\n  \u2022 The CTA feels generic and does not provide a strong motivator for immediate action; it lacks specific guidance on next steps for referring or prescribing.\n  \u2022 While the CTA is straightforward, it lacks urgency or a compelling reason for immediate action, making it less effective.\n\nE8_fair_balance:\n  \u2022 The fair balance section is standard and does not provide any new insights or details that would inform my understanding of the treatment's safety profile.\n  \u2022 The fair balance statement is necessary and provides important safety information, which I appreciate as a clinician who values transparency.\n  \u2022 The fair balance section is necessary but does not provide sufficient detail on the risks and benefits to make an informed decision.\n\n--- MISSING INFORMATION ---\n  \u2022 [1x] Details on Phase 3 trial design, including sample size and endpoints.\n  \u2022 [1x] Information on how the treatment compares to existing options in terms of efficacy and safety.\n  \u2022 [1x] Long-term outcome data to assess the durability of the treatment effect.\n  \u2022 [1x] Details on the Phase 3 trial methodology, including sample size, endpoints, and comparator arms.\n  \u2022 [1x] Long-term efficacy and safety data beyond the 12-week point to evaluate durability of response.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E4_problem_framing: It highlights the real challenges I face in treating microcystic MLM, underscoring the need for new options.\n    \u2022 E5_mechanism: The mechanism aligns with my understanding of the disease, making the treatment's potential more credible.\n    \u2022 E6_efficacy: The lack of detail on the efficacy claim raises significant concerns about the robustness of the results.\n  Run 2:\n    \u2022 E5_mechanism: It aligns with my understanding of the disease and the novel approach is appealing, but the lack of comprehensive data raises concerns.\n    \u2022 E6_efficacy: The efficacy claim is significant, but it lacks context that would help me trust its validity.\n    \u2022 E4_problem_framing: It accurately reflects the challenges I face in practice, making the proposed treatment more relevant.\n  Run 3:\n    \u2022 E5_mechanism: The mechanism is aligned with the pathophysiology of MLM and indicates a targeted approach, which I find intellectually compelling.\n    \u2022 E4_problem_framing: It accurately reflects the treatment gaps I encounter in practice, enhancing my interest in the product.\n    \u2022 E6_efficacy: The impressive efficacy claim raises my interest, although I would still seek further details to validate it.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Providing more detailed data on the Phase 3 trial methodology and efficacy endpoints would enhance credibility and engagement.\n  Run 2: Including more detailed information about the trial design and context for the efficacy claims would enhance my confidence in this treatment.\n  Run 3: Including more robust data regarding the trial design and endpoints would significantly enhance the credibility of the efficacy claims."
+}

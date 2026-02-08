@@ -1,0 +1,234 @@
+{
+  "results": [
+    {
+      "first_impression": "This creative feels overly emotional and lacks the scientific rigor I need to consider prescribing LYMPHARA.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the image evokes warmth, it does not provide any scientific or clinical context regarding the treatment or the condition."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "non_trigger",
+          "intensity": 1,
+          "reasoning": "This identity claim has no relevance to my clinical decision-making; it is more about emotional framing than providing evidence."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 1,
+          "reasoning": "The focus on being a kid does not address any clinical aspects or benefits of the treatment."
+        },
+        {
+          "element_id": "E4_empathy_framing",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "This framing feels manipulative and oversimplifies the complexities of MLM; it doesn't reflect the realities I see in my clinical practice."
+        },
+        {
+          "element_id": "E5_treatment_info",
+          "reaction": "trigger",
+          "intensity": 5,
+          "reasoning": "The description of LYMPHARA as a topical treatment designed specifically for microcystic lymphatic malformation aligns with my interest in mechanisms of action."
+        },
+        {
+          "element_id": "E6_emotional_close",
+          "reaction": "skepticism_trigger",
+          "intensity": 3,
+          "reasoning": "While it aims to evoke emotional resonance, it detracts from the clinical evidence needed to understand the treatment's efficacy."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The call to action is standard; it lacks compelling data or reasons that would drive me to discuss this treatment with patients."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "trigger",
+          "intensity": 5,
+          "reasoning": "The fair balance statement provides crucial context for the treatment, acknowledging that it's not a cure and highlighting potential side effects."
+        }
+      ],
+      "missing_information": [
+        "Detailed mechanistic explanation of how LYMPHARA targets the PI3K/AKT/mTOR pathway.",
+        "Clinical trial data demonstrating efficacy and safety, including sample sizes and endpoints.",
+        "Comparative data showing how LYMPHARA performs against existing treatments like sirolimus."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 3,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E5_treatment_info",
+          "why": "This is the only element that speaks to the treatment\u2019s mechanism and potential benefits, which I find compelling."
+        },
+        {
+          "element_or_claim": "E4_empathy_framing",
+          "why": "This element raises my skepticism as it feels manipulative and doesn't accurately reflect my clinical experiences."
+        },
+        {
+          "element_or_claim": "E8_fair_balance",
+          "why": "While it provides necessary information, the overall lack of data diminishes its impact."
+        }
+      ],
+      "what_would_change": "Adding robust clinical trial data and a clear mechanistic explanation of how LYMPHARA works at the molecular level.",
+      "chain_of_thought": "My evaluation focused on the need for strong mechanistic and clinical data, which this creative lacks. While it attempts to connect emotionally, it doesn't provide the detailed scientific context necessary for me to feel confident in considering LYMPHARA for my patients.",
+      "_run_number": 1,
+      "_persona_label": "HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]",
+      "_creative_id": "creative_b"
+    },
+    {
+      "first_impression": "This creative feels overly emotional and lacks the scientific rigor I need to take it seriously as a physician.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the image aims to evoke warmth, it does not convey any meaningful medical information about the condition or treatment."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The statement feels like an emotional appeal rather than a factual description of the condition, which undermines my trust in the product."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "This subheading adds little beyond the emotional framing and does not provide any scientific context or mechanism of action."
+        },
+        {
+          "element_id": "E4_empathy_framing",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The emotional framing focuses on parent experiences without providing evidence of how LYMPHARA addresses the actual medical challenges associated with MLM."
+        },
+        {
+          "element_id": "E5_treatment_info",
+          "reaction": "trigger",
+          "intensity": 5,
+          "reasoning": "The mention that LYMPHARA targets the condition at its source aligns with my interest in mechanism-based treatments, but it lacks detailed mechanistic explanation."
+        },
+        {
+          "element_id": "E6_emotional_close",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "This statement reinforces emotional manipulation without providing any clinical data or real-world outcomes, which is frustrating."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The call to action is standard but lacks compelling reasoning to prompt me to discuss it with patients."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "trigger",
+          "intensity": 5,
+          "reasoning": "The fair balance section is necessary for compliance and provides useful information about the treatment's indication and side effects."
+        }
+      ],
+      "missing_information": [
+        "Detailed mechanism of action for LYMPHARA relative to MLM pathophysiology.",
+        "Clinical trial data or efficacy statistics that demonstrate how LYMPHARA works compared to existing treatments.",
+        "Information on safety data specific to long-term use in pediatric populations."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 3,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E5_treatment_info",
+          "why": "While it mentions targeting the condition at its source, it lacks specifics about how this mechanism operates, which is crucial for my prescribing decisions."
+        },
+        {
+          "element_or_claim": "E4_empathy_framing",
+          "why": "The emotional framing detracts from my trust in the product as it feels manipulative rather than informative."
+        }
+      ],
+      "what_would_change": "Providing a detailed explanation of how LYMPHARA works at the molecular level and presenting robust clinical trial data would significantly improve this creative for me.",
+      "chain_of_thought": "My evaluation process focused on the emotional tone of the creative, which I find distracting, as it does not align with my need for scientific evidence and detailed mechanistic understanding. The lack of substantial clinical data and the emphasis on emotional appeal further drive my skepticism about the product.",
+      "_run_number": 2,
+      "_persona_label": "HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]",
+      "_creative_id": "creative_b"
+    },
+    {
+      "first_impression": "This creative feels overly emotional and lacks the scientific rigor necessary for me to engage meaningfully with the product.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the image depicts a positive interaction, it fails to convey any relevant clinical information about MLM or the mechanism of action of LYMPHARA."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The claim that 'she's not defined by her diagnosis' is emotionally charged and distracts from the clinical realities of managing MLM, suggesting a superficial understanding of the condition."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The focus on being a kid is nice but does not address the clinical aspects or efficacy of the treatment, leaving me unmoved as a physician."
+        },
+        {
+          "element_id": "E4_empathy_framing",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "This framing seems manipulative; it emphasizes emotional struggles without providing essential scientific information about how LYMPHARA addresses those challenges."
+        },
+        {
+          "element_id": "E5_treatment_info",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "The description of LYMPHARA as a topical treatment targeting microcystic lymphatic malformation at its source is compelling, aligning with my interest in mechanisms of action."
+        },
+        {
+          "element_id": "E6_emotional_close",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "This emotional close feels manipulative, emphasizing the child's play while glossing over the complexities of treatment and disease management."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The CTA is standard and does not engage me as a physician; it lacks specificity about the clinical implications of LYMPHARA."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "The fair balance section is necessary and responsible, but it still falls short of providing comprehensive information on efficacy and safety data that are crucial for decision-making."
+        }
+      ],
+      "missing_information": [
+        "Detailed mechanism of action explaining how LYMPHARA interacts with the PI3K/AKT/mTOR pathway.",
+        "Specific clinical trial data supporting the efficacy and safety of LYMPHARA for microcystic lymphatic malformation.",
+        "Comparative outcomes versus existing treatments like sirolimus or sclerotherapy."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 2,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E5_treatment_info",
+          "why": "The treatment description is the only element that aligns with my interest in mechanisms of action, but it lacks depth."
+        },
+        {
+          "element_or_claim": "E4_empathy_framing",
+          "why": "This framing undermines the clinical realities of MLM and seems to manipulate emotions rather than provide useful information."
+        }
+      ],
+      "what_would_change": "Incorporate a clear, detailed explanation of the mechanism of action and robust clinical trial data to support the claims made about LYMPHARA.",
+      "chain_of_thought": "While the emotional appeal of the creative is clear, it lacks the clinical substance that would engage me as a physician. My expertise in MLM demands robust scientific evidence and a clear understanding of how new treatments work at a molecular level, which this creative fails to provide adequately.",
+      "_run_number": 3,
+      "_persona_label": "HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]",
+      "_creative_id": "creative_b"
+    }
+  ],
+  "report": "\n================================================================================\nPERSONA: HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]\nCREATIVE: Creative B \u2014 Emotional/Lifestyle Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=2.7, range=[2-3]\nOverall Reactions: {'skepticism': 3}\n\n--- FIRST IMPRESSIONS ---\nRun 1: This creative feels overly emotional and lacks the scientific rigor I need to consider prescribing LYMPHARA.\nRun 2: This creative feels overly emotional and lacks the scientific rigor I need to take it seriously as a physician.\nRun 3: This creative feels overly emotional and lacks the scientific rigor necessary for me to engage meaningfully with the product.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                               0%       100%         0%        +0       2.0\nE2_headline                            0%        33%        67%       -67       3.0\nE3_subhead                             0%       100%         0%        +0       1.7\nE4_empathy_framing                     0%         0%       100%      -100       4.0\nE5_treatment_info                    100%         0%         0%      +100       4.7\nE6_emotional_close                     0%         0%       100%      -100       3.7\nE7_cta                                 0%       100%         0%        +0       2.0\nE8_fair_balance                      100%         0%         0%      +100       4.7\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 While the image evokes warmth, it does not provide any scientific or clinical context regarding the treatment or the condition.\n  \u2022 While the image aims to evoke warmth, it does not convey any meaningful medical information about the condition or treatment.\n  \u2022 While the image depicts a positive interaction, it fails to convey any relevant clinical information about MLM or the mechanism of action of LYMPHARA.\n\nE2_headline:\n  \u2022 This identity claim has no relevance to my clinical decision-making; it is more about emotional framing than providing evidence.\n  \u2022 The statement feels like an emotional appeal rather than a factual description of the condition, which undermines my trust in the product.\n  \u2022 The claim that 'she's not defined by her diagnosis' is emotionally charged and distracts from the clinical realities of managing MLM, suggesting a superficial understanding of the condition.\n\nE3_subhead:\n  \u2022 The focus on being a kid does not address any clinical aspects or benefits of the treatment.\n  \u2022 This subheading adds little beyond the emotional framing and does not provide any scientific context or mechanism of action.\n  \u2022 The focus on being a kid is nice but does not address the clinical aspects or efficacy of the treatment, leaving me unmoved as a physician.\n\nE4_empathy_framing:\n  \u2022 This framing feels manipulative and oversimplifies the complexities of MLM; it doesn't reflect the realities I see in my clinical practice.\n  \u2022 The emotional framing focuses on parent experiences without providing evidence of how LYMPHARA addresses the actual medical challenges associated with MLM.\n  \u2022 This framing seems manipulative; it emphasizes emotional struggles without providing essential scientific information about how LYMPHARA addresses those challenges.\n\nE5_treatment_info:\n  \u2022 The description of LYMPHARA as a topical treatment designed specifically for microcystic lymphatic malformation aligns with my interest in mechanisms of action.\n  \u2022 The mention that LYMPHARA targets the condition at its source aligns with my interest in mechanism-based treatments, but it lacks detailed mechanistic explanation.\n  \u2022 The description of LYMPHARA as a topical treatment targeting microcystic lymphatic malformation at its source is compelling, aligning with my interest in mechanisms of action.\n\nE6_emotional_close:\n  \u2022 While it aims to evoke emotional resonance, it detracts from the clinical evidence needed to understand the treatment's efficacy.\n  \u2022 This statement reinforces emotional manipulation without providing any clinical data or real-world outcomes, which is frustrating.\n  \u2022 This emotional close feels manipulative, emphasizing the child's play while glossing over the complexities of treatment and disease management.\n\nE7_cta:\n  \u2022 The call to action is standard; it lacks compelling data or reasons that would drive me to discuss this treatment with patients.\n  \u2022 The call to action is standard but lacks compelling reasoning to prompt me to discuss it with patients.\n  \u2022 The CTA is standard and does not engage me as a physician; it lacks specificity about the clinical implications of LYMPHARA.\n\nE8_fair_balance:\n  \u2022 The fair balance statement provides crucial context for the treatment, acknowledging that it's not a cure and highlighting potential side effects.\n  \u2022 The fair balance section is necessary for compliance and provides useful information about the treatment's indication and side effects.\n  \u2022 The fair balance section is necessary and responsible, but it still falls short of providing comprehensive information on efficacy and safety data that are crucial for decision-making.\n\n--- MISSING INFORMATION ---\n  \u2022 [1x] Detailed mechanistic explanation of how LYMPHARA targets the PI3K/AKT/mTOR pathway.\n  \u2022 [1x] Clinical trial data demonstrating efficacy and safety, including sample sizes and endpoints.\n  \u2022 [1x] Comparative data showing how LYMPHARA performs against existing treatments like sirolimus.\n  \u2022 [1x] Detailed mechanism of action for LYMPHARA relative to MLM pathophysiology.\n  \u2022 [1x] Clinical trial data or efficacy statistics that demonstrate how LYMPHARA works compared to existing treatments.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E5_treatment_info: This is the only element that speaks to the treatment\u2019s mechanism and potential benefits, which I find compelling.\n    \u2022 E4_empathy_framing: This element raises my skepticism as it feels manipulative and doesn't accurately reflect my clinical experiences.\n    \u2022 E8_fair_balance: While it provides necessary information, the overall lack of data diminishes its impact.\n  Run 2:\n    \u2022 E5_treatment_info: While it mentions targeting the condition at its source, it lacks specifics about how this mechanism operates, which is crucial for my prescribing decisions.\n    \u2022 E4_empathy_framing: The emotional framing detracts from my trust in the product as it feels manipulative rather than informative.\n  Run 3:\n    \u2022 E5_treatment_info: The treatment description is the only element that aligns with my interest in mechanisms of action, but it lacks depth.\n    \u2022 E4_empathy_framing: This framing undermines the clinical realities of MLM and seems to manipulate emotions rather than provide useful information.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Adding robust clinical trial data and a clear mechanistic explanation of how LYMPHARA works at the molecular level.\n  Run 2: Providing a detailed explanation of how LYMPHARA works at the molecular level and presenting robust clinical trial data would significantly improve this creative for me.\n  Run 3: Incorporate a clear, detailed explanation of the mechanism of action and robust clinical trial data to support the claims made about LYMPHARA."
+}

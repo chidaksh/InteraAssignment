@@ -1,0 +1,238 @@
+{
+  "results": [
+    {
+      "first_impression": "I feel unsettled and defensive seeing a clinical image of my child's condition presented so starkly without any emotional connection or context.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "The clinical photograph feels cold and detached, reducing my child to a specimen rather than acknowledging her as a person with feelings, which makes me uncomfortable and skeptical about the product's overall approach."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "non_trigger",
+          "intensity": 3,
+          "reasoning": "While the claim is clear, it doesn't resonate with me emotionally; without personal connection or warmth, it feels like just another marketing statement."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The phrase 'targeted relief' sounds good, but it lacks any context about how it relates to my child's experience; it feels vague and unsubstantiated."
+        },
+        {
+          "element_id": "E4_problem_framing",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "This statement acknowledges the limitations of current treatments, which resonates with my experience of dissatisfaction with oral sirolimus, making me more interested in alternatives."
+        },
+        {
+          "element_id": "E5_mechanism",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The mention of 'PI3K/mTOR inhibition' is too technical for me; I need this explained in simpler terms, and the complexity raises doubts about whether it would actually work for my child."
+        },
+        {
+          "element_id": "E6_efficacy",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "While 73% sounds impressive, I immediately think about the 27% who didn't improve; I want to know more about the specifics of the study and whether it applies to children like mine."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The CTA feels generic and uninspiring; it doesn't encourage me to take action because it lacks a personal touch or urgency."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "trigger",
+          "intensity": 4,
+          "reasoning": "While I appreciate the transparency about side effects, the mention of 'application site reactions' feels too minimal; I need a full understanding of what to expect before considering this."
+        }
+      ],
+      "missing_information": [
+        "More relatable patient stories or testimonials that reflect the experience of using LYMPHARA.",
+        "A clearer explanation of how this treatment compares to oral sirolimus in terms of effectiveness and side effects.",
+        "More details on the safety monitoring and support available for patients using this treatment."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 2,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E4_problem_framing",
+          "why": "It directly acknowledges the shortcomings of current treatments, which resonates with my own dissatisfaction."
+        },
+        {
+          "element_or_claim": "E5_mechanism",
+          "why": "The technical language pushes me away, as it feels like the product is not designed with patients like my child in mind."
+        },
+        {
+          "element_or_claim": "E6_efficacy",
+          "why": "The statistic raises concerns about the non-responders, which makes me question the treatment's reliability."
+        }
+      ],
+      "what_would_change": "Incorporate patient testimonials or relatable stories to humanize the treatment and connect with caregivers emotionally.",
+      "chain_of_thought": "Overall, the creative feels too clinical and detached, making me skeptical about the product's relevance and safety for my child. I need more emotional engagement and clearer, simpler explanations to feel reassured about considering a new treatment.",
+      "_run_number": 1,
+      "_persona_label": "PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]",
+      "_creative_id": "creative_a"
+    },
+    {
+      "first_impression": "I feel uneasy and disconnected because this creative feels too clinical and lacks the emotional connection I seek as a caregiver.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The clinical photo feels too detached, reducing my child to a specimen rather than acknowledging her as a person, which is deeply unsettling."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the claim is straightforward, it doesn't speak to my immediate concerns or needs as a caregiver; it's just a statement."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The phrase 'targeted relief' is vague and doesn\u2019t provide reassurance about safety or how it will help my child specifically."
+        },
+        {
+          "element_id": "E4_problem_framing",
+          "reaction": "trigger",
+          "intensity": 3,
+          "reasoning": "Acknowledging the shortcomings of current treatments resonates with my experiences, but it still feels like a clinical checklist."
+        },
+        {
+          "element_id": "E5_mechanism",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "The technical language about PI3K/mTOR inhibition is confusing and doesn\u2019t help me understand how this treatment would be different or safer for my child."
+        },
+        {
+          "element_id": "E6_efficacy",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "While the percentage sounds promising, I need to know more about the actual patient experiences and what 'meaningful improvement' looks like."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The CTA is standard and doesn\u2019t compel me to act, especially without a strong emotional appeal or reassurance."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "trigger",
+          "intensity": 3,
+          "reasoning": "While I appreciate the mention of side effects, it feels minimal and doesn't alleviate my anxiety about safety in the context of my child's care."
+        }
+      ],
+      "missing_information": [
+        "More clarity on how this treatment compares to sirolimus and other options I\u2019ve encountered.",
+        "Specific patient testimonials or detailed experiences to understand the treatment's real-world implications.",
+        "Reassurance about safety and monitoring, especially given the potential side effects."
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 3,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E5_mechanism",
+          "why": "The technical language and lack of clarity made me doubt the treatment's safety and applicability for my child."
+        },
+        {
+          "element_or_claim": "E6_efficacy",
+          "why": "The efficacy claim felt empty without context, making me question the reliability and relevance of the results."
+        }
+      ],
+      "what_would_change": "Simplifying the language to be more accessible and relatable while providing real-life examples of patient experiences would improve this creative significantly for me.",
+      "chain_of_thought": "I felt a strong disconnect due to the clinical tone and technical details that didn\u2019t resonate with my experience as a caregiver. Each element triggered skepticism, especially those that lacked emotional connection or clarity about safety and efficacy. I need reassurance and relatable information to feel confident about a new treatment option.",
+      "_run_number": 2,
+      "_persona_label": "PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]",
+      "_creative_id": "creative_a"
+    },
+    {
+      "first_impression": "This feels cold and clinical, almost like it's treating my child as a case study rather than a person, which is unsettling.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The clinical photograph of my child's condition feels too detached and lacks any human connection, making me question the empathy behind this treatment."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While it states the treatment is designed for MLM, it doesn't offer anything personally relevant or reassuring about how it will specifically help my child's situation."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The subhead is vague and doesn't provide any meaningful insight into how it will make a difference compared to what we are currently doing."
+        },
+        {
+          "element_id": "E4_problem_framing",
+          "reaction": "trigger",
+          "intensity": 3,
+          "reasoning": "Acknowledging the shortcomings of current treatments resonates with my experiences, but it doesn't offer a solid solution that I can trust."
+        },
+        {
+          "element_id": "E5_mechanism",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The technical language around PI3K/mTOR feels overwhelming and doesn't clarify what it truly means for my child's treatment."
+        },
+        {
+          "element_id": "E6_efficacy",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "While the 73% efficacy claim sounds impressive, I want to know how those patients were selected and what that improvement looks like practically."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The call to action is generic and feels disconnected from the emotional stakes of making a treatment decision for my child."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "trigger",
+          "intensity": 3,
+          "reasoning": "The mention of common side effects is important, but it feels like an afterthought instead of an integral part of the conversation."
+        }
+      ],
+      "missing_information": [
+        "What specific side effects have other children experienced?",
+        "How does this new treatment compare to oral sirolimus in terms of long-term outcomes?",
+        "What additional support or resources are available for caregivers considering this treatment?"
+      ],
+      "overall_reaction": "skepticism",
+      "action_likelihood": 3,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E4_problem_framing",
+          "why": "It acknowledges the struggles with current treatments, which I can relate to, but it lacks a solid alternative."
+        },
+        {
+          "element_or_claim": "E5_mechanism",
+          "why": "The technical language makes me feel excluded and uncertain about how this gel will actually help."
+        },
+        {
+          "element_or_claim": "E6_efficacy",
+          "why": "The efficacy claim is vague, and without clear context, it raises more questions than it answers about practical application."
+        }
+      ],
+      "what_would_change": "Simplify the language and include personal stories or testimonials from other parents to create a more relatable and reassuring narrative.",
+      "chain_of_thought": "Overall, this creative feels too clinical and detached from the emotional realities of treating a child with MLM. The lack of personal connection and clear, relatable information makes me skeptical rather than hopeful about this new treatment.",
+      "_run_number": 3,
+      "_persona_label": "PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]",
+      "_creative_id": "creative_a"
+    }
+  ],
+  "report": "\n================================================================================\nPERSONA: PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]\nCREATIVE: Creative A \u2014 Clinical/Medical Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=2.7, range=[2-3]\nOverall Reactions: {'skepticism': 3}\n\n--- FIRST IMPRESSIONS ---\nRun 1: I feel unsettled and defensive seeing a clinical image of my child's condition presented so starkly without any emotional connection or context.\nRun 2: I feel uneasy and disconnected because this creative feels too clinical and lacks the emotional connection I seek as a caregiver.\nRun 3: This feels cold and clinical, almost like it's treating my child as a case study rather than a person, which is unsettling.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                               0%         0%       100%      -100       4.3\nE2_headline                            0%       100%         0%        +0       2.3\nE3_subhead                             0%       100%         0%        +0       2.0\nE4_problem_framing                   100%         0%         0%      +100       3.3\nE5_mechanism                           0%         0%       100%      -100       4.3\nE6_efficacy                            0%         0%       100%      -100       4.7\nE7_cta                                 0%       100%         0%        +0       2.0\nE8_fair_balance                      100%         0%         0%      +100       3.3\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 The clinical photograph feels cold and detached, reducing my child to a specimen rather than acknowledging her as a person with feelings, which makes me uncomfortable and skeptical about the product's overall approach.\n  \u2022 The clinical photo feels too detached, reducing my child to a specimen rather than acknowledging her as a person, which is deeply unsettling.\n  \u2022 The clinical photograph of my child's condition feels too detached and lacks any human connection, making me question the empathy behind this treatment.\n\nE2_headline:\n  \u2022 While the claim is clear, it doesn't resonate with me emotionally; without personal connection or warmth, it feels like just another marketing statement.\n  \u2022 While the claim is straightforward, it doesn't speak to my immediate concerns or needs as a caregiver; it's just a statement.\n  \u2022 While it states the treatment is designed for MLM, it doesn't offer anything personally relevant or reassuring about how it will specifically help my child's situation.\n\nE3_subhead:\n  \u2022 The phrase 'targeted relief' sounds good, but it lacks any context about how it relates to my child's experience; it feels vague and unsubstantiated.\n  \u2022 The phrase 'targeted relief' is vague and doesn\u2019t provide reassurance about safety or how it will help my child specifically.\n  \u2022 The subhead is vague and doesn't provide any meaningful insight into how it will make a difference compared to what we are currently doing.\n\nE4_problem_framing:\n  \u2022 This statement acknowledges the limitations of current treatments, which resonates with my experience of dissatisfaction with oral sirolimus, making me more interested in alternatives.\n  \u2022 Acknowledging the shortcomings of current treatments resonates with my experiences, but it still feels like a clinical checklist.\n  \u2022 Acknowledging the shortcomings of current treatments resonates with my experiences, but it doesn't offer a solid solution that I can trust.\n\nE5_mechanism:\n  \u2022 The mention of 'PI3K/mTOR inhibition' is too technical for me; I need this explained in simpler terms, and the complexity raises doubts about whether it would actually work for my child.\n  \u2022 The technical language about PI3K/mTOR inhibition is confusing and doesn\u2019t help me understand how this treatment would be different or safer for my child.\n  \u2022 The technical language around PI3K/mTOR feels overwhelming and doesn't clarify what it truly means for my child's treatment.\n\nE6_efficacy:\n  \u2022 While 73% sounds impressive, I immediately think about the 27% who didn't improve; I want to know more about the specifics of the study and whether it applies to children like mine.\n  \u2022 While the percentage sounds promising, I need to know more about the actual patient experiences and what 'meaningful improvement' looks like.\n  \u2022 While the 73% efficacy claim sounds impressive, I want to know how those patients were selected and what that improvement looks like practically.\n\nE7_cta:\n  \u2022 The CTA feels generic and uninspiring; it doesn't encourage me to take action because it lacks a personal touch or urgency.\n  \u2022 The CTA is standard and doesn\u2019t compel me to act, especially without a strong emotional appeal or reassurance.\n  \u2022 The call to action is generic and feels disconnected from the emotional stakes of making a treatment decision for my child.\n\nE8_fair_balance:\n  \u2022 While I appreciate the transparency about side effects, the mention of 'application site reactions' feels too minimal; I need a full understanding of what to expect before considering this.\n  \u2022 While I appreciate the mention of side effects, it feels minimal and doesn't alleviate my anxiety about safety in the context of my child's care.\n  \u2022 The mention of common side effects is important, but it feels like an afterthought instead of an integral part of the conversation.\n\n--- MISSING INFORMATION ---\n  \u2022 [1x] More relatable patient stories or testimonials that reflect the experience of using LYMPHARA.\n  \u2022 [1x] A clearer explanation of how this treatment compares to oral sirolimus in terms of effectiveness and side effects.\n  \u2022 [1x] More details on the safety monitoring and support available for patients using this treatment.\n  \u2022 [1x] More clarity on how this treatment compares to sirolimus and other options I\u2019ve encountered.\n  \u2022 [1x] Specific patient testimonials or detailed experiences to understand the treatment's real-world implications.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E4_problem_framing: It directly acknowledges the shortcomings of current treatments, which resonates with my own dissatisfaction.\n    \u2022 E5_mechanism: The technical language pushes me away, as it feels like the product is not designed with patients like my child in mind.\n    \u2022 E6_efficacy: The statistic raises concerns about the non-responders, which makes me question the treatment's reliability.\n  Run 2:\n    \u2022 E5_mechanism: The technical language and lack of clarity made me doubt the treatment's safety and applicability for my child.\n    \u2022 E6_efficacy: The efficacy claim felt empty without context, making me question the reliability and relevance of the results.\n  Run 3:\n    \u2022 E4_problem_framing: It acknowledges the struggles with current treatments, which I can relate to, but it lacks a solid alternative.\n    \u2022 E5_mechanism: The technical language makes me feel excluded and uncertain about how this gel will actually help.\n    \u2022 E6_efficacy: The efficacy claim is vague, and without clear context, it raises more questions than it answers about practical application.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Incorporate patient testimonials or relatable stories to humanize the treatment and connect with caregivers emotionally.\n  Run 2: Simplifying the language to be more accessible and relatable while providing real-life examples of patient experiences would improve this creative significantly for me.\n  Run 3: Simplify the language and include personal stories or testimonials from other parents to create a more relatable and reassuring narrative."
+}

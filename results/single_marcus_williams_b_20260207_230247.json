@@ -1,0 +1,234 @@
+{
+  "results": [
+    {
+      "first_impression": "This creative feels patronizing and irrelevant to my experience as someone who has endured countless failed treatments and is now merely managing my condition.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The image of a happy child at play feels like a forced idealization that ignores the harsh realities of living with MLM; it doesn't resonate with my lived experience."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "skepticism_trigger",
+          "intensity": 3,
+          "reasoning": "While the claim may sound empowering, it feels like an oversimplification of a complex and painful reality I've faced for years."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The focus on being a kid is emotionally charged but dismisses the burdens I've carried; it feels disconnected from the reality of managing a chronic condition."
+        },
+        {
+          "element_id": "E4_empathy_framing",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The framing attempts to show empathy, but it doesn't acknowledge the depth of my struggles; it feels superficial."
+        },
+        {
+          "element_id": "E5_treatment_info",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "The description sounds promising, but without robust evidence or a clear explanation of how this treatment differs from what I've tried, I can't take it seriously."
+        },
+        {
+          "element_id": "E6_emotional_close",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "The statement about worrying less about flares feels like a cruel joke given my history of unfulfilled hopes and ongoing pain."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "skepticism_trigger",
+          "intensity": 3,
+          "reasoning": "The call to action feels disingenuous; it misses the critical need for thorough evidence and fails to respect my skepticism."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "While the fair balance is necessary, it is vague and doesn\u2019t provide real reassurance about the treatment's efficacy or safety."
+        }
+      ],
+      "missing_information": [
+        "Specific clinical trial data supporting the efficacy of LYMPHARA for adults.",
+        "Detailed information on the mechanism of action and how it differs from previous treatments.",
+        "Real-world patient experiences and outcomes to contextualize individual results."
+      ],
+      "overall_reaction": "rejection",
+      "action_likelihood": 1,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E5_treatment_info",
+          "why": "The lack of specific evidence makes me distrustful, especially after experiencing many treatments that failed."
+        },
+        {
+          "element_or_claim": "E6_emotional_close",
+          "why": "The emotional framing feels manipulative and disregards my lived pain; it evokes resentment rather than hope."
+        }
+      ],
+      "what_would_change": "Provide clear, evidence-based information on how LYMPHARA is fundamentally different from the treatments that have failed me.",
+      "chain_of_thought": "This creative fails to resonate on multiple levels; it presents an overly optimistic view that disregards my extensive history with MLM, and the treatment claims lack credible evidence, leaving me feeling invalidated rather than hopeful.",
+      "_run_number": 1,
+      "_persona_label": "PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]",
+      "_creative_id": "creative_b"
+    },
+    {
+      "first_impression": "This creative feels manipulative and dismissive of my extensive treatment journey and the emotional toll that comes with it.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The image of a happy mother and daughter climbing at a playground feels unrealistic and minimizes the serious nature of MLM; it doesn't reflect the struggles I've faced."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "skepticism_trigger",
+          "intensity": 3,
+          "reasoning": "While the phrase 'She's not defined by her diagnosis' sounds empowering, it feels disingenuous because it dismisses the reality that the condition significantly impacts daily life."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The message about focusing on being a kid is overly simplistic and fails to acknowledge the complexity of living with MLM."
+        },
+        {
+          "element_id": "E4_empathy_framing",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "This framing attempts to evoke sympathy but instead feels like a shallow emotional appeal that doesn't respect my years of experience managing this condition."
+        },
+        {
+          "element_id": "E5_treatment_info",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The claim about LYMPHARA targeting the condition sounds promising, but I've seen many treatments with similar claims that ultimately failed; I need hard evidence, not marketing language."
+        },
+        {
+          "element_id": "E6_emotional_close",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "The emotional close trivializes the reality of living with a chronic condition, implying that a treatment can eliminate my worries, which is not a promise that holds weight after numerous disappointments."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The CTA feels generic and doesn't provide any compelling reason for me to seek out LYMPHARA; it lacks specificity that would speak to my experience."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "non_trigger",
+          "intensity": 3,
+          "reasoning": "While I appreciate the inclusion of fair balance, it feels insufficient without a deeper exploration of the treatment's efficacy and safety data."
+        }
+      ],
+      "missing_information": [
+        "Specific clinical trial data and patient outcomes that demonstrate effectiveness over time.",
+        "Detailed information on side effects and how they compare to other treatments I've tried.",
+        "An acknowledgment of the limitations of the treatment and realistic expectations for what it can achieve."
+      ],
+      "overall_reaction": "rejection",
+      "action_likelihood": 1,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E4_empathy_framing",
+          "why": "This element felt like a shallow emotional appeal that fails to respect my years of struggle with MLM."
+        },
+        {
+          "element_or_claim": "E5_treatment_info",
+          "why": "The vague claims about targeting the condition do not inspire confidence given my extensive experience with unsuccessful treatments."
+        },
+        {
+          "element_or_claim": "E6_emotional_close",
+          "why": "This trivializes my daily reality and makes me feel insulted \u2014 it implies that a treatment could eliminate my worries when nothing has so far."
+        }
+      ],
+      "what_would_change": "Include concrete evidence and realistic expectations about how LYMPHARA differs from previous treatments I've tried, focusing on data rather than emotional appeals.",
+      "chain_of_thought": "I approached this creative with skepticism due to my treatment-exhausted state. Each element triggered a sense of frustration or dismissal, as it felt more focused on evoking emotions than providing the substantive information I need. The lack of clinical data and the oversimplification of my reality compounded my rejection of the message.",
+      "_run_number": 2,
+      "_persona_label": "PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]",
+      "_creative_id": "creative_b"
+    },
+    {
+      "first_impression": "This feels manipulative and dismissive of the reality I've faced with my condition.",
+      "element_reactions": [
+        {
+          "element_id": "E1_image",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "The warm, carefree imagery feels disconnected from my experience and seems to gloss over the daily struggles of living with MLM."
+        },
+        {
+          "element_id": "E2_headline",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "While the message is about identity, it feels like a superficial claim that ignores the profound impact this condition has had on my life."
+        },
+        {
+          "element_id": "E3_subhead",
+          "reaction": "skepticism_trigger",
+          "intensity": 4,
+          "reasoning": "This framing trivializes the complexity of living with MLM and suggests that the treatment can magically restore childhood innocence without addressing the reality."
+        },
+        {
+          "element_id": "E4_empathy_framing",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The attempt at empathy feels generic and fails to acknowledge the depth of emotional suffering and the history of failed treatments."
+        },
+        {
+          "element_id": "E5_treatment_info",
+          "reaction": "non_trigger",
+          "intensity": 3,
+          "reasoning": "While it provides some information about the treatment, it lacks concrete evidence or details about its effectiveness compared to what I've already tried."
+        },
+        {
+          "element_id": "E6_emotional_close",
+          "reaction": "skepticism_trigger",
+          "intensity": 5,
+          "reasoning": "This emotional appeal is insulting; it oversimplifies my reality and makes it seem like the treatment will solve all my worries, which is unrealistic."
+        },
+        {
+          "element_id": "E7_cta",
+          "reaction": "non_trigger",
+          "intensity": 2,
+          "reasoning": "The CTA doesn't feel compelling since I\u2019ve been through this before and am not actively seeking new treatments anymore."
+        },
+        {
+          "element_id": "E8_fair_balance",
+          "reaction": "non_trigger",
+          "intensity": 3,
+          "reasoning": "The fair balance statement is standard but doesn't provide any substantial reassurance about the treatment's efficacy or side effects."
+        }
+      ],
+      "missing_information": [
+        "Specific evidence or data supporting the efficacy of LYMPHARA compared to existing treatments.",
+        "Details on how this treatment addresses the unique challenges of MLM that other treatments have failed to resolve.",
+        "Information on the long-term effects and safety profile, especially considering my history with treatments."
+      ],
+      "overall_reaction": "rejection",
+      "action_likelihood": 1,
+      "reaction_drivers": [
+        {
+          "element_or_claim": "E2_headline",
+          "why": "It feels patronizing to claim that I won't be defined by my diagnosis when my life has revolved around it."
+        },
+        {
+          "element_or_claim": "E6_emotional_close",
+          "why": "The emotional framing does not resonate with my lived experience; it feels disingenuous given my history."
+        }
+      ],
+      "what_would_change": "Include detailed evidence and a clear, mechanistic explanation of how LYMPHARA differs from previous treatments that have failed me.",
+      "chain_of_thought": "I approached this creative with skepticism, influenced by my extensive history with treatments that have all fallen short. The imagery and emotional appeals felt manipulative, rather than relatable to my reality. I sought substantive proof and specificity, which was glaringly absent.",
+      "_run_number": 3,
+      "_persona_label": "PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]",
+      "_creative_id": "creative_b"
+    }
+  ],
+  "report": "\n================================================================================\nPERSONA: PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]\nCREATIVE: Creative B \u2014 Emotional/Lifestyle Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=1.0, range=[1-1]\nOverall Reactions: {'rejection': 3}\n\n--- FIRST IMPRESSIONS ---\nRun 1: This creative feels patronizing and irrelevant to my experience as someone who has endured countless failed treatments and is now merely managing my condition.\nRun 2: This creative feels manipulative and dismissive of my extensive treatment journey and the emotional toll that comes with it.\nRun 3: This feels manipulative and dismissive of the reality I've faced with my condition.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                               0%         0%       100%      -100       4.0\nE2_headline                            0%         0%       100%      -100       3.7\nE3_subhead                             0%        33%        67%       -67       3.3\nE4_empathy_framing                     0%        67%        33%       -33       3.0\nE5_treatment_info                      0%        33%        67%       -67       4.0\nE6_emotional_close                     0%         0%       100%      -100       5.0\nE7_cta                                 0%        67%        33%       -33       2.3\nE8_fair_balance                        0%       100%         0%        +0       2.7\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 The image of a happy child at play feels like a forced idealization that ignores the harsh realities of living with MLM; it doesn't resonate with my lived experience.\n  \u2022 The image of a happy mother and daughter climbing at a playground feels unrealistic and minimizes the serious nature of MLM; it doesn't reflect the struggles I've faced.\n  \u2022 The warm, carefree imagery feels disconnected from my experience and seems to gloss over the daily struggles of living with MLM.\n\nE2_headline:\n  \u2022 While the claim may sound empowering, it feels like an oversimplification of a complex and painful reality I've faced for years.\n  \u2022 While the phrase 'She's not defined by her diagnosis' sounds empowering, it feels disingenuous because it dismisses the reality that the condition significantly impacts daily life.\n  \u2022 While the message is about identity, it feels like a superficial claim that ignores the profound impact this condition has had on my life.\n\nE3_subhead:\n  \u2022 The focus on being a kid is emotionally charged but dismisses the burdens I've carried; it feels disconnected from the reality of managing a chronic condition.\n  \u2022 The message about focusing on being a kid is overly simplistic and fails to acknowledge the complexity of living with MLM.\n  \u2022 This framing trivializes the complexity of living with MLM and suggests that the treatment can magically restore childhood innocence without addressing the reality.\n\nE4_empathy_framing:\n  \u2022 The framing attempts to show empathy, but it doesn't acknowledge the depth of my struggles; it feels superficial.\n  \u2022 This framing attempts to evoke sympathy but instead feels like a shallow emotional appeal that doesn't respect my years of experience managing this condition.\n  \u2022 The attempt at empathy feels generic and fails to acknowledge the depth of emotional suffering and the history of failed treatments.\n\nE5_treatment_info:\n  \u2022 The description sounds promising, but without robust evidence or a clear explanation of how this treatment differs from what I've tried, I can't take it seriously.\n  \u2022 The claim about LYMPHARA targeting the condition sounds promising, but I've seen many treatments with similar claims that ultimately failed; I need hard evidence, not marketing language.\n  \u2022 While it provides some information about the treatment, it lacks concrete evidence or details about its effectiveness compared to what I've already tried.\n\nE6_emotional_close:\n  \u2022 The statement about worrying less about flares feels like a cruel joke given my history of unfulfilled hopes and ongoing pain.\n  \u2022 The emotional close trivializes the reality of living with a chronic condition, implying that a treatment can eliminate my worries, which is not a promise that holds weight after numerous disappointments.\n  \u2022 This emotional appeal is insulting; it oversimplifies my reality and makes it seem like the treatment will solve all my worries, which is unrealistic.\n\nE7_cta:\n  \u2022 The call to action feels disingenuous; it misses the critical need for thorough evidence and fails to respect my skepticism.\n  \u2022 The CTA feels generic and doesn't provide any compelling reason for me to seek out LYMPHARA; it lacks specificity that would speak to my experience.\n  \u2022 The CTA doesn't feel compelling since I\u2019ve been through this before and am not actively seeking new treatments anymore.\n\nE8_fair_balance:\n  \u2022 While the fair balance is necessary, it is vague and doesn\u2019t provide real reassurance about the treatment's efficacy or safety.\n  \u2022 While I appreciate the inclusion of fair balance, it feels insufficient without a deeper exploration of the treatment's efficacy and safety data.\n  \u2022 The fair balance statement is standard but doesn't provide any substantial reassurance about the treatment's efficacy or side effects.\n\n--- MISSING INFORMATION ---\n  \u2022 [1x] Specific clinical trial data supporting the efficacy of LYMPHARA for adults.\n  \u2022 [1x] Detailed information on the mechanism of action and how it differs from previous treatments.\n  \u2022 [1x] Real-world patient experiences and outcomes to contextualize individual results.\n  \u2022 [1x] Specific clinical trial data and patient outcomes that demonstrate effectiveness over time.\n  \u2022 [1x] Detailed information on side effects and how they compare to other treatments I've tried.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E5_treatment_info: The lack of specific evidence makes me distrustful, especially after experiencing many treatments that failed.\n    \u2022 E6_emotional_close: The emotional framing feels manipulative and disregards my lived pain; it evokes resentment rather than hope.\n  Run 2:\n    \u2022 E4_empathy_framing: This element felt like a shallow emotional appeal that fails to respect my years of struggle with MLM.\n    \u2022 E5_treatment_info: The vague claims about targeting the condition do not inspire confidence given my extensive experience with unsuccessful treatments.\n    \u2022 E6_emotional_close: This trivializes my daily reality and makes me feel insulted \u2014 it implies that a treatment could eliminate my worries when nothing has so far.\n  Run 3:\n    \u2022 E2_headline: It feels patronizing to claim that I won't be defined by my diagnosis when my life has revolved around it.\n    \u2022 E6_emotional_close: The emotional framing does not resonate with my lived experience; it feels disingenuous given my history.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Provide clear, evidence-based information on how LYMPHARA is fundamentally different from the treatments that have failed me.\n  Run 2: Include concrete evidence and realistic expectations about how LYMPHARA differs from previous treatments I've tried, focusing on data rather than emotional appeals.\n  Run 3: Include detailed evidence and a clear, mechanistic explanation of how LYMPHARA differs from previous treatments that have failed me."
+}

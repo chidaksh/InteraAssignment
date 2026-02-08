@@ -1,0 +1,1886 @@
+{
+  "results": {
+    "dr_okonkwo__a": [
+      {
+        "first_impression": "I feel a mix of skepticism and caution, as the clinical focus lacks necessary real-world evidence and long-term safety data.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the clinical photograph effectively shows the condition, it feels detached and lacks a human connection, which does not engage me."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "trigger",
+            "intensity": 3,
+            "reasoning": "The claim of being the first topical treatment for microcystic lymphatic malformation is compelling, but it needs more context regarding its efficacy."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The subhead is vague and does not provide specific insights into how the treatment addresses the needs of patients."
+          },
+          {
+            "element_id": "E4_problem_framing",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The acknowledgment of gaps in existing treatments for microcystic lymphatic malformation resonates with my clinical experience and understanding of the disease."
+          },
+          {
+            "element_id": "E5_mechanism",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The mention of targeted PI3K/mTOR inhibition is relevant and aligns with my knowledge of the disease's pathophysiology, which is encouraging."
+          },
+          {
+            "element_id": "E6_efficacy",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "While 73% improvement sounds promising, the lack of details about trial design, duration, and long-term outcomes raises significant concerns."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The call to action is standard and does not provide any compelling reason to pursue further discussion about this treatment."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The inclusion of common side effects demonstrates an understanding of the importance of safety information, which I appreciate."
+          }
+        ],
+        "missing_information": [
+          "Long-term safety data and durability of response beyond 12 weeks.",
+          "Post-marketing experience reports from trusted physicians.",
+          "Real-world evidence studies validating the trial results."
+        ],
+        "overall_reaction": "skepticism",
+        "action_likelihood": 3,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E4_problem_framing",
+            "why": "It directly addresses the real treatment challenges in microcystic lymphatic malformation, which is essential for me."
+          },
+          {
+            "element_or_claim": "E5_mechanism",
+            "why": "The mechanism aligns with my understanding of the disease and is scientifically relevant."
+          },
+          {
+            "element_or_claim": "E6_efficacy",
+            "why": "The efficacy claim, while enticing, is undermined by the lack of details about the trial context and follow-up."
+          }
+        ],
+        "what_would_change": "Incorporating more robust long-term safety and effectiveness data, as well as real-world evidence, would greatly enhance my confidence in this treatment.",
+        "chain_of_thought": "I evaluated each element based on how well it aligns with my clinical experience and needs for evidence. While some elements engaged my interest, the overall lack of long-term data and real-world applicability led to a skeptical reaction.",
+        "_run_number": 1,
+        "_persona_label": "HCP[evidence_gate=Real-World-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Pragmatist, emotional_orientation=Evidence-Only, professional_incentive=Clinically-Driven]",
+        "_creative_id": "creative_a"
+      },
+      {
+        "first_impression": "I appreciate the clinical approach, but I have several concerns about the evidence and claims presented.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the clinical photograph is well-taken and informative, it does not provide any new insights or context beyond what I already know about microcystic lymphatic malformations."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "trigger",
+            "intensity": 3,
+            "reasoning": "The claim of being the first topical treatment for microcystic lymphatic malformation catches my attention, but I need more details to assess its true value."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The subhead indicates targeted relief, but it lacks specific information about how this translates to clinical outcomes."
+          },
+          {
+            "element_id": "E4_problem_framing",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "This element effectively outlines existing treatment gaps, which resonates with my understanding of the challenges in managing microcystic MLM."
+          },
+          {
+            "element_id": "E5_mechanism",
+            "reaction": "trigger",
+            "intensity": 5,
+            "reasoning": "The explanation of targeted PI3K/mTOR inhibition aligns with my knowledge of the disease's pathophysiology and is intellectually compelling."
+          },
+          {
+            "element_id": "E6_efficacy",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "While 73% improvement in Phase 3 trials sounds promising, I am concerned about the lack of long-term data and real-world evidence to support these claims."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The CTA is standard and does not particularly motivate me to seek more information without additional supportive evidence."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "trigger",
+            "intensity": 3,
+            "reasoning": "The fair balance text is necessary and provides essential information about side effects, which I appreciate."
+          }
+        ],
+        "missing_information": [
+          "Long-term safety and efficacy data beyond 12 weeks of the Phase 3 trial.",
+          "Real-world evidence studies demonstrating the treatment's effectiveness in everyday clinical practice.",
+          "Guideline recommendations or formulary inclusion status to assess the treatment's acceptance in the medical community."
+        ],
+        "overall_reaction": "skepticism",
+        "action_likelihood": 3,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E5_mechanism",
+            "why": "It aligns well with my understanding of MLM and highlights a novel approach to treatment."
+          },
+          {
+            "element_or_claim": "E6_efficacy",
+            "why": "The lack of long-term data raises significant concerns about the sustainability of the reported outcomes."
+          },
+          {
+            "element_or_claim": "E4_problem_framing",
+            "why": "It effectively addresses the real challenges I face in treating this condition, reinforcing my interest yet highlighting the need for better solutions."
+          }
+        ],
+        "what_would_change": "Providing data on long-term safety and efficacy, as well as real-world evidence supporting the clinical claims would significantly improve this creative for me.",
+        "chain_of_thought": "Overall, while some elements of the creative resonate with my clinical knowledge and the challenges in treating microcystic MLM, the skepticism around the efficacy claims due to lack of long-term evidence outweighs the positive aspects, leading to a cautious stance.",
+        "_run_number": 2,
+        "_persona_label": "HCP[evidence_gate=Real-World-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Pragmatist, emotional_orientation=Evidence-Only, professional_incentive=Clinically-Driven]",
+        "_creative_id": "creative_a"
+      },
+      {
+        "first_impression": "I am skeptical of this creative, as it raises concerns about real-world applicability and long-term efficacy.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the clinical photograph accurately depicts the condition, it lacks context and human connection, making it less impactful."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "trigger",
+            "intensity": 3,
+            "reasoning": "The claim of being the first topical treatment for microcystic lymphatic malformation is intriguing and suggests innovation."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The subhead is generic and doesn't provide specific information that would influence my prescribing decision."
+          },
+          {
+            "element_id": "E4_problem_framing",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "This accurately addresses the gaps in current treatment options for microcystic lymphatic malformation, resonating with my clinical experience."
+          },
+          {
+            "element_id": "E5_mechanism",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The mention of PI3K/mTOR inhibition is crucial and aligns with my understanding of the disease's pathophysiology, making it compelling."
+          },
+          {
+            "element_id": "E6_efficacy",
+            "reaction": "skepticism_trigger",
+            "intensity": 5,
+            "reasoning": "The Phase 3 trial results presented lack details on duration and the specific endpoints measured, raising concerns about their applicability."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The CTA is standard but does not provide enough incentive or clarity on what further information can be gained."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "While it mentions common side effects, I need more comprehensive safety data and long-term follow-up information."
+          }
+        ],
+        "missing_information": [
+          "Durability data showing long-term efficacy and safety beyond 12 weeks.",
+          "Detailed trial design information including endpoints and dropout rates.",
+          "Real-world evidence or experience reports from respected colleagues using this treatment."
+        ],
+        "overall_reaction": "skepticism",
+        "action_likelihood": 3,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E4_problem_framing",
+            "why": "It effectively highlights the current treatment gaps I witness in practice."
+          },
+          {
+            "element_or_claim": "E5_mechanism",
+            "why": "The mechanism aligns well with my clinical knowledge and interest in targeted therapies."
+          },
+          {
+            "element_or_claim": "E6_efficacy",
+            "why": "The lack of detailed efficacy data raises significant concerns about the reliability of the treatment."
+          }
+        ],
+        "what_would_change": "Providing comprehensive long-term safety and efficacy data, including real-world evidence and more detailed trial results.",
+        "chain_of_thought": "I approached this creative with a focus on the real-world applicability of the treatment and the depth of clinical evidence needed before considering it for my patients. The strengths lie in its problem framing and mechanistic explanation, but the skepticism triggered by the efficacy claim and the lack of long-term data ultimately shaped a cautious overall reaction.",
+        "_run_number": 3,
+        "_persona_label": "HCP[evidence_gate=Real-World-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Pragmatist, emotional_orientation=Evidence-Only, professional_incentive=Clinically-Driven]",
+        "_creative_id": "creative_a"
+      }
+    ],
+    "dr_okonkwo__b": [
+      {
+        "first_impression": "This creative feels overly emotional and lacks the necessary clinical data that I need to consider prescribing LYMPHARA.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the image conveys warmth, it fails to provide clinical relevance or specific information about the treatment."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The identity claim is nice but doesn't offer any actionable clinical insight or data about the product."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "This subhead is uplifting but lacks specific details about how LYMPHARA addresses the medical needs of patients."
+          },
+          {
+            "element_id": "E4_empathy_framing",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "Although it acknowledges the emotional journey of parents, it does not contribute to my understanding of the treatment\u2019s efficacy or safety."
+          },
+          {
+            "element_id": "E5_treatment_info",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "The description provides some basic information but lacks critical clinical data, such as trial duration and outcomes, which I require to evaluate the treatment."
+          },
+          {
+            "element_id": "E6_emotional_close",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The emotional appeal is apparent, but it does not provide any clinical substance or evidence to support the efficacy of the treatment."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The call to action is standard but lacks urgency or compelling evidence that would motivate me to discuss this treatment with my patients."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "While the fair balance section is good practice, it doesn't provide sufficient depth on the treatment's safety profile or long-term data."
+          }
+        ],
+        "missing_information": [
+          "Post-marketing safety data with more than one year of follow-up.",
+          "Real-world evidence studies confirming trial findings.",
+          "Detailed Phase 3 trial results, including dropout rates and long-term efficacy."
+        ],
+        "overall_reaction": "skepticism",
+        "action_likelihood": 2,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E5_treatment_info",
+            "why": "While it briefly describes the treatment, it lacks the rigorous data I need to assess its clinical value."
+          },
+          {
+            "element_or_claim": "E8_fair_balance",
+            "why": "Although it provides some necessary disclaimers, it doesn't offer enough detail on safety or efficacy to counterbalance the emotional framing."
+          }
+        ],
+        "what_would_change": "Including robust clinical trial data, particularly long-term safety and efficacy outcomes, would significantly improve this creative for me.",
+        "chain_of_thought": "I evaluated each element of the creative based on my need for clinical data and real-world evidence before prescribing. The emotional tone, while appealing, does not substitute for the rigorous evidence I require. The lack of substantial data leads me to skepticism about LYMPHARA's potential effectiveness.",
+        "_run_number": 1,
+        "_persona_label": "HCP[evidence_gate=Real-World-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Pragmatist, emotional_orientation=Evidence-Only, professional_incentive=Clinically-Driven]",
+        "_creative_id": "creative_b"
+      },
+      {
+        "first_impression": "This creative feels overly emotional and lacks the clinical rigor necessary for me to take it seriously as a treatment option.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the warm and aspirational tone is pleasant, it doesn't convey any meaningful clinical information about the treatment."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The identity claim is more emotional than informative, and it doesn't provide any data to support the treatment's effectiveness."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "This statement is a feel-good message but lacks any scientific basis or evidence to engage me as a clinician."
+          },
+          {
+            "element_id": "E4_empathy_framing",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "While the empathy framing attempts to connect with parents, it comes across as manipulative without providing clinical evidence."
+          },
+          {
+            "element_id": "E5_treatment_info",
+            "reaction": "trigger",
+            "intensity": 3,
+            "reasoning": "The treatment description is a positive step as it identifies a specific product aimed at microcystic lymphatic malformation, but it still lacks depth in efficacy and safety data."
+          },
+          {
+            "element_id": "E6_emotional_close",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "This emotional close feels like it prioritizes emotional engagement over clinical evidence, which I find off-putting."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the CTA is clear, it doesn't compel me to act due to the lack of supporting data."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "trigger",
+            "intensity": 3,
+            "reasoning": "The fair balance statement is necessary and acknowledges treatment limitations, which is important for transparency."
+          }
+        ],
+        "missing_information": [
+          "Phase 3 clinical trial data demonstrating efficacy and safety.",
+          "Real-world evidence of treatment outcomes and durability in practice.",
+          "Long-term safety data specific to pediatric populations."
+        ],
+        "overall_reaction": "skepticism",
+        "action_likelihood": 3,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E4_empathy_framing",
+            "why": "This element feels emotionally manipulative without substantiating the treatment's effectiveness."
+          },
+          {
+            "element_or_claim": "E6_emotional_close",
+            "why": "It prioritizes emotional appeal over the clinical evidence I require to consider prescribing."
+          }
+        ],
+        "what_would_change": "The creative should include robust clinical data and real-world evidence supporting the treatment's efficacy and safety for microcystic lymphatic malformation.",
+        "chain_of_thought": "I evaluated each element based on my need for evidence and skepticism toward emotional framing in marketing. While there were some positive aspects, like the treatment description and fair balance, the overall emotional tone overshadowed the clinical rigor I seek.",
+        "_run_number": 2,
+        "_persona_label": "HCP[evidence_gate=Real-World-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Pragmatist, emotional_orientation=Evidence-Only, professional_incentive=Clinically-Driven]",
+        "_creative_id": "creative_b"
+      },
+      {
+        "first_impression": "I feel a sense of skepticism toward this creative, as it leans heavily on emotional framing without providing necessary clinical data.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the image is warm and inviting, it lacks clinical context and does not provide any relevant information about the treatment itself."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "non_trigger",
+            "intensity": 1,
+            "reasoning": "This identity claim feels vague and doesn't offer substantive information about the treatment or its efficacy."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 1,
+            "reasoning": "The subhead is emotionally appealing but does not convey any clinical data or specifics about how LYMPHARA works."
+          },
+          {
+            "element_id": "E4_empathy_framing",
+            "reaction": "skepticism_trigger",
+            "intensity": 3,
+            "reasoning": "The emotional framing of the parent's journey feels manipulative and distracts from the need for clinical evidence; it doesn't resonate with my evidence-based approach."
+          },
+          {
+            "element_id": "E5_treatment_info",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While it mentions being the first topical treatment for microcystic lymphatic malformation, it lacks detailed data on efficacy and safety that I require."
+          },
+          {
+            "element_id": "E6_emotional_close",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "The emotional close emphasizes feelings rather than providing data, which undermines my trust in the claims being made about the treatment."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 1,
+            "reasoning": "The call to action is standard but does not compel me to take any action given the lack of supporting evidence."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "trigger",
+            "intensity": 3,
+            "reasoning": "The fair balance disclaimer is necessary but feels inadequate; it could offer more detailed safety information and study references to be convincing."
+          }
+        ],
+        "missing_information": [
+          "Phase 3 trial data with specifics on endpoints and results.",
+          "Long-term safety and efficacy data showing real-world outcomes.",
+          "Mechanistic details of how LYMPHARA targets the condition."
+        ],
+        "overall_reaction": "skepticism",
+        "action_likelihood": 2,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E4_empathy_framing",
+            "why": "This element feels emotionally manipulative and does not align with my clinical focus."
+          },
+          {
+            "element_or_claim": "E6_emotional_close",
+            "why": "The emphasis on emotional aspects detracts from the clinical substance I require for prescribing."
+          },
+          {
+            "element_or_claim": "E5_treatment_info",
+            "why": "The lack of detailed efficacy and safety information fails to address my need for robust clinical evidence."
+          }
+        ],
+        "what_would_change": "Incorporate detailed clinical data, including trial results and real-world evidence, to support the claims made about LYMPHARA's effectiveness and safety.",
+        "chain_of_thought": "My evaluation reveals that while the creative attempts to engage on an emotional level, it ultimately fails to provide the necessary clinical evidence I require to consider prescribing LYMPHARA. The focus on emotional appeal without a solid evidence base is a significant turnoff for me as a physician.",
+        "_run_number": 3,
+        "_persona_label": "HCP[evidence_gate=Real-World-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Pragmatist, emotional_orientation=Evidence-Only, professional_incentive=Clinically-Driven]",
+        "_creative_id": "creative_b"
+      }
+    ],
+    "dr_tran__a": [
+      {
+        "first_impression": "This creative effectively highlights a novel treatment option for a challenging condition, which piques my interest as a clinician.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "While the clinical photograph accurately represents MLM, the detached and clinical tone lacks emotional connection, which is important in patient care."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "trigger",
+            "intensity": 5,
+            "reasoning": "The claim of being 'the first topical treatment specifically designed for microcystic lymphatic malformation' is compelling and highlights the novelty of the product, which aligns with my interest in innovative treatments."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The subhead effectively communicates the targeted relief aspect, which is crucial for a condition where existing treatments are inadequate, resonating with my desire for effective patient outcomes."
+          },
+          {
+            "element_id": "E4_problem_framing",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The framing of existing treatment gaps is well-articulated and speaks to the real challenges faced in managing microcystic lymphatic malformation, aligning with my clinical experience."
+          },
+          {
+            "element_id": "E5_mechanism",
+            "reaction": "trigger",
+            "intensity": 5,
+            "reasoning": "The explanation of the mechanism of action targeting PI3K/mTOR directly addresses the underlying pathophysiology of MLM, which is intellectually satisfying and aligns perfectly with my clinical focus."
+          },
+          {
+            "element_id": "E6_efficacy",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The Phase 3 trial result of 73% showing meaningful improvement is compelling and provides a strong basis for considering this treatment, supporting my inclination to prescribe based on solid data."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the CTA is clear, it feels generic and doesn't provide an immediate incentive for me to engage further, lacking specificity about how to access more detailed clinical data."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The fair balance section appropriately outlines the indication and common side effects, which is necessary for informed prescribing and demonstrates transparency."
+          }
+        ],
+        "missing_information": [
+          "Details on the trial design and methodology for the Phase 3 study to assess its rigor.",
+          "Specific information about the safety profile and long-term effects of LYMPHARA, especially in a pediatric population.",
+          "Comparative data against existing treatments to evaluate its relative efficacy and safety."
+        ],
+        "overall_reaction": "resonates",
+        "action_likelihood": 8,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E5_mechanism",
+            "why": "The clear mechanistic explanation aligns with my focus on understanding the biological basis of treatments, which is critical for prescribing."
+          },
+          {
+            "element_or_claim": "E6_efficacy",
+            "why": "The reported efficacy in Phase 3 trials provides a strong incentive to consider this treatment for my patients."
+          },
+          {
+            "element_or_claim": "E4_problem_framing",
+            "why": "The acknowledgment of treatment gaps resonates with my daily clinical experience managing MLM, emphasizing the need for effective alternatives."
+          }
+        ],
+        "what_would_change": "Including more detailed information about the trial design, particularly how it measured efficacy and safety, would strengthen the overall presentation.",
+        "chain_of_thought": "I evaluated each element based on how well it aligns with my clinical focus on mechanisms of action and patient care. The strong mechanism and efficacy claims significantly drove my positive reaction, while the need for more detailed trial information and a more engaging CTA slightly tempered my enthusiasm.",
+        "_run_number": 1,
+        "_persona_label": "HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]",
+        "_creative_id": "creative_a"
+      },
+      {
+        "first_impression": "I find the creative compelling due to its focus on a novel topical treatment targeting the specific pathophysiology of microcystic lymphatic malformation.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "While the clinical photograph is detailed and accurate, it lacks warmth and connection to the patient, which diminishes its emotional impact."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The headline introduces a novel treatment specifically designed for the condition, which aligns with my interest in targeted therapies."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The subhead emphasizes targeted relief, resonating with my focus on treatment mechanisms addressing the condition directly."
+          },
+          {
+            "element_id": "E4_problem_framing",
+            "reaction": "trigger",
+            "intensity": 5,
+            "reasoning": "This effectively outlines the limitations of existing treatments, validating the need for a new solution, which I find essential."
+          },
+          {
+            "element_id": "E5_mechanism",
+            "reaction": "trigger",
+            "intensity": 5,
+            "reasoning": "The explanation of targeted PI3K/mTOR inhibition directly addresses the molecular basis of the disease, which is highly engaging for me."
+          },
+          {
+            "element_id": "E6_efficacy",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The reported Phase 3 trial improvement rate is significant and adds to the credibility of the treatment\u2019s effectiveness."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While it encourages referral, it feels standard and lacks urgency or specificity that would compel immediate action."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The fair balance statement is appropriate and necessary, providing essential safety information which I appreciate."
+          }
+        ],
+        "missing_information": [
+          "Details on the Phase 3 trial design, including sample size and endpoints.",
+          "Long-term efficacy and safety data beyond the 12-week mark.",
+          "More specific information on the application process and dosing regimen for the topical treatment."
+        ],
+        "overall_reaction": "resonates",
+        "action_likelihood": 8,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E5_mechanism",
+            "why": "The mechanism of action is compelling and aligns perfectly with the pathophysiology of MLM, making it intellectually exciting."
+          },
+          {
+            "element_or_claim": "E4_problem_framing",
+            "why": "Clearly articulating the limitations of current treatments reinforces the necessity for this new option."
+          },
+          {
+            "element_or_claim": "E6_efficacy",
+            "why": "The efficacy claim from the Phase 3 trial is strong, providing confidence in the treatment's potential."
+          }
+        ],
+        "what_would_change": "Including detailed trial methodology and long-term follow-up data would significantly enhance the credibility of the claims made.",
+        "chain_of_thought": "Overall, the creative effectively communicates the novelty and potential of the treatment through a strong mechanism of action and clear problem framing. While there are elements that are less engaging, the strengths significantly outweigh any weaknesses, leading me to feel optimistic about the treatment's potential for my patients.",
+        "_run_number": 2,
+        "_persona_label": "HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]",
+        "_creative_id": "creative_a"
+      },
+      {
+        "first_impression": "This creative feels promising, particularly due to its focus on a novel mechanism of action for treatment.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "While the clinical photograph accurately depicts the condition, it lacks emotional connection and warmth, making it less engaging."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "trigger",
+            "intensity": 5,
+            "reasoning": "The claim of being the 'first topical treatment' for microcystic lymphatic malformation is compelling and piques my interest in a novel therapeutic option."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The subhead emphasizes targeted relief, which aligns with my interest in treatments that directly address specific needs."
+          },
+          {
+            "element_id": "E4_problem_framing",
+            "reaction": "trigger",
+            "intensity": 5,
+            "reasoning": "The identification of gaps in existing treatments resonates with my clinical experience and underscores the need for innovative options."
+          },
+          {
+            "element_id": "E5_mechanism",
+            "reaction": "trigger",
+            "intensity": 5,
+            "reasoning": "The explanation of the mechanism of action \u2014 targeting PI3K/mTOR \u2014 is intellectually exciting and aligns with my understanding of the disease pathophysiology."
+          },
+          {
+            "element_id": "E6_efficacy",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The Phase 3 trial data showing 73% of patients with clinically meaningful improvement is persuasive and supports the treatment's potential effectiveness."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the call to action is clear, it lacks urgency or a compelling reason to reach out immediately."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The fair balance section is standard, but it does not provide additional insights that would enhance my understanding of the treatment's profile."
+          }
+        ],
+        "missing_information": [
+          "Specifics on the Phase 3 trial design, including sample size and endpoints.",
+          "Long-term efficacy and safety data beyond the 12-week mark.",
+          "Details on the application process of the topical gel and how it compares with existing therapies."
+        ],
+        "overall_reaction": "resonates",
+        "action_likelihood": 8,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E5_mechanism",
+            "why": "The mechanism of action is compelling as it directly addresses the underlying pathophysiology of MLM."
+          },
+          {
+            "element_or_claim": "E4_problem_framing",
+            "why": "The identification of treatment gaps aligns with my clinical experiences and highlights the unmet need."
+          },
+          {
+            "element_or_claim": "E6_efficacy",
+            "why": "The efficacy claim based on Phase 3 trials provides a strong rationale for considering this treatment."
+          }
+        ],
+        "what_would_change": "Including more detailed information about the trial design and long-term safety outcomes would greatly enhance the credibility and appeal of the creative.",
+        "chain_of_thought": "Overall, the creative successfully highlights a novel treatment approach and its mechanism, aligning well with my interests as a mechanism-convinced physician. While some elements lacked emotional engagement or depth, the compelling aspects of the MOA and efficacy data drove a positive reaction.",
+        "_run_number": 3,
+        "_persona_label": "HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]",
+        "_creative_id": "creative_a"
+      }
+    ],
+    "dr_tran__b": [
+      {
+        "first_impression": "This creative initially feels emotionally appealing but lacks the scientific rigor that would compel me to consider LYMPHARA seriously as a treatment option.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the warm lifestyle photograph is visually appealing, it does not provide any scientific or clinical insight into the treatment or its mechanism, which I need."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The identity claim resonates emotionally but does not engage my clinical interest or provide information about the treatment's effectiveness or mechanism."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "This subhead emphasizes emotional well-being but fails to present substantive clinical information about how LYMPHARA functions."
+          },
+          {
+            "element_id": "E4_empathy_framing",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "The empathy framing highlights patient struggles, but it does not address the specific pathophysiology of microcystic lymphatic malformation that I want to see."
+          },
+          {
+            "element_id": "E5_treatment_info",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "This element is the strongest, as it mentions that LYMPHARA targets the condition at its source, which aligns with my interest in mechanisms of action, but lacks detailed mechanistic information."
+          },
+          {
+            "element_id": "E6_emotional_close",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While emotionally engaging, it does not provide clinical insights or data that would support prescribing decisions."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "The CTA is appropriate, but without compelling clinical evidence or data, it feels less impactful."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The fair balance is standard but does not enhance my understanding of the treatment's efficacy or safety profile."
+          }
+        ],
+        "missing_information": [
+          "Detailed explanation of the mechanism of action for LYMPHARA, particularly how it addresses the PI3K/AKT/mTOR pathway.",
+          "Phase 3 trial data or specific efficacy metrics to validate the treatment claims.",
+          "Information on safety profile and side effects in the context of microcystic lymphatic malformation treatment."
+        ],
+        "overall_reaction": "skepticism",
+        "action_likelihood": 3,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E5_treatment_info",
+            "why": "While it mentions targeting the condition at its source, it lacks in-depth mechanistic details that I require for a confident prescribing decision."
+          }
+        ],
+        "what_would_change": "Including a clear, detailed explanation of how LYMPHARA works at the molecular level and any relevant clinical trial data would significantly enhance this creative for me.",
+        "chain_of_thought": "I evaluated each element based on how well they aligned with my clinical knowledge and need for detailed evidence. While the emotional appeal is evident, it does not compensate for the lack of scientific rigor, leading to an overall skeptical view of the creative's effectiveness in conveying the treatment's merits.",
+        "_run_number": 1,
+        "_persona_label": "HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]",
+        "_creative_id": "creative_b"
+      },
+      {
+        "first_impression": "This creative feels emotionally appealing but lacks the scientific depth I need to truly assess the treatment's validity.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "While the image is warm and relatable, it does not provide any clinical information or insight into the mechanism of action."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The headline is emotionally engaging but does not convey any scientific or clinical information relevant to the treatment."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "This subhead is appealing but lacks detail on how LYMPHARA works, which is critical for my evaluation."
+          },
+          {
+            "element_id": "E4_empathy_framing",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "The empathy framing highlights a relatable journey for patients, but I need data and specifics about the treatment rather than emotional narratives."
+          },
+          {
+            "element_id": "E5_treatment_info",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "This provides basic information about LYMPHARA as the first topical treatment specifically for microcystic lymphatic malformation, which is crucial, but it needs more detail on the mechanism of action."
+          },
+          {
+            "element_id": "E6_emotional_close",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While it aims to evoke an emotional response, it does not address the scientific aspects that I prioritize when evaluating a treatment."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The CTA is straightforward but does not provide compelling evidence that would prompt me to discuss LYMPHARA with my patients."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The fair balance provides necessary disclaimers about the treatment, which I appreciate as it shows an understanding of regulatory requirements."
+          }
+        ],
+        "missing_information": [
+          "Details about the mechanism of action and how it specifically targets the PI3K/AKT/mTOR pathway.",
+          "Clinical trial data including efficacy, safety, and long-term outcomes.",
+          "Comparative effectiveness against existing treatments like sirolimus."
+        ],
+        "overall_reaction": "skepticism",
+        "action_likelihood": 3,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E5_treatment_info",
+            "why": "It provides essential context about LYMPHARA being the first topical treatment, but lacks depth on its mechanism."
+          },
+          {
+            "element_or_claim": "E8_fair_balance",
+            "why": "It demonstrates compliance with regulations, showing some transparency, but does not alleviate my concerns about the lack of data."
+          }
+        ],
+        "what_would_change": "Incorporate detailed information about the mechanism of action and clinical trial results to support efficacy claims.",
+        "chain_of_thought": "Although the emotional and lifestyle elements are engaging, they do not provide the scientific rigor I require to feel confident in the treatment's efficacy. The lack of mechanistic details and clinical data leads to skepticism about the product's true value.",
+        "_run_number": 2,
+        "_persona_label": "HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]",
+        "_creative_id": "creative_b"
+      },
+      {
+        "first_impression": "The emotional tone of the creative feels disconnected from the scientific rigor I require to evaluate a new treatment effectively.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "While the image conveys a warm emotional connection, it lacks clinical relevance and does not provide insight into the treatment's efficacy or mechanism."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The identity claim is emotionally appealing but does not offer any scientific information relevant to the treatment's action or effectiveness."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "This subheading is emotionally driven and does not address the clinical context or provide any scientific basis for the treatment."
+          },
+          {
+            "element_id": "E4_empathy_framing",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "Although this framing resonates emotionally, it does not contribute to my understanding of the treatment's mechanism or clinical significance."
+          },
+          {
+            "element_id": "E5_treatment_info",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The description of LYMPHARA as the first targeted treatment for microcystic lymphatic malformation is compelling, but it should elaborate on the specific mechanism of action."
+          },
+          {
+            "element_id": "E6_emotional_close",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "This emotional close emphasizes the child's experiences but lacks scientific grounding or relevance to treatment outcomes."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The CTA is standard and does not provide any additional context or information that would compel me to take action."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The fair balance section appropriately indicates the indication and limitations of LYMPHARA, which I find necessary, albeit it lacks details on the trial data."
+          }
+        ],
+        "missing_information": [
+          "Detailed mechanism of action for LYMPHARA, especially how it targets the PI3K/AKT/mTOR pathway.",
+          "Clinical trial data supporting the efficacy and safety of LYMPHARA, including endpoints and results.",
+          "Long-term safety and durability data, especially considering the chronic nature of MLM."
+        ],
+        "overall_reaction": "skepticism",
+        "action_likelihood": 3,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E5_treatment_info",
+            "why": "While it provides some relevant information about LYMPHARA, it lacks the depth of mechanistic detail I need to feel confident in prescribing."
+          },
+          {
+            "element_or_claim": "E8_fair_balance",
+            "why": "The indication and limitations are acknowledged, but the absence of comprehensive trial results contributes to my skepticism."
+          }
+        ],
+        "what_would_change": "Incorporating detailed mechanistic insights and robust clinical trial data into the creative would greatly enhance its appeal for me.",
+        "chain_of_thought": "While the emotional aspects of the creative are appealing, they do not provide the scientific depth or mechanistic rationale that I prioritize as a physician. I found a couple of elements to be somewhat engaging, particularly the treatment description and fair balance, but the lack of detailed scientific information makes me skeptical about the product's efficacy.",
+        "_run_number": 3,
+        "_persona_label": "HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]",
+        "_creative_id": "creative_b"
+      }
+    ],
+    "sarah_chen__a": [
+      {
+        "first_impression": "I feel a mix of concern and skepticism seeing this clinical creative \u2014 it feels too detached and lacks warmth for my child\u2019s condition.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "The clinical photograph feels too clinical and impersonal, showcasing my child's condition without any human connection, which makes me uncomfortable."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While I appreciate the specificity, it doesn't resonate with my immediate worries about safety and how it would help my child."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The phrase 'targeted relief' is vague and doesn't provide reassurance about safety or how it would fit into my child's current treatment."
+          },
+          {
+            "element_id": "E4_problem_framing",
+            "reaction": "trigger",
+            "intensity": 3,
+            "reasoning": "Addressing the limitations of current treatments acknowledges my concerns, but it doesn't provide enough assurance about this new option."
+          },
+          {
+            "element_id": "E5_mechanism",
+            "reaction": "skepticism_trigger",
+            "intensity": 5,
+            "reasoning": "The technical details about PI3K/mTOR inhibition feel confusing and intimidating, making me doubt if this treatment is truly safe for my child."
+          },
+          {
+            "element_id": "E6_efficacy",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "While 73% sounds good, I need to know what that means practically and what happened to the other 27% \u2014 this feels like a red flag."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "The CTA to talk to a specialist is standard, but it doesn\u2019t encourage me to act unless I feel reassured about the treatment."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The mention of common side effects is helpful, but I would need more detailed information to feel comfortable proceeding."
+          }
+        ],
+        "missing_information": [
+          "More reassurance about the safety and side effects specific to children, especially for those under 6.",
+          "Examples of what 'clinically meaningful improvement' looks like in practice for children.",
+          "Information on long-term outcomes and how LYMPHARA compares specifically to sirolimus in terms of effectiveness and side effects."
+        ],
+        "overall_reaction": "skepticism",
+        "action_likelihood": 3,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E4_problem_framing",
+            "why": "It acknowledges the challenges with current treatments, which resonates with my experience."
+          },
+          {
+            "element_or_claim": "E8_fair_balance",
+            "why": "The mention of common side effects shows some transparency, but I still need more context."
+          }
+        ],
+        "what_would_change": "Including clear, relatable patient stories or testimonials that reflect real experiences with this treatment would make it feel more trustworthy and relatable.",
+        "chain_of_thought": "I evaluated the creative primarily through my concerns for my child\u2019s safety and my existing treatment experience. The clinical tone and complex terminology left me feeling skeptical and disconnected, and I found several elements raised more questions than they answered.",
+        "_run_number": 1,
+        "_persona_label": "PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]",
+        "_creative_id": "creative_a"
+      },
+      {
+        "first_impression": "This creative feels cold and detached, and the clinical tone makes me anxious about what my child is experiencing.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "The clinical photograph is too stark and feels like it reduces my child to just a medical specimen, which is not how I see her."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "While the claim about being the first topical treatment is interesting, it doesn't provide reassurance or context about how it compares to what we currently use."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The phrase 'targeted relief where they need it most' feels vague and doesn't give me any practical information about what that means for my child."
+          },
+          {
+            "element_id": "E4_problem_framing",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "Acknowledging that existing treatments often fall short resonates with my experience and validates my concerns about current options."
+          },
+          {
+            "element_id": "E5_mechanism",
+            "reaction": "skepticism_trigger",
+            "intensity": 5,
+            "reasoning": "The technical language about PI3K/mTOR inhibition is confusing and feels like it lacks the clarity I need to understand how this treatment really works."
+          },
+          {
+            "element_id": "E6_efficacy",
+            "reaction": "trigger",
+            "intensity": 3,
+            "reasoning": "The 73% improvement figure is compelling, but I want to know more about what that means in real-life terms and for people like my child."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The call to action to talk to a specialist is standard, but it doesn't provide me with the immediate reassurance I want as a caregiver."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "The side effects mentioned feel minimized and don't address my concerns about safety adequately, which increases my anxiety."
+          }
+        ],
+        "missing_information": [
+          "How does LYMPHARA compare specifically to sirolimus in terms of side effects and effectiveness?",
+          "What are the long-term effects of using LYMPHARA?",
+          "Are there testimonials or experiences from other parents who have used LYMPHARA for their children?"
+        ],
+        "overall_reaction": "skepticism",
+        "action_likelihood": 3,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E4_problem_framing",
+            "why": "It reflects my own frustrations with current treatment options."
+          },
+          {
+            "element_or_claim": "E6_efficacy",
+            "why": "The improvement percentage is promising, but I need more context."
+          },
+          {
+            "element_or_claim": "E5_mechanism",
+            "why": "The technical explanation is intimidating and makes me question how well I understand the treatment."
+          }
+        ],
+        "what_would_change": "Providing clearer, more relatable information about how LYMPHARA actually works and how it compares to sirolimus would help me feel more informed and reassured.",
+        "chain_of_thought": "I felt an immediate sense of detachment from the clinical image and tone, which made me anxious. Evaluating the elements, I found that while some aspects resonated with my experience, others felt overly technical or minimized my concerns. Overall, the skepticism around safety and efficacy led me to a cautious stance, fueled by the need for more personal and practical information.",
+        "_run_number": 2,
+        "_persona_label": "PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]",
+        "_creative_id": "creative_a"
+      },
+      {
+        "first_impression": "I feel a mix of anxiety and skepticism seeing this clinical material; it feels too detached and doesn't connect with the real struggles of my child and our experience with MLM.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "The clinical photograph feels cold and impersonal, focusing on the condition rather than the child, which makes me uncomfortable as a caregiver."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the claim of being the first topical treatment is interesting, it doesn't convey any emotional reassurance or connection to my child's experience."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "trigger",
+            "intensity": 3,
+            "reasoning": "The phrase 'targeted relief' is appealing, as it suggests a more focused treatment, which I find reassuring compared to systemic medications."
+          },
+          {
+            "element_id": "E4_problem_framing",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "Identifying treatment gaps resonates with my current frustrations about existing treatments, making me feel understood."
+          },
+          {
+            "element_id": "E5_mechanism",
+            "reaction": "skepticism_trigger",
+            "intensity": 5,
+            "reasoning": "The technical language about PI3K/mTOR inhibition is confusing and feels inaccessible; I need simpler explanations that relate to my child's care."
+          },
+          {
+            "element_id": "E6_efficacy",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The statistic about improvement is nice, but without knowing how that translates to my child's experience, it feels hollow."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While I appreciate the referral to a specialist, it doesn\u2019t compel me to act since I\u2019m unsure about the treatment's relevance."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "trigger",
+            "intensity": 3,
+            "reasoning": "Mentioning side effects is important; however, I wish it included more specifics about how application site reactions compare to oral sirolimus."
+          }
+        ],
+        "missing_information": [
+          "What are the specific side effects and how do they compare to sirolimus?",
+          "How is LYMPHARA administered in practical terms for daily use?",
+          "What has been the experience of other parents or patients with this treatment?"
+        ],
+        "overall_reaction": "skepticism",
+        "action_likelihood": 3,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E4_problem_framing",
+            "why": "It speaks directly to my frustrations with current treatments, making me feel recognized."
+          },
+          {
+            "element_or_claim": "E5_mechanism",
+            "why": "The technical explanation is too complex and leaves me worried that I won\u2019t understand how it works for my child."
+          },
+          {
+            "element_or_claim": "E1_image",
+            "why": "The cold clinical image makes me feel detached and anxious about how this treatment relates to my child's humanity."
+          }
+        ],
+        "what_would_change": "Simplifying the language around the treatment's mechanism and including personal stories or testimonials from other caregivers would greatly improve this creative for me.",
+        "chain_of_thought": "My reaction balances both hope and skepticism, focusing on how this treatment compares to what we currently manage. The clinical tone and complexity of the information make it hard for me to engage fully with the claims being made. I need emotional reassurance and relatable content about how this might truly impact my child's life.",
+        "_run_number": 3,
+        "_persona_label": "PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]",
+        "_creative_id": "creative_a"
+      }
+    ],
+    "sarah_chen__b": [
+      {
+        "first_impression": "I feel a mixture of hope and apprehension; the image is warm and inviting, but I wonder if it truly reflects what my daughter experiences.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The warm, lifestyle photograph showcases a bond between mother and daughter in a joyful setting, making me feel hopeful about my child's happiness despite her condition."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "trigger",
+            "intensity": 5,
+            "reasoning": "The statement 'She's not defined by her diagnosis' resonates deeply; I want my daughter to be seen for who she is beyond her condition."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The focus on her being a kid feels empowering and aligns with my desire for her to live life fully and joyfully."
+          },
+          {
+            "element_id": "E4_empathy_framing",
+            "reaction": "trigger",
+            "intensity": 5,
+            "reasoning": "This framing validates my experience as a caregiver, highlighting the emotional struggles we've faced, which makes me feel understood."
+          },
+          {
+            "element_id": "E5_treatment_info",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the treatment information is clear, it lacks specific details about how it compares to sirolimus, which I need to assess whether it could be better for my daughter."
+          },
+          {
+            "element_id": "E6_emotional_close",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The emotional close effectively emphasizes the importance of carefree play for children, which resonates with my wish for my daughter to enjoy her childhood."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "trigger",
+            "intensity": 3,
+            "reasoning": "The CTA feels actionable, but I'm hesitant to discuss it with my doctor without more reassurance about safety and efficacy."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "skepticism_trigger",
+            "intensity": 3,
+            "reasoning": "While I appreciate the transparency, the mention of common side effects without details on how they compare to current treatments raises concerns."
+          }
+        ],
+        "missing_information": [
+          "Specific comparisons of LYMPHARA's efficacy and side effects versus oral sirolimus.",
+          "More details on how the treatment manages or prevents flares.",
+          "Information about real experiences or testimonials from other parents who have used LYMPHARA."
+        ],
+        "overall_reaction": "neutral",
+        "action_likelihood": 5,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "headline",
+            "why": "It speaks to my hope for my daughter to be more than her condition, which is empowering."
+          },
+          {
+            "element_or_claim": "empathy_framing",
+            "why": "It resonates with my journey as a caregiver, making me feel seen and understood."
+          },
+          {
+            "element_or_claim": "treatment_info",
+            "why": "It lacks necessary comparisons to my current treatment, leaving me uncertain about switching."
+          }
+        ],
+        "what_would_change": "Including specific comparative information about how LYMPHARA works alongside or differs from sirolimus would help me feel more reassured and informed.",
+        "chain_of_thought": "Overall, I feel a mix of hope and skepticism. While the emotional elements resonate strongly with my experience as a caregiver, I need more concrete information about the treatment itself to make a decision. The image and messaging are warm and affirming, but I remain cautious due to the lack of comparative details.",
+        "_run_number": 1,
+        "_persona_label": "PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]",
+        "_creative_id": "creative_b"
+      },
+      {
+        "first_impression": "This creative feels warm and uplifting, but I'm left uncertain about how this treatment compares to what I'm already doing for my daughter.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The warm and relatable image of a mother and daughter at play resonates with me as a caregiver; it reflects my hopes for my child to enjoy life despite her condition."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The message that my daughter is not defined by her diagnosis is empowering and aligns with how I want her to see herself."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "Focusing on her being a kid is encouraging, as it emphasizes normal childhood experiences, which I deeply desire for her."
+          },
+          {
+            "element_id": "E4_empathy_framing",
+            "reaction": "trigger",
+            "intensity": 5,
+            "reasoning": "This element speaks directly to my journey as a caregiver, acknowledging my struggles and the emotional weight of explaining her condition to others."
+          },
+          {
+            "element_id": "E5_treatment_info",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "While I appreciate that it's a specific treatment designed for her condition, the description feels vague and doesn't provide enough detail on how it works compared to sirolimus."
+          },
+          {
+            "element_id": "E6_emotional_close",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The contrast between worrying about flares and enjoying playground adventures resonates strongly with my desire for my daughter to thrive."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "The CTA is clear, but I need more reassurance about safety and efficacy before I would actively bring this up with my doctor."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "While I understand the need for fair balance, the side effects mentioned feel minimal compared to what I know about treatments, which raises my concerns about transparency."
+          }
+        ],
+        "missing_information": [
+          "Specific comparison of LYMPHARA to oral sirolimus, including safety and efficacy details.",
+          "More information on the side effects and how they are managed.",
+          "Patient testimonials or experiences to gauge the treatment's effectiveness in real-life scenarios."
+        ],
+        "overall_reaction": "neutral",
+        "action_likelihood": 5,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E4_empathy_framing",
+            "why": "It truly reflects my experiences and emotional struggles as a caregiver."
+          },
+          {
+            "element_or_claim": "E1_image",
+            "why": "It creates a hopeful narrative about childhood despite the challenges of MLM."
+          }
+        ],
+        "what_would_change": "Include a clearer, more detailed comparison of LYMPHARA to current treatment options, focusing on safety and effectiveness to alleviate my concerns.",
+        "chain_of_thought": "While the emotional tone of the creative is uplifting and relatable, my need for practical information about how this treatment compares to what I'm currently using leaves me feeling neutral. The positive imagery and personal connection are strong, but the lack of concrete data on safety and efficacy raises skepticism.",
+        "_run_number": 2,
+        "_persona_label": "PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]",
+        "_creative_id": "creative_b"
+      },
+      {
+        "first_impression": "This creative feels warm and hopeful, but I have concerns about how the treatment actually compares to my daughter's current management plan.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The warm, lifestyle photograph of the mother and daughter resonates with me as it reflects positivity and normalcy, which I want for my own child."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The headline 'She's not defined by her diagnosis' encourages a positive identity that I want for my daughter, appealing to my emotions as a caregiver."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The subhead emphasizes childhood and carefree living, which is what I want for my daughter; it aligns with my hopes for her life."
+          },
+          {
+            "element_id": "E4_empathy_framing",
+            "reaction": "trigger",
+            "intensity": 5,
+            "reasoning": "This framing hits home as it reflects my journey and the challenges we've faced, showing empathy towards our experience."
+          },
+          {
+            "element_id": "E5_treatment_info",
+            "reaction": "skepticism_trigger",
+            "intensity": 3,
+            "reasoning": "While I appreciate the simplified treatment description, I need more information about how it compares to oral sirolimus and what side effects to expect."
+          },
+          {
+            "element_id": "E6_emotional_close",
+            "reaction": "trigger",
+            "intensity": 4,
+            "reasoning": "The emotional close reinforces the importance of letting children enjoy life, which is a priority for me as a caregiver."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The CTA is standard and doesn't particularly inspire me to take action without more information on how this treatment works in practice."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "skepticism_trigger",
+            "intensity": 3,
+            "reasoning": "While I appreciate the fair balance, it feels minimal and doesn't provide enough reassurance about safety and side effects, which I need."
+          }
+        ],
+        "missing_information": [
+          "How does LYMPHARA compare to oral sirolimus in effectiveness and safety?",
+          "What are the specific side effects of LYMPHARA beyond application site reactions?",
+          "Is there any data on long-term results or patient experiences with LYMPHARA?"
+        ],
+        "overall_reaction": "neutral",
+        "action_likelihood": 5,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E4_empathy_framing",
+            "why": "It acknowledges the emotional struggles my daughter faces and makes me feel understood."
+          },
+          {
+            "element_or_claim": "E1_image",
+            "why": "The image reflects joy and normalcy, resonating with my desire for my daughter to live freely."
+          },
+          {
+            "element_or_claim": "E5_treatment_info",
+            "why": "However, it raises questions for me about how it fits into her current treatment and what risks are involved."
+          }
+        ],
+        "what_would_change": "Including more specific information about how LYMPHARA compares to current treatments, including side effects and practical implications, would greatly improve this creative for me.",
+        "chain_of_thought": "I started with a warm and hopeful impression, especially from the image and empathetic messaging. However, I quickly felt skepticism when evaluating the treatment information and fair balance, as I need more concrete comparisons to my daughter's current treatment. This led to a neutral overall feeling, as I appreciate the warmth but require further details to feel confident in the product.",
+        "_run_number": 3,
+        "_persona_label": "PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]",
+        "_creative_id": "creative_b"
+      }
+    ],
+    "marcus_williams__a": [
+      {
+        "first_impression": "This feels disheartening and confrontational, reminding me of everything that hasn't worked.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "skepticism_trigger",
+            "intensity": 5,
+            "reasoning": "The clinical photograph of a child's condition feels invasive and confronts my desire for invisibility; it's a stark reminder of my own struggles and the lack of effective treatment."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the claim of being the first topical treatment is notable, it doesn't address the skepticism I have about new treatments based on past experiences."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The phrase 'targeted relief' sounds promising, but without evidence of meaningful change for someone like me, it feels empty."
+          },
+          {
+            "element_id": "E4_problem_framing",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "Acknowledging treatment gaps is relevant, but it feels like the same old story I've heard before; I've faced these gaps firsthand."
+          },
+          {
+            "element_id": "E5_mechanism",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "The mention of PI3K/mTOR inhibition seems overly technical and lacks practical explanation; it's not clear how this is different from treatments that have failed me."
+          },
+          {
+            "element_id": "E6_efficacy",
+            "reaction": "skepticism_trigger",
+            "intensity": 5,
+            "reasoning": "A 73% improvement sounds good, but I need to know what that means in real life; I've seen claims like this before that ultimately led to disappointment."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While I recognize the need to talk to a specialist, I'm not inclined to seek out new treatments after so many failures."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The mention of common side effects is standard, but it doesn't provide reassuring context about how it compares to existing treatments I've tried."
+          }
+        ],
+        "missing_information": [
+          "Specific details on how LYMPHARA's mechanism differs significantly from other treatments I've tried.",
+          "Long-term efficacy data and evidence on what 'clinically meaningful improvement' actually looks like.",
+          "Information on patient experiences, particularly for adults, rather than just pediatric focus."
+        ],
+        "overall_reaction": "rejection",
+        "action_likelihood": 1,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E1_image",
+            "why": "The clinical image made me feel exposed and uncomfortable, reinforcing my desire for invisibility."
+          },
+          {
+            "element_or_claim": "E6_efficacy",
+            "why": "Claims of efficacy without real-life context feel disingenuous and reminiscent of my past disappointments."
+          }
+        ],
+        "what_would_change": "The creative needs to provide a clear, detailed explanation of why this treatment is different from everything else I've tried, focusing on long-term outcomes and patient experiences, especially for adults.",
+        "chain_of_thought": "I began with a strong defensive reaction due to my treatment exhaustion and the confrontational nature of the imagery. Each element was evaluated through the lens of my past experiences, leading to skepticism about claims that felt vague or disconnected from my reality. Ultimately, the lack of relevant, practical information sealed my rejection of the creative.",
+        "_run_number": 1,
+        "_persona_label": "PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]",
+        "_creative_id": "creative_a"
+      },
+      {
+        "first_impression": "This creative feels cold and clinical, which is disappointing given my long history of failed treatments and my desire for something more human-centered.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "skepticism_trigger",
+            "intensity": 5,
+            "reasoning": "The close-up clinical photograph of a child's condition feels invasive and confrontational; as someone who actively hides my own condition, this imagery makes me uncomfortable and doesn't resonate with my experience."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the claim of being the first topical treatment is intriguing, it feels like just another marketing gimmick without evidence to back it up; I need more than a headline to engage."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The term 'Targeted relief where they need it most' is vague and lacks specificity; I need concrete details about how this treatment is actually different from what I've already tried."
+          },
+          {
+            "element_id": "E4_problem_framing",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "This section acknowledges the limitations of existing treatments, which is somewhat relevant, but it feels like a standard pitch without addressing my personal history or concerns."
+          },
+          {
+            "element_id": "E5_mechanism",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "The description of 'targeted PI3K/mTOR inhibition' is too technical and lacks an explanation of how this specifically impacts my condition; I can't trust this without clearer evidence of efficacy."
+          },
+          {
+            "element_id": "E6_efficacy",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "The claim of 73% improvement at 12 weeks feels too good to be true without context or details about the study; I've seen similar claims that led to disappointment."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The call to action to learn more is generic and doesn't resonate with my current state of managing my condition; I'm not inclined to seek yet another treatment without substantial evidence."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "skepticism_trigger",
+            "intensity": 3,
+            "reasoning": "While it lists common side effects, it doesn't provide a comprehensive view of potential risks; I've faced enough negative outcomes to be wary of anything that isn't fully transparent."
+          }
+        ],
+        "missing_information": [
+          "Clear evidence from clinical trials showing long-term effectiveness beyond 12 weeks.",
+          "Specific patient demographics from the trials to determine if adults like me were included.",
+          "A more compassionate tone that acknowledges the challenges faced by patients like me."
+        ],
+        "overall_reaction": "rejection",
+        "action_likelihood": 1,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E1_image",
+            "why": "The clinical photograph feels invasive and forces me to confront my own condition, which I actively try to hide."
+          },
+          {
+            "element_or_claim": "E5_mechanism",
+            "why": "The mechanism described is too technical without sufficient explanation, leaving me skeptical of its actual effectiveness."
+          },
+          {
+            "element_or_claim": "E6_efficacy",
+            "why": "The efficacy claim lacks context and feels like another instance of over-promising, which I have experienced too often."
+          }
+        ],
+        "what_would_change": "Include patient-centered messaging that acknowledges the emotional and physical toll of managing MLM, along with clear, accessible evidence of how this treatment has succeeded in real-world scenarios.",
+        "chain_of_thought": "My evaluation of this creative is driven by my extensive history with ineffective treatments and the emotional exhaustion that comes with it. The clinical imagery feels too confrontational and invasive for someone like me, who hides their condition. The claims made lack the necessary evidence and context to make me feel secure in considering another treatment. Overall, this material fails to resonate with my reality and needs.",
+        "_run_number": 2,
+        "_persona_label": "PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]",
+        "_creative_id": "creative_a"
+      },
+      {
+        "first_impression": "I feel defensive and dismissive; this creative does nothing to acknowledge my lived experience and the failures I've faced with treatments.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "skepticism_trigger",
+            "intensity": 5,
+            "reasoning": "The clinical photograph of a child's condition feels like an invasion of privacy and forces confrontation with something I'm trying to hide."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While it claims to be the 'first topical treatment,' it feels like just another marketing phrase without substance or relevance to my experience."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The phrase 'targeted relief' is vague and doesn\u2019t provide any real information about how this treatment differs from others I've tried."
+          },
+          {
+            "element_id": "E4_problem_framing",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "This framing of existing treatment gaps doesn't resonate with me; I've heard it all before and it doesn't change my reality."
+          },
+          {
+            "element_id": "E5_mechanism",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "The explanation of PI3K/mTOR inhibition is overly technical and does not clarify how this treatment is different from others that have failed me."
+          },
+          {
+            "element_id": "E6_efficacy",
+            "reaction": "skepticism_trigger",
+            "intensity": 5,
+            "reasoning": "A 73% improvement claim is not convincing; I've seen similar statistics before, yet they didn't translate into real-world benefits for me."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The call to action feels generic and is not compelling given my current stance on treatment; I feel like I've been let down too many times."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The mention of common side effects is not enough to reassure me; I've dealt with side effects from other treatments without positive outcomes."
+          }
+        ],
+        "missing_information": [
+          "Evidence specifically on the long-term efficacy and durability of LYMPHARA's effects.",
+          "Patient testimonials or real-world evidence demonstrating actual experiences with the treatment.",
+          "Acknowledge the emotional toll and lived experiences of treatment-exhausted patients like me."
+        ],
+        "overall_reaction": "rejection",
+        "action_likelihood": 1,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E1_image",
+            "why": "The clinical photograph feels invasive and confrontational, forcing me to confront my hidden condition."
+          },
+          {
+            "element_or_claim": "E6_efficacy",
+            "why": "The claim of 73% improvement is unconvincing based on my past experiences with treatments that promised similar outcomes."
+          },
+          {
+            "element_or_claim": "E5_mechanism",
+            "why": "The explanation of the mechanism feels overly technical and does not resonate with my need for clear, relevant differences from previous treatments."
+          }
+        ],
+        "what_would_change": "Include a clear, accessible explanation of how this treatment differs mechanistically from treatments I've already tried, and provide real-world evidence or testimonials from other patients like me.",
+        "chain_of_thought": "Throughout my evaluation, I focused on my exhaustion with treatments and felt that this creative failed to respect my experience. Each element triggered skepticism or indifference, particularly due to the clinical imagery and vague claims. I need specific, relatable information to engage, and this creative lacks that entirely.",
+        "_run_number": 3,
+        "_persona_label": "PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]",
+        "_creative_id": "creative_a"
+      }
+    ],
+    "marcus_williams__b": [
+      {
+        "first_impression": "This creative feels frustrating and dismissive of my lived experience with MLM.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "The image implies a carefree life despite the visible condition, which doesn't reflect my reality of constant management and concealment."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "skepticism_trigger",
+            "intensity": 5,
+            "reasoning": "Claiming she's not defined by her diagnosis feels trivializing when I know that the impact on daily life is profound and inescapable."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While it mentions focusing on being a kid, it doesn't address the significant struggle of managing MLM, making it irrelevant to my experience."
+          },
+          {
+            "element_id": "E4_empathy_framing",
+            "reaction": "skepticism_trigger",
+            "intensity": 5,
+            "reasoning": "The framing of a parent's journey feels overly sentimental and doesn't resonate with the harsh reality of repeated treatment failures."
+          },
+          {
+            "element_id": "E5_treatment_info",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "While it describes the treatment, it lacks specific evidence about how it works compared to what I\u2019ve already tried."
+          },
+          {
+            "element_id": "E6_emotional_close",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "The emotional close minimizes the seriousness of flares, making it seem like the treatment is just another band-aid, which is insulting given my experience."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The call to action feels generic and unconvincing given my skepticism about new treatments and their claims."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "While it includes fair balance, it doesn't provide concrete evidence or data that I would need to consider this treatment seriously."
+          }
+        ],
+        "missing_information": [
+          "Specific clinical trial data showing efficacy and side effects in adults with MLM.",
+          "Detailed explanation of the mechanism of action that differentiates LYMPHARA from previous treatments I have tried.",
+          "Real-world outcomes and testimonials from adult patients who have used LYMPHARA."
+        ],
+        "overall_reaction": "rejection",
+        "action_likelihood": 1,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E2_headline",
+            "why": "The assertion that she's not defined by her diagnosis feels completely out of touch with the daily struggles and stigma that come with MLM."
+          },
+          {
+            "element_or_claim": "E4_empathy_framing",
+            "why": "The overly sentimental depiction ignores the complex and often painful reality of living with this condition and past treatment failures."
+          },
+          {
+            "element_or_claim": "E6_emotional_close",
+            "why": "Minimizing the seriousness of flares is insulting, as I deal with the persistent reality of these challenges every day."
+          }
+        ],
+        "what_would_change": "Incorporate specific data and evidence about the treatment\u2019s efficacy in adults, alongside a respectful acknowledgment of the emotional and physical toll of MLM.",
+        "chain_of_thought": "The creative's tone feels overly sentimental and disconnected from the reality of my experiences with MLM. I am left feeling frustrated by the lack of concrete information that would validate my struggles and skepticism toward yet another treatment that may not deliver the promised results.",
+        "_run_number": 1,
+        "_persona_label": "PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]",
+        "_creative_id": "creative_b"
+      },
+      {
+        "first_impression": "I feel a mix of frustration and disappointment seeing this creative, as it uses emotional appeals that feel disingenuous given my long history of treatment failures.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "The image of a happy child playing reinforces the narrative that treatment can lead to carefree living, which feels like a false promise given my own experiences."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "Claiming she's not defined by her diagnosis feels dismissive of the reality that this condition has been a significant and limiting part of my life."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "skepticism_trigger",
+            "intensity": 3,
+            "reasoning": "The subhead suggests that treatment can help her focus on being a kid, which downplays the challenges that come with living with MLM and feels unrealistic."
+          },
+          {
+            "element_id": "E4_empathy_framing",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While the framing attempts to empathize with the parent\u2019s journey, it doesn't deeply resonate with me since it lacks substance about how this treatment addresses real concerns."
+          },
+          {
+            "element_id": "E5_treatment_info",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "The treatment description is vague and lacks specific data that would help me evaluate its efficacy compared to what I've already tried."
+          },
+          {
+            "element_id": "E6_emotional_close",
+            "reaction": "skepticism_trigger",
+            "intensity": 5,
+            "reasoning": "The emotional close implies that treatment could alleviate the burden of flares, which feels like an unrealistic promise given my history of ineffective treatments."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The call to action is standard and does not encourage me to seek information because I feel burnt out on treatment options."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "While it mentions common side effects, it feels like a minimal acknowledgment without addressing my deeper concerns about the treatment's effectiveness."
+          }
+        ],
+        "missing_information": [
+          "Specific clinical trial data demonstrating efficacy and safety for adults.",
+          "Data showing improvement metrics that matter in daily life, not just clinical outcomes.",
+          "A clear explanation of how LYMPHARA works mechanistically to differentiate it from treatments that have failed me."
+        ],
+        "overall_reaction": "rejection",
+        "action_likelihood": 1,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E1_image",
+            "why": "It conveys a sense of joy that feels unattainable given my ongoing struggles, making it hard to engage."
+          },
+          {
+            "element_or_claim": "E2_headline",
+            "why": "The statement feels like an oversimplification of the impact MLM has on my life and dismisses the reality of my experience."
+          },
+          {
+            "element_or_claim": "E6_emotional_close",
+            "why": "The implication that treatment could alleviate my struggles feels like it disregards the complexity of living with this condition."
+          }
+        ],
+        "what_would_change": "The creative should focus on presenting clear, evidence-based information about the treatment's actual benefits and risks, particularly for adults, rather than relying on emotional appeals.",
+        "chain_of_thought": "Throughout the evaluation, I felt a strong sense of skepticism and frustration as the creative relied heavily on emotional framing that does not resonate with my experiences. It lacked the rigorous evidence and practical considerations I need to engage with any new treatment claim meaningfully.",
+        "_run_number": 2,
+        "_persona_label": "PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]",
+        "_creative_id": "creative_b"
+      },
+      {
+        "first_impression": "This feels disingenuous and patronizing given my long history with treatment failures \u2014 it\u2019s like they\u2019re glossing over the reality I live with.",
+        "element_reactions": [
+          {
+            "element_id": "E1_image",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "The image presents an idealized moment that doesn't reflect the struggles of managing MLM, which feels misleading."
+          },
+          {
+            "element_id": "E2_headline",
+            "reaction": "skepticism_trigger",
+            "intensity": 4,
+            "reasoning": "While the intent is to empower, it implies that the treatment can define a child\u2019s experience, which I know is not true based on my own reality."
+          },
+          {
+            "element_id": "E3_subhead",
+            "reaction": "skepticism_trigger",
+            "intensity": 3,
+            "reasoning": "The focus on childhood joy feels superficial and dismissive of the significant challenges that come with MLM."
+          },
+          {
+            "element_id": "E4_empathy_framing",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The sentiment is relatable, but it doesn\u2019t provide any new insights or actionable information for someone who has been through this for years."
+          },
+          {
+            "element_id": "E5_treatment_info",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "The description is overly simplified and lacks specific mechanistic details that would help me understand how this is different from previous treatments."
+          },
+          {
+            "element_id": "E6_emotional_close",
+            "reaction": "skepticism_trigger",
+            "intensity": 5,
+            "reasoning": "This emotional appeal feels manipulative; focusing on playground adventures trivializes the serious nature of the condition and my past disappointments."
+          },
+          {
+            "element_id": "E7_cta",
+            "reaction": "non_trigger",
+            "intensity": 2,
+            "reasoning": "The CTA is generic and offers no compelling reason for me to approach my doctor about this treatment."
+          },
+          {
+            "element_id": "E8_fair_balance",
+            "reaction": "non_trigger",
+            "intensity": 3,
+            "reasoning": "While it mentions that it's not a cure, it lacks detailed information about the side effects and specific evidence supporting the claims."
+          }
+        ],
+        "missing_information": [
+          "Specific clinical data showing the efficacy of LYMPHARA compared to existing treatments.",
+          "Detailed information on the mechanism of action and how it differs from previous treatments that didn't work for me.",
+          "Long-term outcomes and real-life patient experiences with LYMPHARA, particularly for adults."
+        ],
+        "overall_reaction": "rejection",
+        "action_likelihood": 1,
+        "reaction_drivers": [
+          {
+            "element_or_claim": "E6_emotional_close",
+            "why": "This felt particularly offensive, as it trivializes the very real challenges of living with MLM."
+          },
+          {
+            "element_or_claim": "E1_image",
+            "why": "The idealized portrayal of a child with MLM ignores the complexities and emotional weight of the condition."
+          }
+        ],
+        "what_would_change": "Incorporate straightforward, evidence-based details about the treatment's mechanism, efficacy, and realistic outcomes, especially for adults.",
+        "chain_of_thought": "Each element was processed through the lens of my long history with treatment failures and my desire for respect and understanding. The emotional appeals felt manipulative, and the lack of substantial, evidence-based information pushed me away from considering this treatment.",
+        "_run_number": 3,
+        "_persona_label": "PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]",
+        "_creative_id": "creative_b"
+      }
+    ]
+  },
+  "reports": [
+    "\n================================================================================\nPERSONA: HCP[evidence_gate=Real-World-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Pragmatist, emotional_orientation=Evidence-Only, professional_incentive=Clinically-Driven]\nCREATIVE: Creative A \u2014 Clinical/Medical Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=3.0, range=[3-3]\nOverall Reactions: {'skepticism': 3}\n\n--- FIRST IMPRESSIONS ---\nRun 1: I feel a mix of skepticism and caution, as the clinical focus lacks necessary real-world evidence and long-term safety data.\nRun 2: I appreciate the clinical approach, but I have several concerns about the evidence and claims presented.\nRun 3: I am skeptical of this creative, as it raises concerns about real-world applicability and long-term efficacy.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                               0%       100%         0%        +0       2.0\nE2_headline                          100%         0%         0%      +100       3.0\nE3_subhead                             0%       100%         0%        +0       2.0\nE4_problem_framing                   100%         0%         0%      +100       4.0\nE5_mechanism                         100%         0%         0%      +100       4.3\nE6_efficacy                            0%         0%       100%      -100       4.3\nE7_cta                                 0%       100%         0%        +0       2.0\nE8_fair_balance                       67%        33%         0%       +67       3.3\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 While the clinical photograph effectively shows the condition, it feels detached and lacks a human connection, which does not engage me.\n  \u2022 While the clinical photograph is well-taken and informative, it does not provide any new insights or context beyond what I already know about microcystic lymphatic malformations.\n  \u2022 While the clinical photograph accurately depicts the condition, it lacks context and human connection, making it less impactful.\n\nE2_headline:\n  \u2022 The claim of being the first topical treatment for microcystic lymphatic malformation is compelling, but it needs more context regarding its efficacy.\n  \u2022 The claim of being the first topical treatment for microcystic lymphatic malformation catches my attention, but I need more details to assess its true value.\n  \u2022 The claim of being the first topical treatment for microcystic lymphatic malformation is intriguing and suggests innovation.\n\nE3_subhead:\n  \u2022 The subhead is vague and does not provide specific insights into how the treatment addresses the needs of patients.\n  \u2022 The subhead indicates targeted relief, but it lacks specific information about how this translates to clinical outcomes.\n  \u2022 The subhead is generic and doesn't provide specific information that would influence my prescribing decision.\n\nE4_problem_framing:\n  \u2022 The acknowledgment of gaps in existing treatments for microcystic lymphatic malformation resonates with my clinical experience and understanding of the disease.\n  \u2022 This element effectively outlines existing treatment gaps, which resonates with my understanding of the challenges in managing microcystic MLM.\n  \u2022 This accurately addresses the gaps in current treatment options for microcystic lymphatic malformation, resonating with my clinical experience.\n\nE5_mechanism:\n  \u2022 The mention of targeted PI3K/mTOR inhibition is relevant and aligns with my knowledge of the disease's pathophysiology, which is encouraging.\n  \u2022 The explanation of targeted PI3K/mTOR inhibition aligns with my knowledge of the disease's pathophysiology and is intellectually compelling.\n  \u2022 The mention of PI3K/mTOR inhibition is crucial and aligns with my understanding of the disease's pathophysiology, making it compelling.\n\nE6_efficacy:\n  \u2022 While 73% improvement sounds promising, the lack of details about trial design, duration, and long-term outcomes raises significant concerns.\n  \u2022 While 73% improvement in Phase 3 trials sounds promising, I am concerned about the lack of long-term data and real-world evidence to support these claims.\n  \u2022 The Phase 3 trial results presented lack details on duration and the specific endpoints measured, raising concerns about their applicability.\n\nE7_cta:\n  \u2022 The call to action is standard and does not provide any compelling reason to pursue further discussion about this treatment.\n  \u2022 The CTA is standard and does not particularly motivate me to seek more information without additional supportive evidence.\n  \u2022 The CTA is standard but does not provide enough incentive or clarity on what further information can be gained.\n\nE8_fair_balance:\n  \u2022 The inclusion of common side effects demonstrates an understanding of the importance of safety information, which I appreciate.\n  \u2022 The fair balance text is necessary and provides essential information about side effects, which I appreciate.\n  \u2022 While it mentions common side effects, I need more comprehensive safety data and long-term follow-up information.\n\n--- MISSING INFORMATION ---\n  \u2022 [1x] Long-term safety data and durability of response beyond 12 weeks.\n  \u2022 [1x] Post-marketing experience reports from trusted physicians.\n  \u2022 [1x] Real-world evidence studies validating the trial results.\n  \u2022 [1x] Long-term safety and efficacy data beyond 12 weeks of the Phase 3 trial.\n  \u2022 [1x] Real-world evidence studies demonstrating the treatment's effectiveness in everyday clinical practice.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E4_problem_framing: It directly addresses the real treatment challenges in microcystic lymphatic malformation, which is essential for me.\n    \u2022 E5_mechanism: The mechanism aligns with my understanding of the disease and is scientifically relevant.\n    \u2022 E6_efficacy: The efficacy claim, while enticing, is undermined by the lack of details about the trial context and follow-up.\n  Run 2:\n    \u2022 E5_mechanism: It aligns well with my understanding of MLM and highlights a novel approach to treatment.\n    \u2022 E6_efficacy: The lack of long-term data raises significant concerns about the sustainability of the reported outcomes.\n    \u2022 E4_problem_framing: It effectively addresses the real challenges I face in treating this condition, reinforcing my interest yet highlighting the need for better solutions.\n  Run 3:\n    \u2022 E4_problem_framing: It effectively highlights the current treatment gaps I witness in practice.\n    \u2022 E5_mechanism: The mechanism aligns well with my clinical knowledge and interest in targeted therapies.\n    \u2022 E6_efficacy: The lack of detailed efficacy data raises significant concerns about the reliability of the treatment.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Incorporating more robust long-term safety and effectiveness data, as well as real-world evidence, would greatly enhance my confidence in this treatment.\n  Run 2: Providing data on long-term safety and efficacy, as well as real-world evidence supporting the clinical claims would significantly improve this creative for me.\n  Run 3: Providing comprehensive long-term safety and efficacy data, including real-world evidence and more detailed trial results.",
+    "\n================================================================================\nPERSONA: HCP[evidence_gate=Real-World-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Pragmatist, emotional_orientation=Evidence-Only, professional_incentive=Clinically-Driven]\nCREATIVE: Creative B \u2014 Emotional/Lifestyle Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=2.3, range=[2-3]\nOverall Reactions: {'skepticism': 3}\n\n--- FIRST IMPRESSIONS ---\nRun 1: This creative feels overly emotional and lacks the necessary clinical data that I need to consider prescribing LYMPHARA.\nRun 2: This creative feels overly emotional and lacks the clinical rigor necessary for me to take it seriously as a treatment option.\nRun 3: I feel a sense of skepticism toward this creative, as it leans heavily on emotional framing without providing necessary clinical data.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                               0%       100%         0%        +0       2.0\nE2_headline                            0%       100%         0%        +0       1.7\nE3_subhead                             0%       100%         0%        +0       1.7\nE4_empathy_framing                     0%        33%        67%       -67       3.0\nE5_treatment_info                     33%        67%         0%       +33       2.7\nE6_emotional_close                     0%        33%        67%       -67       3.3\nE7_cta                                 0%       100%         0%        +0       1.7\nE8_fair_balance                       67%        33%         0%       +67       3.0\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 While the image conveys warmth, it fails to provide clinical relevance or specific information about the treatment.\n  \u2022 While the warm and aspirational tone is pleasant, it doesn't convey any meaningful clinical information about the treatment.\n  \u2022 While the image is warm and inviting, it lacks clinical context and does not provide any relevant information about the treatment itself.\n\nE2_headline:\n  \u2022 The identity claim is nice but doesn't offer any actionable clinical insight or data about the product.\n  \u2022 The identity claim is more emotional than informative, and it doesn't provide any data to support the treatment's effectiveness.\n  \u2022 This identity claim feels vague and doesn't offer substantive information about the treatment or its efficacy.\n\nE3_subhead:\n  \u2022 This subhead is uplifting but lacks specific details about how LYMPHARA addresses the medical needs of patients.\n  \u2022 This statement is a feel-good message but lacks any scientific basis or evidence to engage me as a clinician.\n  \u2022 The subhead is emotionally appealing but does not convey any clinical data or specifics about how LYMPHARA works.\n\nE4_empathy_framing:\n  \u2022 Although it acknowledges the emotional journey of parents, it does not contribute to my understanding of the treatment\u2019s efficacy or safety.\n  \u2022 While the empathy framing attempts to connect with parents, it comes across as manipulative without providing clinical evidence.\n  \u2022 The emotional framing of the parent's journey feels manipulative and distracts from the need for clinical evidence; it doesn't resonate with my evidence-based approach.\n\nE5_treatment_info:\n  \u2022 The description provides some basic information but lacks critical clinical data, such as trial duration and outcomes, which I require to evaluate the treatment.\n  \u2022 The treatment description is a positive step as it identifies a specific product aimed at microcystic lymphatic malformation, but it still lacks depth in efficacy and safety data.\n  \u2022 While it mentions being the first topical treatment for microcystic lymphatic malformation, it lacks detailed data on efficacy and safety that I require.\n\nE6_emotional_close:\n  \u2022 The emotional appeal is apparent, but it does not provide any clinical substance or evidence to support the efficacy of the treatment.\n  \u2022 This emotional close feels like it prioritizes emotional engagement over clinical evidence, which I find off-putting.\n  \u2022 The emotional close emphasizes feelings rather than providing data, which undermines my trust in the claims being made about the treatment.\n\nE7_cta:\n  \u2022 The call to action is standard but lacks urgency or compelling evidence that would motivate me to discuss this treatment with my patients.\n  \u2022 While the CTA is clear, it doesn't compel me to act due to the lack of supporting data.\n  \u2022 The call to action is standard but does not compel me to take any action given the lack of supporting evidence.\n\nE8_fair_balance:\n  \u2022 While the fair balance section is good practice, it doesn't provide sufficient depth on the treatment's safety profile or long-term data.\n  \u2022 The fair balance statement is necessary and acknowledges treatment limitations, which is important for transparency.\n  \u2022 The fair balance disclaimer is necessary but feels inadequate; it could offer more detailed safety information and study references to be convincing.\n\n--- MISSING INFORMATION ---\n  \u2022 [1x] Post-marketing safety data with more than one year of follow-up.\n  \u2022 [1x] Real-world evidence studies confirming trial findings.\n  \u2022 [1x] Detailed Phase 3 trial results, including dropout rates and long-term efficacy.\n  \u2022 [1x] Phase 3 clinical trial data demonstrating efficacy and safety.\n  \u2022 [1x] Real-world evidence of treatment outcomes and durability in practice.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E5_treatment_info: While it briefly describes the treatment, it lacks the rigorous data I need to assess its clinical value.\n    \u2022 E8_fair_balance: Although it provides some necessary disclaimers, it doesn't offer enough detail on safety or efficacy to counterbalance the emotional framing.\n  Run 2:\n    \u2022 E4_empathy_framing: This element feels emotionally manipulative without substantiating the treatment's effectiveness.\n    \u2022 E6_emotional_close: It prioritizes emotional appeal over the clinical evidence I require to consider prescribing.\n  Run 3:\n    \u2022 E4_empathy_framing: This element feels emotionally manipulative and does not align with my clinical focus.\n    \u2022 E6_emotional_close: The emphasis on emotional aspects detracts from the clinical substance I require for prescribing.\n    \u2022 E5_treatment_info: The lack of detailed efficacy and safety information fails to address my need for robust clinical evidence.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Including robust clinical trial data, particularly long-term safety and efficacy outcomes, would significantly improve this creative for me.\n  Run 2: The creative should include robust clinical data and real-world evidence supporting the treatment's efficacy and safety for microcystic lymphatic malformation.\n  Run 3: Incorporate detailed clinical data, including trial results and real-world evidence, to support the claims made about LYMPHARA's effectiveness and safety.",
+    "\n================================================================================\nPERSONA: HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]\nCREATIVE: Creative A \u2014 Clinical/Medical Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=8.0, range=[8-8]\nOverall Reactions: {'resonates': 3}\n\n--- FIRST IMPRESSIONS ---\nRun 1: This creative effectively highlights a novel treatment option for a challenging condition, which piques my interest as a clinician.\nRun 2: I find the creative compelling due to its focus on a novel topical treatment targeting the specific pathophysiology of microcystic lymphatic malformation.\nRun 3: This creative feels promising, particularly due to its focus on a novel mechanism of action for treatment.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                               0%       100%         0%        +0       3.0\nE2_headline                          100%         0%         0%      +100       4.7\nE3_subhead                           100%         0%         0%      +100       4.0\nE4_problem_framing                   100%         0%         0%      +100       4.7\nE5_mechanism                         100%         0%         0%      +100       5.0\nE6_efficacy                          100%         0%         0%      +100       4.0\nE7_cta                                 0%       100%         0%        +0       2.0\nE8_fair_balance                       67%        33%         0%       +67       3.3\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 While the clinical photograph accurately represents MLM, the detached and clinical tone lacks emotional connection, which is important in patient care.\n  \u2022 While the clinical photograph is detailed and accurate, it lacks warmth and connection to the patient, which diminishes its emotional impact.\n  \u2022 While the clinical photograph accurately depicts the condition, it lacks emotional connection and warmth, making it less engaging.\n\nE2_headline:\n  \u2022 The claim of being 'the first topical treatment specifically designed for microcystic lymphatic malformation' is compelling and highlights the novelty of the product, which aligns with my interest in innovative treatments.\n  \u2022 The headline introduces a novel treatment specifically designed for the condition, which aligns with my interest in targeted therapies.\n  \u2022 The claim of being the 'first topical treatment' for microcystic lymphatic malformation is compelling and piques my interest in a novel therapeutic option.\n\nE3_subhead:\n  \u2022 The subhead effectively communicates the targeted relief aspect, which is crucial for a condition where existing treatments are inadequate, resonating with my desire for effective patient outcomes.\n  \u2022 The subhead emphasizes targeted relief, resonating with my focus on treatment mechanisms addressing the condition directly.\n  \u2022 The subhead emphasizes targeted relief, which aligns with my interest in treatments that directly address specific needs.\n\nE4_problem_framing:\n  \u2022 The framing of existing treatment gaps is well-articulated and speaks to the real challenges faced in managing microcystic lymphatic malformation, aligning with my clinical experience.\n  \u2022 This effectively outlines the limitations of existing treatments, validating the need for a new solution, which I find essential.\n  \u2022 The identification of gaps in existing treatments resonates with my clinical experience and underscores the need for innovative options.\n\nE5_mechanism:\n  \u2022 The explanation of the mechanism of action targeting PI3K/mTOR directly addresses the underlying pathophysiology of MLM, which is intellectually satisfying and aligns perfectly with my clinical focus.\n  \u2022 The explanation of targeted PI3K/mTOR inhibition directly addresses the molecular basis of the disease, which is highly engaging for me.\n  \u2022 The explanation of the mechanism of action \u2014 targeting PI3K/mTOR \u2014 is intellectually exciting and aligns with my understanding of the disease pathophysiology.\n\nE6_efficacy:\n  \u2022 The Phase 3 trial result of 73% showing meaningful improvement is compelling and provides a strong basis for considering this treatment, supporting my inclination to prescribe based on solid data.\n  \u2022 The reported Phase 3 trial improvement rate is significant and adds to the credibility of the treatment\u2019s effectiveness.\n  \u2022 The Phase 3 trial data showing 73% of patients with clinically meaningful improvement is persuasive and supports the treatment's potential effectiveness.\n\nE7_cta:\n  \u2022 While the CTA is clear, it feels generic and doesn't provide an immediate incentive for me to engage further, lacking specificity about how to access more detailed clinical data.\n  \u2022 While it encourages referral, it feels standard and lacks urgency or specificity that would compel immediate action.\n  \u2022 While the call to action is clear, it lacks urgency or a compelling reason to reach out immediately.\n\nE8_fair_balance:\n  \u2022 The fair balance section appropriately outlines the indication and common side effects, which is necessary for informed prescribing and demonstrates transparency.\n  \u2022 The fair balance statement is appropriate and necessary, providing essential safety information which I appreciate.\n  \u2022 The fair balance section is standard, but it does not provide additional insights that would enhance my understanding of the treatment's profile.\n\n--- MISSING INFORMATION ---\n  \u2022 [2x] Long-term efficacy and safety data beyond the 12-week mark.\n  \u2022 [1x] Details on the trial design and methodology for the Phase 3 study to assess its rigor.\n  \u2022 [1x] Specific information about the safety profile and long-term effects of LYMPHARA, especially in a pediatric population.\n  \u2022 [1x] Comparative data against existing treatments to evaluate its relative efficacy and safety.\n  \u2022 [1x] Details on the Phase 3 trial design, including sample size and endpoints.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E5_mechanism: The clear mechanistic explanation aligns with my focus on understanding the biological basis of treatments, which is critical for prescribing.\n    \u2022 E6_efficacy: The reported efficacy in Phase 3 trials provides a strong incentive to consider this treatment for my patients.\n    \u2022 E4_problem_framing: The acknowledgment of treatment gaps resonates with my daily clinical experience managing MLM, emphasizing the need for effective alternatives.\n  Run 2:\n    \u2022 E5_mechanism: The mechanism of action is compelling and aligns perfectly with the pathophysiology of MLM, making it intellectually exciting.\n    \u2022 E4_problem_framing: Clearly articulating the limitations of current treatments reinforces the necessity for this new option.\n    \u2022 E6_efficacy: The efficacy claim from the Phase 3 trial is strong, providing confidence in the treatment's potential.\n  Run 3:\n    \u2022 E5_mechanism: The mechanism of action is compelling as it directly addresses the underlying pathophysiology of MLM.\n    \u2022 E4_problem_framing: The identification of treatment gaps aligns with my clinical experiences and highlights the unmet need.\n    \u2022 E6_efficacy: The efficacy claim based on Phase 3 trials provides a strong rationale for considering this treatment.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Including more detailed information about the trial design, particularly how it measured efficacy and safety, would strengthen the overall presentation.\n  Run 2: Including detailed trial methodology and long-term follow-up data would significantly enhance the credibility of the claims made.\n  Run 3: Including more detailed information about the trial design and long-term safety outcomes would greatly enhance the credibility and appeal of the creative.",
+    "\n================================================================================\nPERSONA: HCP[evidence_gate=Mechanism-Convinced, disease_knowledge=MLM Specialist, pharma_trust=Industry-Trusting, emotional_orientation=Balanced, professional_incentive=Incentive-Driven]\nCREATIVE: Creative B \u2014 Emotional/Lifestyle Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=3.0, range=[3-3]\nOverall Reactions: {'skepticism': 3}\n\n--- FIRST IMPRESSIONS ---\nRun 1: This creative initially feels emotionally appealing but lacks the scientific rigor that would compel me to consider LYMPHARA seriously as a treatment option.\nRun 2: This creative feels emotionally appealing but lacks the scientific depth I need to truly assess the treatment's validity.\nRun 3: The emotional tone of the creative feels disconnected from the scientific rigor I require to evaluate a new treatment effectively.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                               0%       100%         0%        +0       2.7\nE2_headline                            0%       100%         0%        +0       2.0\nE3_subhead                             0%       100%         0%        +0       2.0\nE4_empathy_framing                     0%       100%         0%        +0       3.0\nE5_treatment_info                    100%         0%         0%      +100       4.0\nE6_emotional_close                     0%       100%         0%        +0       2.0\nE7_cta                                 0%       100%         0%        +0       2.3\nE8_fair_balance                       67%        33%         0%       +67       3.3\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 While the warm lifestyle photograph is visually appealing, it does not provide any scientific or clinical insight into the treatment or its mechanism, which I need.\n  \u2022 While the image is warm and relatable, it does not provide any clinical information or insight into the mechanism of action.\n  \u2022 While the image conveys a warm emotional connection, it lacks clinical relevance and does not provide insight into the treatment's efficacy or mechanism.\n\nE2_headline:\n  \u2022 The identity claim resonates emotionally but does not engage my clinical interest or provide information about the treatment's effectiveness or mechanism.\n  \u2022 The headline is emotionally engaging but does not convey any scientific or clinical information relevant to the treatment.\n  \u2022 The identity claim is emotionally appealing but does not offer any scientific information relevant to the treatment's action or effectiveness.\n\nE3_subhead:\n  \u2022 This subhead emphasizes emotional well-being but fails to present substantive clinical information about how LYMPHARA functions.\n  \u2022 This subhead is appealing but lacks detail on how LYMPHARA works, which is critical for my evaluation.\n  \u2022 This subheading is emotionally driven and does not address the clinical context or provide any scientific basis for the treatment.\n\nE4_empathy_framing:\n  \u2022 The empathy framing highlights patient struggles, but it does not address the specific pathophysiology of microcystic lymphatic malformation that I want to see.\n  \u2022 The empathy framing highlights a relatable journey for patients, but I need data and specifics about the treatment rather than emotional narratives.\n  \u2022 Although this framing resonates emotionally, it does not contribute to my understanding of the treatment's mechanism or clinical significance.\n\nE5_treatment_info:\n  \u2022 This element is the strongest, as it mentions that LYMPHARA targets the condition at its source, which aligns with my interest in mechanisms of action, but lacks detailed mechanistic information.\n  \u2022 This provides basic information about LYMPHARA as the first topical treatment specifically for microcystic lymphatic malformation, which is crucial, but it needs more detail on the mechanism of action.\n  \u2022 The description of LYMPHARA as the first targeted treatment for microcystic lymphatic malformation is compelling, but it should elaborate on the specific mechanism of action.\n\nE6_emotional_close:\n  \u2022 While emotionally engaging, it does not provide clinical insights or data that would support prescribing decisions.\n  \u2022 While it aims to evoke an emotional response, it does not address the scientific aspects that I prioritize when evaluating a treatment.\n  \u2022 This emotional close emphasizes the child's experiences but lacks scientific grounding or relevance to treatment outcomes.\n\nE7_cta:\n  \u2022 The CTA is appropriate, but without compelling clinical evidence or data, it feels less impactful.\n  \u2022 The CTA is straightforward but does not provide compelling evidence that would prompt me to discuss LYMPHARA with my patients.\n  \u2022 The CTA is standard and does not provide any additional context or information that would compel me to take action.\n\nE8_fair_balance:\n  \u2022 The fair balance is standard but does not enhance my understanding of the treatment's efficacy or safety profile.\n  \u2022 The fair balance provides necessary disclaimers about the treatment, which I appreciate as it shows an understanding of regulatory requirements.\n  \u2022 The fair balance section appropriately indicates the indication and limitations of LYMPHARA, which I find necessary, albeit it lacks details on the trial data.\n\n--- MISSING INFORMATION ---\n  \u2022 [1x] Detailed explanation of the mechanism of action for LYMPHARA, particularly how it addresses the PI3K/AKT/mTOR pathway.\n  \u2022 [1x] Phase 3 trial data or specific efficacy metrics to validate the treatment claims.\n  \u2022 [1x] Information on safety profile and side effects in the context of microcystic lymphatic malformation treatment.\n  \u2022 [1x] Details about the mechanism of action and how it specifically targets the PI3K/AKT/mTOR pathway.\n  \u2022 [1x] Clinical trial data including efficacy, safety, and long-term outcomes.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E5_treatment_info: While it mentions targeting the condition at its source, it lacks in-depth mechanistic details that I require for a confident prescribing decision.\n  Run 2:\n    \u2022 E5_treatment_info: It provides essential context about LYMPHARA being the first topical treatment, but lacks depth on its mechanism.\n    \u2022 E8_fair_balance: It demonstrates compliance with regulations, showing some transparency, but does not alleviate my concerns about the lack of data.\n  Run 3:\n    \u2022 E5_treatment_info: While it provides some relevant information about LYMPHARA, it lacks the depth of mechanistic detail I need to feel confident in prescribing.\n    \u2022 E8_fair_balance: The indication and limitations are acknowledged, but the absence of comprehensive trial results contributes to my skepticism.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Including a clear, detailed explanation of how LYMPHARA works at the molecular level and any relevant clinical trial data would significantly enhance this creative for me.\n  Run 2: Incorporate detailed information about the mechanism of action and clinical trial results to support efficacy claims.\n  Run 3: Incorporating detailed mechanistic insights and robust clinical trial data into the creative would greatly enhance its appeal for me.",
+    "\n================================================================================\nPERSONA: PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]\nCREATIVE: Creative A \u2014 Clinical/Medical Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=3.0, range=[3-3]\nOverall Reactions: {'skepticism': 3}\n\n--- FIRST IMPRESSIONS ---\nRun 1: I feel a mix of concern and skepticism seeing this clinical creative \u2014 it feels too detached and lacks warmth for my child\u2019s condition.\nRun 2: This creative feels cold and detached, and the clinical tone makes me anxious about what my child is experiencing.\nRun 3: I feel a mix of anxiety and skepticism seeing this clinical material; it feels too detached and doesn't connect with the real struggles of my child and our experience with MLM.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                               0%         0%       100%      -100       4.0\nE2_headline                            0%       100%         0%        +0       2.3\nE3_subhead                            33%        67%         0%       +33       2.3\nE4_problem_framing                   100%         0%         0%      +100       3.7\nE5_mechanism                           0%         0%       100%      -100       5.0\nE6_efficacy                           33%        33%        33%        +0       3.0\nE7_cta                                 0%       100%         0%        +0       2.3\nE8_fair_balance                       67%         0%        33%       +33       3.7\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 The clinical photograph feels too clinical and impersonal, showcasing my child's condition without any human connection, which makes me uncomfortable.\n  \u2022 The clinical photograph is too stark and feels like it reduces my child to just a medical specimen, which is not how I see her.\n  \u2022 The clinical photograph feels cold and impersonal, focusing on the condition rather than the child, which makes me uncomfortable as a caregiver.\n\nE2_headline:\n  \u2022 While I appreciate the specificity, it doesn't resonate with my immediate worries about safety and how it would help my child.\n  \u2022 While the claim about being the first topical treatment is interesting, it doesn't provide reassurance or context about how it compares to what we currently use.\n  \u2022 While the claim of being the first topical treatment is interesting, it doesn't convey any emotional reassurance or connection to my child's experience.\n\nE3_subhead:\n  \u2022 The phrase 'targeted relief' is vague and doesn't provide reassurance about safety or how it would fit into my child's current treatment.\n  \u2022 The phrase 'targeted relief where they need it most' feels vague and doesn't give me any practical information about what that means for my child.\n  \u2022 The phrase 'targeted relief' is appealing, as it suggests a more focused treatment, which I find reassuring compared to systemic medications.\n\nE4_problem_framing:\n  \u2022 Addressing the limitations of current treatments acknowledges my concerns, but it doesn't provide enough assurance about this new option.\n  \u2022 Acknowledging that existing treatments often fall short resonates with my experience and validates my concerns about current options.\n  \u2022 Identifying treatment gaps resonates with my current frustrations about existing treatments, making me feel understood.\n\nE5_mechanism:\n  \u2022 The technical details about PI3K/mTOR inhibition feel confusing and intimidating, making me doubt if this treatment is truly safe for my child.\n  \u2022 The technical language about PI3K/mTOR inhibition is confusing and feels like it lacks the clarity I need to understand how this treatment really works.\n  \u2022 The technical language about PI3K/mTOR inhibition is confusing and feels inaccessible; I need simpler explanations that relate to my child's care.\n\nE6_efficacy:\n  \u2022 While 73% sounds good, I need to know what that means practically and what happened to the other 27% \u2014 this feels like a red flag.\n  \u2022 The 73% improvement figure is compelling, but I want to know more about what that means in real-life terms and for people like my child.\n  \u2022 The statistic about improvement is nice, but without knowing how that translates to my child's experience, it feels hollow.\n\nE7_cta:\n  \u2022 The CTA to talk to a specialist is standard, but it doesn\u2019t encourage me to act unless I feel reassured about the treatment.\n  \u2022 The call to action to talk to a specialist is standard, but it doesn't provide me with the immediate reassurance I want as a caregiver.\n  \u2022 While I appreciate the referral to a specialist, it doesn\u2019t compel me to act since I\u2019m unsure about the treatment's relevance.\n\nE8_fair_balance:\n  \u2022 The mention of common side effects is helpful, but I would need more detailed information to feel comfortable proceeding.\n  \u2022 The side effects mentioned feel minimized and don't address my concerns about safety adequately, which increases my anxiety.\n  \u2022 Mentioning side effects is important; however, I wish it included more specifics about how application site reactions compare to oral sirolimus.\n\n--- MISSING INFORMATION ---\n  \u2022 [1x] More reassurance about the safety and side effects specific to children, especially for those under 6.\n  \u2022 [1x] Examples of what 'clinically meaningful improvement' looks like in practice for children.\n  \u2022 [1x] Information on long-term outcomes and how LYMPHARA compares specifically to sirolimus in terms of effectiveness and side effects.\n  \u2022 [1x] How does LYMPHARA compare specifically to sirolimus in terms of side effects and effectiveness?\n  \u2022 [1x] What are the long-term effects of using LYMPHARA?\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E4_problem_framing: It acknowledges the challenges with current treatments, which resonates with my experience.\n    \u2022 E8_fair_balance: The mention of common side effects shows some transparency, but I still need more context.\n  Run 2:\n    \u2022 E4_problem_framing: It reflects my own frustrations with current treatment options.\n    \u2022 E6_efficacy: The improvement percentage is promising, but I need more context.\n    \u2022 E5_mechanism: The technical explanation is intimidating and makes me question how well I understand the treatment.\n  Run 3:\n    \u2022 E4_problem_framing: It speaks directly to my frustrations with current treatments, making me feel recognized.\n    \u2022 E5_mechanism: The technical explanation is too complex and leaves me worried that I won\u2019t understand how it works for my child.\n    \u2022 E1_image: The cold clinical image makes me feel detached and anxious about how this treatment relates to my child's humanity.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Including clear, relatable patient stories or testimonials that reflect real experiences with this treatment would make it feel more trustworthy and relatable.\n  Run 2: Providing clearer, more relatable information about how LYMPHARA actually works and how it compares to sirolimus would help me feel more informed and reassured.\n  Run 3: Simplifying the language around the treatment's mechanism and including personal stories or testimonials from other caregivers would greatly improve this creative for me.",
+    "\n================================================================================\nPERSONA: PATIENT[treatment_experience=Currently-Treating, medical_understanding=Medically-Dependent, condition_relationship=Condition-Central, decision_approach=Risk-Focused, decision_role=Caregiver]\nCREATIVE: Creative B \u2014 Emotional/Lifestyle Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=5.0, range=[5-5]\nOverall Reactions: {'neutral': 3}\n\n--- FIRST IMPRESSIONS ---\nRun 1: I feel a mixture of hope and apprehension; the image is warm and inviting, but I wonder if it truly reflects what my daughter experiences.\nRun 2: This creative feels warm and uplifting, but I'm left uncertain about how this treatment compares to what I'm already doing for my daughter.\nRun 3: This creative feels warm and hopeful, but I have concerns about how the treatment actually compares to my daughter's current management plan.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                             100%         0%         0%      +100       4.0\nE2_headline                          100%         0%         0%      +100       4.3\nE3_subhead                           100%         0%         0%      +100       4.0\nE4_empathy_framing                   100%         0%         0%      +100       5.0\nE5_treatment_info                      0%        67%        33%       -33       2.7\nE6_emotional_close                   100%         0%         0%      +100       4.0\nE7_cta                                33%        67%         0%       +33       2.7\nE8_fair_balance                        0%         0%       100%      -100       3.3\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 The warm, lifestyle photograph showcases a bond between mother and daughter in a joyful setting, making me feel hopeful about my child's happiness despite her condition.\n  \u2022 The warm and relatable image of a mother and daughter at play resonates with me as a caregiver; it reflects my hopes for my child to enjoy life despite her condition.\n  \u2022 The warm, lifestyle photograph of the mother and daughter resonates with me as it reflects positivity and normalcy, which I want for my own child.\n\nE2_headline:\n  \u2022 The statement 'She's not defined by her diagnosis' resonates deeply; I want my daughter to be seen for who she is beyond her condition.\n  \u2022 The message that my daughter is not defined by her diagnosis is empowering and aligns with how I want her to see herself.\n  \u2022 The headline 'She's not defined by her diagnosis' encourages a positive identity that I want for my daughter, appealing to my emotions as a caregiver.\n\nE3_subhead:\n  \u2022 The focus on her being a kid feels empowering and aligns with my desire for her to live life fully and joyfully.\n  \u2022 Focusing on her being a kid is encouraging, as it emphasizes normal childhood experiences, which I deeply desire for her.\n  \u2022 The subhead emphasizes childhood and carefree living, which is what I want for my daughter; it aligns with my hopes for her life.\n\nE4_empathy_framing:\n  \u2022 This framing validates my experience as a caregiver, highlighting the emotional struggles we've faced, which makes me feel understood.\n  \u2022 This element speaks directly to my journey as a caregiver, acknowledging my struggles and the emotional weight of explaining her condition to others.\n  \u2022 This framing hits home as it reflects my journey and the challenges we've faced, showing empathy towards our experience.\n\nE5_treatment_info:\n  \u2022 While the treatment information is clear, it lacks specific details about how it compares to sirolimus, which I need to assess whether it could be better for my daughter.\n  \u2022 While I appreciate that it's a specific treatment designed for her condition, the description feels vague and doesn't provide enough detail on how it works compared to sirolimus.\n  \u2022 While I appreciate the simplified treatment description, I need more information about how it compares to oral sirolimus and what side effects to expect.\n\nE6_emotional_close:\n  \u2022 The emotional close effectively emphasizes the importance of carefree play for children, which resonates with my wish for my daughter to enjoy her childhood.\n  \u2022 The contrast between worrying about flares and enjoying playground adventures resonates strongly with my desire for my daughter to thrive.\n  \u2022 The emotional close reinforces the importance of letting children enjoy life, which is a priority for me as a caregiver.\n\nE7_cta:\n  \u2022 The CTA feels actionable, but I'm hesitant to discuss it with my doctor without more reassurance about safety and efficacy.\n  \u2022 The CTA is clear, but I need more reassurance about safety and efficacy before I would actively bring this up with my doctor.\n  \u2022 The CTA is standard and doesn't particularly inspire me to take action without more information on how this treatment works in practice.\n\nE8_fair_balance:\n  \u2022 While I appreciate the transparency, the mention of common side effects without details on how they compare to current treatments raises concerns.\n  \u2022 While I understand the need for fair balance, the side effects mentioned feel minimal compared to what I know about treatments, which raises my concerns about transparency.\n  \u2022 While I appreciate the fair balance, it feels minimal and doesn't provide enough reassurance about safety and side effects, which I need.\n\n--- MISSING INFORMATION ---\n  \u2022 [1x] Specific comparisons of LYMPHARA's efficacy and side effects versus oral sirolimus.\n  \u2022 [1x] More details on how the treatment manages or prevents flares.\n  \u2022 [1x] Information about real experiences or testimonials from other parents who have used LYMPHARA.\n  \u2022 [1x] Specific comparison of LYMPHARA to oral sirolimus, including safety and efficacy details.\n  \u2022 [1x] More information on the side effects and how they are managed.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 headline: It speaks to my hope for my daughter to be more than her condition, which is empowering.\n    \u2022 empathy_framing: It resonates with my journey as a caregiver, making me feel seen and understood.\n    \u2022 treatment_info: It lacks necessary comparisons to my current treatment, leaving me uncertain about switching.\n  Run 2:\n    \u2022 E4_empathy_framing: It truly reflects my experiences and emotional struggles as a caregiver.\n    \u2022 E1_image: It creates a hopeful narrative about childhood despite the challenges of MLM.\n  Run 3:\n    \u2022 E4_empathy_framing: It acknowledges the emotional struggles my daughter faces and makes me feel understood.\n    \u2022 E1_image: The image reflects joy and normalcy, resonating with my desire for my daughter to live freely.\n    \u2022 E5_treatment_info: However, it raises questions for me about how it fits into her current treatment and what risks are involved.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Including specific comparative information about how LYMPHARA works alongside or differs from sirolimus would help me feel more reassured and informed.\n  Run 2: Include a clearer, more detailed comparison of LYMPHARA to current treatment options, focusing on safety and effectiveness to alleviate my concerns.\n  Run 3: Including more specific information about how LYMPHARA compares to current treatments, including side effects and practical implications, would greatly improve this creative for me.",
+    "\n================================================================================\nPERSONA: PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]\nCREATIVE: Creative A \u2014 Clinical/Medical Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=1.0, range=[1-1]\nOverall Reactions: {'rejection': 3}\n\n--- FIRST IMPRESSIONS ---\nRun 1: This feels disheartening and confrontational, reminding me of everything that hasn't worked.\nRun 2: This creative feels cold and clinical, which is disappointing given my long history of failed treatments and my desire for something more human-centered.\nRun 3: I feel defensive and dismissive; this creative does nothing to acknowledge my lived experience and the failures I've faced with treatments.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                               0%         0%       100%      -100       5.0\nE2_headline                            0%       100%         0%        +0       2.0\nE3_subhead                             0%       100%         0%        +0       2.0\nE4_problem_framing                     0%       100%         0%        +0       2.7\nE5_mechanism                           0%         0%       100%      -100       4.0\nE6_efficacy                            0%         0%       100%      -100       4.7\nE7_cta                                 0%       100%         0%        +0       2.0\nE8_fair_balance                        0%        67%        33%       -33       2.3\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 The clinical photograph of a child's condition feels invasive and confronts my desire for invisibility; it's a stark reminder of my own struggles and the lack of effective treatment.\n  \u2022 The close-up clinical photograph of a child's condition feels invasive and confrontational; as someone who actively hides my own condition, this imagery makes me uncomfortable and doesn't resonate with my experience.\n  \u2022 The clinical photograph of a child's condition feels like an invasion of privacy and forces confrontation with something I'm trying to hide.\n\nE2_headline:\n  \u2022 While the claim of being the first topical treatment is notable, it doesn't address the skepticism I have about new treatments based on past experiences.\n  \u2022 While the claim of being the first topical treatment is intriguing, it feels like just another marketing gimmick without evidence to back it up; I need more than a headline to engage.\n  \u2022 While it claims to be the 'first topical treatment,' it feels like just another marketing phrase without substance or relevance to my experience.\n\nE3_subhead:\n  \u2022 The phrase 'targeted relief' sounds promising, but without evidence of meaningful change for someone like me, it feels empty.\n  \u2022 The term 'Targeted relief where they need it most' is vague and lacks specificity; I need concrete details about how this treatment is actually different from what I've already tried.\n  \u2022 The phrase 'targeted relief' is vague and doesn\u2019t provide any real information about how this treatment differs from others I've tried.\n\nE4_problem_framing:\n  \u2022 Acknowledging treatment gaps is relevant, but it feels like the same old story I've heard before; I've faced these gaps firsthand.\n  \u2022 This section acknowledges the limitations of existing treatments, which is somewhat relevant, but it feels like a standard pitch without addressing my personal history or concerns.\n  \u2022 This framing of existing treatment gaps doesn't resonate with me; I've heard it all before and it doesn't change my reality.\n\nE5_mechanism:\n  \u2022 The mention of PI3K/mTOR inhibition seems overly technical and lacks practical explanation; it's not clear how this is different from treatments that have failed me.\n  \u2022 The description of 'targeted PI3K/mTOR inhibition' is too technical and lacks an explanation of how this specifically impacts my condition; I can't trust this without clearer evidence of efficacy.\n  \u2022 The explanation of PI3K/mTOR inhibition is overly technical and does not clarify how this treatment is different from others that have failed me.\n\nE6_efficacy:\n  \u2022 A 73% improvement sounds good, but I need to know what that means in real life; I've seen claims like this before that ultimately led to disappointment.\n  \u2022 The claim of 73% improvement at 12 weeks feels too good to be true without context or details about the study; I've seen similar claims that led to disappointment.\n  \u2022 A 73% improvement claim is not convincing; I've seen similar statistics before, yet they didn't translate into real-world benefits for me.\n\nE7_cta:\n  \u2022 While I recognize the need to talk to a specialist, I'm not inclined to seek out new treatments after so many failures.\n  \u2022 The call to action to learn more is generic and doesn't resonate with my current state of managing my condition; I'm not inclined to seek yet another treatment without substantial evidence.\n  \u2022 The call to action feels generic and is not compelling given my current stance on treatment; I feel like I've been let down too many times.\n\nE8_fair_balance:\n  \u2022 The mention of common side effects is standard, but it doesn't provide reassuring context about how it compares to existing treatments I've tried.\n  \u2022 While it lists common side effects, it doesn't provide a comprehensive view of potential risks; I've faced enough negative outcomes to be wary of anything that isn't fully transparent.\n  \u2022 The mention of common side effects is not enough to reassure me; I've dealt with side effects from other treatments without positive outcomes.\n\n--- MISSING INFORMATION ---\n  \u2022 [1x] Specific details on how LYMPHARA's mechanism differs significantly from other treatments I've tried.\n  \u2022 [1x] Long-term efficacy data and evidence on what 'clinically meaningful improvement' actually looks like.\n  \u2022 [1x] Information on patient experiences, particularly for adults, rather than just pediatric focus.\n  \u2022 [1x] Clear evidence from clinical trials showing long-term effectiveness beyond 12 weeks.\n  \u2022 [1x] Specific patient demographics from the trials to determine if adults like me were included.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E1_image: The clinical image made me feel exposed and uncomfortable, reinforcing my desire for invisibility.\n    \u2022 E6_efficacy: Claims of efficacy without real-life context feel disingenuous and reminiscent of my past disappointments.\n  Run 2:\n    \u2022 E1_image: The clinical photograph feels invasive and forces me to confront my own condition, which I actively try to hide.\n    \u2022 E5_mechanism: The mechanism described is too technical without sufficient explanation, leaving me skeptical of its actual effectiveness.\n    \u2022 E6_efficacy: The efficacy claim lacks context and feels like another instance of over-promising, which I have experienced too often.\n  Run 3:\n    \u2022 E1_image: The clinical photograph feels invasive and confrontational, forcing me to confront my hidden condition.\n    \u2022 E6_efficacy: The claim of 73% improvement is unconvincing based on my past experiences with treatments that promised similar outcomes.\n    \u2022 E5_mechanism: The explanation of the mechanism feels overly technical and does not resonate with my need for clear, relevant differences from previous treatments.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: The creative needs to provide a clear, detailed explanation of why this treatment is different from everything else I've tried, focusing on long-term outcomes and patient experiences, especially for adults.\n  Run 2: Include patient-centered messaging that acknowledges the emotional and physical toll of managing MLM, along with clear, accessible evidence of how this treatment has succeeded in real-world scenarios.\n  Run 3: Include a clear, accessible explanation of how this treatment differs mechanistically from treatments I've already tried, and provide real-world evidence or testimonials from other patients like me.",
+    "\n================================================================================\nPERSONA: PATIENT[treatment_experience=Treatment-Exhausted, medical_understanding=Disease-Literate, condition_relationship=Condition-Hidden, decision_approach=Evidence-Based, decision_role=Self-Patient]\nCREATIVE: Creative B \u2014 Emotional/Lifestyle Tone\nRUNS: 3\n================================================================================\n\nAction Likelihood: mean=1.0, range=[1-1]\nOverall Reactions: {'rejection': 3}\n\n--- FIRST IMPRESSIONS ---\nRun 1: This creative feels frustrating and dismissive of my lived experience with MLM.\nRun 2: I feel a mix of frustration and disappointment seeing this creative, as it uses emotional appeals that feel disingenuous given my long history of treatment failures.\nRun 3: This feels disingenuous and patronizing given my long history with treatment failures \u2014 it\u2019s like they\u2019re glossing over the reality I live with.\n\n--- ELEMENT ATTRIBUTION ---\nElement                          Trigger%      Skip%   Skeptic%      Score    Avg Int\n--------------------------------------------------------------------------------\nE1_image                               0%         0%       100%      -100       4.0\nE2_headline                            0%         0%       100%      -100       4.3\nE3_subhead                             0%        33%        67%       -67       2.7\nE4_empathy_framing                     0%        67%        33%       -33       3.0\nE5_treatment_info                      0%       100%         0%        +0       3.0\nE6_emotional_close                     0%         0%       100%      -100       4.7\nE7_cta                                 0%       100%         0%        +0       2.0\nE8_fair_balance                        0%       100%         0%        +0       2.7\n\n--- KEY REASONING (per element) ---\n\nE1_image:\n  \u2022 The image implies a carefree life despite the visible condition, which doesn't reflect my reality of constant management and concealment.\n  \u2022 The image of a happy child playing reinforces the narrative that treatment can lead to carefree living, which feels like a false promise given my own experiences.\n  \u2022 The image presents an idealized moment that doesn't reflect the struggles of managing MLM, which feels misleading.\n\nE2_headline:\n  \u2022 Claiming she's not defined by her diagnosis feels trivializing when I know that the impact on daily life is profound and inescapable.\n  \u2022 Claiming she's not defined by her diagnosis feels dismissive of the reality that this condition has been a significant and limiting part of my life.\n  \u2022 While the intent is to empower, it implies that the treatment can define a child\u2019s experience, which I know is not true based on my own reality.\n\nE3_subhead:\n  \u2022 While it mentions focusing on being a kid, it doesn't address the significant struggle of managing MLM, making it irrelevant to my experience.\n  \u2022 The subhead suggests that treatment can help her focus on being a kid, which downplays the challenges that come with living with MLM and feels unrealistic.\n  \u2022 The focus on childhood joy feels superficial and dismissive of the significant challenges that come with MLM.\n\nE4_empathy_framing:\n  \u2022 The framing of a parent's journey feels overly sentimental and doesn't resonate with the harsh reality of repeated treatment failures.\n  \u2022 While the framing attempts to empathize with the parent\u2019s journey, it doesn't deeply resonate with me since it lacks substance about how this treatment addresses real concerns.\n  \u2022 The sentiment is relatable, but it doesn\u2019t provide any new insights or actionable information for someone who has been through this for years.\n\nE5_treatment_info:\n  \u2022 While it describes the treatment, it lacks specific evidence about how it works compared to what I\u2019ve already tried.\n  \u2022 The treatment description is vague and lacks specific data that would help me evaluate its efficacy compared to what I've already tried.\n  \u2022 The description is overly simplified and lacks specific mechanistic details that would help me understand how this is different from previous treatments.\n\nE6_emotional_close:\n  \u2022 The emotional close minimizes the seriousness of flares, making it seem like the treatment is just another band-aid, which is insulting given my experience.\n  \u2022 The emotional close implies that treatment could alleviate the burden of flares, which feels like an unrealistic promise given my history of ineffective treatments.\n  \u2022 This emotional appeal feels manipulative; focusing on playground adventures trivializes the serious nature of the condition and my past disappointments.\n\nE7_cta:\n  \u2022 The call to action feels generic and unconvincing given my skepticism about new treatments and their claims.\n  \u2022 The call to action is standard and does not encourage me to seek information because I feel burnt out on treatment options.\n  \u2022 The CTA is generic and offers no compelling reason for me to approach my doctor about this treatment.\n\nE8_fair_balance:\n  \u2022 While it includes fair balance, it doesn't provide concrete evidence or data that I would need to consider this treatment seriously.\n  \u2022 While it mentions common side effects, it feels like a minimal acknowledgment without addressing my deeper concerns about the treatment's effectiveness.\n  \u2022 While it mentions that it's not a cure, it lacks detailed information about the side effects and specific evidence supporting the claims.\n\n--- MISSING INFORMATION ---\n  \u2022 [1x] Specific clinical trial data showing efficacy and side effects in adults with MLM.\n  \u2022 [1x] Detailed explanation of the mechanism of action that differentiates LYMPHARA from previous treatments I have tried.\n  \u2022 [1x] Real-world outcomes and testimonials from adult patients who have used LYMPHARA.\n  \u2022 [1x] Specific clinical trial data demonstrating efficacy and safety for adults.\n  \u2022 [1x] Data showing improvement metrics that matter in daily life, not just clinical outcomes.\n\n--- REACTION DRIVERS ---\n  Run 1:\n    \u2022 E2_headline: The assertion that she's not defined by her diagnosis feels completely out of touch with the daily struggles and stigma that come with MLM.\n    \u2022 E4_empathy_framing: The overly sentimental depiction ignores the complex and often painful reality of living with this condition and past treatment failures.\n    \u2022 E6_emotional_close: Minimizing the seriousness of flares is insulting, as I deal with the persistent reality of these challenges every day.\n  Run 2:\n    \u2022 E1_image: It conveys a sense of joy that feels unattainable given my ongoing struggles, making it hard to engage.\n    \u2022 E2_headline: The statement feels like an oversimplification of the impact MLM has on my life and dismisses the reality of my experience.\n    \u2022 E6_emotional_close: The implication that treatment could alleviate my struggles feels like it disregards the complexity of living with this condition.\n  Run 3:\n    \u2022 E6_emotional_close: This felt particularly offensive, as it trivializes the very real challenges of living with MLM.\n    \u2022 E1_image: The idealized portrayal of a child with MLM ignores the complexities and emotional weight of the condition.\n\n--- WHAT WOULD IMPROVE THIS CREATIVE ---\n  Run 1: Incorporate specific data and evidence about the treatment\u2019s efficacy in adults, alongside a respectful acknowledgment of the emotional and physical toll of MLM.\n  Run 2: The creative should focus on presenting clear, evidence-based information about the treatment's actual benefits and risks, particularly for adults, rather than relying on emotional appeals.\n  Run 3: Incorporate straightforward, evidence-based details about the treatment's mechanism, efficacy, and realistic outcomes, especially for adults."
+  ]
+}
