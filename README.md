@@ -62,3 +62,6 @@ bash scripts.sh
 | Dr. Tran | HCP | Mechanism-Convinced, MLM Specialist, Industry-Trusting, Balanced, Incentive-Driven |
 | Sarah Chen | Patient | Currently-Treating, Medically-Dependent, Condition-Central, Risk-Focused, Caregiver |
 | Marcus Williams | Patient | Treatment-Exhausted, Disease-Literate, Condition-Hidden, Evidence-Based, Self-Patient |
+
+# Persona Designing and Analysis
+The file `Persona Designing.pdf` details how I approached in solving this assesment. It also contains detailed analysis for each persona x creative combination, analyzing what has worked, what didn't and additionally suggesting what would have worked for that particular persona. This can be used to modify the creative to engage those personas. Please make sure to take a look at this analysis.
